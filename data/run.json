@@ -1,8 +1,30 @@
 {
- "finished": "2027-01-01 19:05",
+ "finished": "2027-01-01 19:13",
  "started_by": "push",
- "connected": 60,
- "failed": [],
+ "connected": 72,
+ "failed": [
+  {
+   "name": "Grupo Constant",
+   "source": "viterbit:grupoconstant",
+   "error": "ValueError: 2101 job pages, more than the safety limit",
+   "blocked": false,
+   "tried": "2027-01-01"
+  },
+  {
+   "name": "Grupo 360 ETT",
+   "source": "viterbit:grupo-360-recursos-humanos-ett",
+   "error": "ValueError: 235 job pages, more than the safety limit",
+   "blocked": false,
+   "tried": "2027-01-01"
+  },
+  {
+   "name": "Cømpanium Hospitality (headhunter)",
+   "source": "links:companium",
+   "error": "ValueError: 25 of 28 job pages could not be understood",
+   "blocked": false,
+   "tried": "2027-01-01"
+  }
+ ],
  "check_yourself": [
   {
    "name": "Radisson Hotel Group",
@@ -119,12 +141,6 @@
    "why": "the page is protected by a CAPTCHA"
   },
   {
-   "name": "Sodexo",
-   "type": "Catering and events",
-   "check_yourself": "https://sodexo.epreselec.com",
-   "why": "the page is protected by a CAPTCHA"
-  },
-  {
    "name": "Nobu Hotel Barcelona",
    "type": "Hotel",
    "check_yourself": "https://barcelona.nobuhotels.com/careers/",
@@ -149,12 +165,6 @@
    "why": "the jobs load inside the page, where the bot cannot see them"
   },
   {
-   "name": "La Martinuca",
-   "type": "Restaurant",
-   "check_yourself": "https://www.lamartinuca.com/trabaja-con-nosotros/",
-   "why": "the jobs load inside the page, where the bot cannot see them"
-  },
-  {
    "name": "Lamucca Company (La Pescadería)",
    "type": "Restaurant group",
    "check_yourself": "https://www.lamuccacompany.com/trabaja-con-nosotros/",
@@ -174,8 +184,10 @@
   "factorial:hotelopera",
   "factorial:leroomservice",
   "factorial:letsgo-company",
+  "factorial:museodeljamon",
   "factorial:roc-hotels",
   "factorial:seaside-collection",
+  "factorial:sofitel",
   "factorial:superchulo-hosteleria-s-l",
   "factorial:teresacarlesflaxandkale",
   "greenhouse:sohohouseco",
@@ -502,16 +514,26 @@
   "teamtailor:nomade",
   "teamtailor:recrutement.evokcollection.com",
   "teamtailor:wingspain",
+  "viterbit:casinogranmadrid",
+  "viterbit:company",
   "viterbit:eatout",
+  "viterbit:empleabilidad-ett",
+  "viterbit:foodbox",
   "viterbit:goiko",
   "viterbit:grupobarbillon",
   "viterbit:gruposibuya",
   "viterbit:jobs.artiemhotels.com",
+  "viterbit:lamartinuca",
   "viterbit:leonardo-hotels",
+  "viterbit:lifegourmetcatering",
+  "viterbit:montaner",
+  "viterbit:pierre-vacances",
   "viterbit:sercotel",
+  "viterbit:sodexo",
   "viterbit:tierra-burritos",
   "viterbit:unete-al-equipo.lateral.com",
   "viterbit:unete-al-equipo.tabernadelvolapie.com",
+  "viterbit:vinccihoteles",
   "workable:omicron-hotels"
  ],
  "watched": {
@@ -599,17 +621,29 @@
   "factorial:hotelopera": 0,
   "factorial:letsgo-company": 0,
   "join:caterina": 2,
-  "links:confuego": 4
+  "links:confuego": 4,
+  "viterbit:foodbox": 1,
+  "viterbit:lifegourmetcatering": 3,
+  "viterbit:lamartinuca": 6,
+  "viterbit:sodexo": 2,
+  "viterbit:company": 2,
+  "viterbit:casinogranmadrid": 3,
+  "viterbit:montaner": 113,
+  "viterbit:pierre-vacances": 7,
+  "viterbit:empleabilidad-ett": 82,
+  "viterbit:vinccihoteles": 0,
+  "factorial:sofitel": 0,
+  "factorial:museodeljamon": 0
  },
- "open": 79,
- "new": 79,
+ "open": 131,
+ "new": 131,
  "closed_today": 0,
  "groups": {
   "Best match": 13,
-  "F&B management": 20,
-  "Front office and operations": 8,
+  "F&B management": 28,
+  "Front office and operations": 10,
   "Supervisor jobs": 24,
-  "To review": 14
+  "To review": 56
  },
  "adzuna_hour": null,
  "adzuna_full": null
