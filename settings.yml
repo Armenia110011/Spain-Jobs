@@ -1,5 +1,5 @@
 # ---- SETTINGS: everything you may want to change is in this file ----
-# How often it runs lives in .github/workflows/daily.yml (GitHub only reads it there).
+# How often it runs is set in .github/workflows/daily.yml (GitHub only reads it there).
 
 cities:
   Madrid: [madrid, alcobendas, pozuelo de alarcon, las rozas, majadahonda, barajas, san sebastian de los reyes]
