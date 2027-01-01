@@ -1,13 +1,34 @@
 {
- "finished": "2027-01-01 16:40",
+ "finished": "2027-01-01 16:46",
  "started_by": "push",
- "connected": 47,
+ "connected": 51,
  "failed": [
   {
    "name": "Barceló Hotel Group",
    "source": "sitemap:barcelo.wd3.myworkdayjobs.com",
    "error": "barcelo.wd3.myworkdayjobs.com refused the bot (429)",
    "blocked": true,
+   "tried": "2027-01-01"
+  },
+  {
+   "name": "SSP Spain",
+   "source": "sitemap:careers.foodtravelexperts.com",
+   "error": "ValueError: site map lists no Madrid or Barcelona job pages the bot can recognise",
+   "blocked": false,
+   "tried": "2027-01-01"
+  },
+  {
+   "name": "citizenM",
+   "source": "pinpoint:citizenm",
+   "error": "the site's rules (robots.txt) do not allow bots here",
+   "blocked": true,
+   "tried": "2027-01-01"
+  },
+  {
+   "name": "Aspasios",
+   "source": "factorial:aspasios",
+   "error": "site answered with error 404",
+   "blocked": false,
    "tried": "2027-01-01"
   }
  ],
@@ -105,6 +126,7 @@
   "join:myspacebarcelona",
   "links:evenia",
   "links:sagardi",
+  "links:sirhotels",
   "links:tragaluz",
   "links:yurbban",
   "personio:urban-input-group-sl",
@@ -127,11 +149,14 @@
   "teamtailor:nomade",
   "teamtailor:wingspain",
   "viterbit:eatout",
+  "viterbit:goiko",
   "viterbit:grupobarbillon",
   "viterbit:gruposibuya",
+  "viterbit:jobs.artiemhotels.com",
   "viterbit:leonardo-hotels",
   "viterbit:sercotel",
   "viterbit:tierra-burritos",
+  "viterbit:unete-al-equipo.lateral.com",
   "workable:omicron-hotels"
  ],
  "read": {
@@ -181,15 +206,19 @@
   "links:yurbban": 20,
   "links:tragaluz": 1,
   "links:sagardi": 4,
+  "viterbit:goiko": 4,
+  "viterbit:unete-al-equipo.lateral.com": 8,
+  "viterbit:jobs.artiemhotels.com": 2,
+  "links:sirhotels": 3,
   "links:evenia": 3
  },
- "open": 66,
- "new": 66,
+ "open": 71,
+ "new": 71,
  "closed_today": 0,
  "groups": {
   "Best match": 12,
-  "F&B management": 13,
-  "Front office and operations": 6,
+  "F&B management": 17,
+  "Front office and operations": 7,
   "Supervisor jobs": 22,
   "To review": 13
  },

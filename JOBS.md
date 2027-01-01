@@ -1,6 +1,6 @@
 # Hospitality management jobs: Madrid and Barcelona
 
-Last run: 2027-01-01 16:40 (Madrid time). **66 open jobs**, 66 new today. Employers connected: 47. Failed today: 1. Check yourself: 12.
+Last run: 2027-01-01 16:46 (Madrid time). **71 open jobs**, 71 new today. Employers connected: 51. Failed today: 4. Check yourself: 12.
 
 Tap a title to open the page where you apply. Stars and Michelin: not confirmed unless shown.
 
@@ -31,7 +31,7 @@ Tap a title to open the page where you apply. Stars and Michelin: not confirmed 
 - [Assistant Front Office Manager - Barcelona](https://www.careers-page.com/yurbbanhospitalitygroup/job/5W78X4W3)  
   Yurbban Hospitality · Barcelona · Assistant manager · Front office and guest relations · **NEW**
 
-## F&B management (13)
+## F&B management (17)
 
 - [Jefe/a de Bares](https://cataloniahotels.teamtailor.com/jobs/8948118-jefe-a-de-bares)  
   Catalonia Hotels & Resorts · Barcelona · Head of department · Bars · **NEW**
@@ -41,6 +41,14 @@ Tap a title to open the page where you apply. Stars and Michelin: not confirmed 
   Grupo Sagardi · Barcelona · Head of department · F&B and restaurants · **NEW**
 - [Encargado/a de restaurante Ribs Alcalá Magna](https://eatout.viterbit.site/encargado-a-de-restaurante-ribs-alcala-magna-kriSD4rnyzBB/)  
   Ibersol (Ribs, Pans & Company) · Madrid · Manager · F&B and restaurants · **NEW**
+- [3º Encargado/a sala - Lateral Fuencarral](https://unete-al-equipo.lateral.com/3o-encargado-a-sala-lateral-fuencarral-5hcrMLhyXic2/)  
+  Lateral · Madrid · Manager · F&B and restaurants · **NEW**
+- [Gerente de Restaurante - Lateral Madrid](https://unete-al-equipo.lateral.com/gerente-de-restaurante-lateral-madrid-CEfYAkSH5dfv/)  
+  Lateral · Madrid · Manager · F&B and restaurants · **NEW**
+- [SEGUNDO/A ENCARGADO/A DE SALA - MADRID CENTRO](https://unete-al-equipo.lateral.com/segundo-a-encargado-a-de-sala-madrid-centro-4_D2a1qK6l1k/)  
+  Lateral · Madrid · Manager · F&B and restaurants · **NEW**
+- [Tercer/a Encargado/a Sala - Lateral Fleming](https://unete-al-equipo.lateral.com/tercer-a-encargado-a-sala-lateral-fleming-qgfnpL4VpuGs/)  
+  Lateral · Madrid · Manager · F&B and restaurants · **NEW**
 - [Food and Beverage Manager (Restaurants and Bar)- W Barcelona](https://careers.marriott.com/food-and-beverage-manager-restaurants-and-bar-w-barcelona/job/P1-7674797-0)  
   Marriott (W, EDITION, Hotel Arts, Palace, AC...) · Barcelona · Manager · Bars · **NEW**
 - [Head of Bar and Beverage R&D - Hotel Arts Barcelona](https://careers.marriott.com/head-of-bar-and-beverage-r-d-hotel-arts-barcelona/job/P1-7744247-0)  
@@ -60,7 +68,7 @@ Tap a title to open the page where you apply. Stars and Michelin: not confirmed 
 - [Gerente/a de restaurante - Tierra Burrito](https://tierra-burritos.viterbit.site/gerente-a-de-restaurante-tierra-burrito-12XYptWbdI0V/)  
   Tierra Burrito · Madrid · Manager · F&B and restaurants · **NEW**
 
-## Front office and operations (6)
+## Front office and operations (7)
 
 - [Jefe de Recepción](https://careers.accor.com/global/en/job/jefe-de-recepcion-in-ibis-barcelona-santa-coloma-santa-coloma-de-gramen-jid-121169)  
   Accor (Sofitel, SLS, Hoxton, Novotel...) · Barcelona · Head of department · Front office and guest relations · **NEW**
@@ -74,6 +82,8 @@ Tap a title to open the page where you apply. Stars and Michelin: not confirmed 
   My Space Barcelona · Barcelona · General manager · Operations and general management · **NEW**
 - [Nômade Temple Madrid - Front Office Manager](https://nomade.teamtailor.com/jobs/8801884-nomade-temple-madrid-front-office-manager)  
   Nômade · Madrid · Manager · Front office and guest relations · **NEW**
+- [General Manager - Hotel Sir Victor](https://careers.sirclecollection.com/o/general-manager-hotel-sir-victor)  
+  Sir Hotels (Sir Victor) · Barcelona · General manager · Operations and general management · **NEW**
 
 ## Supervisor jobs (22)
 
@@ -154,6 +164,9 @@ Tap a title to open the page where you apply. Stars and Michelin: not confirmed 
 ## Failed today (their jobs are not closed)
 
 - Barceló Hotel Group: barcelo.wd3.myworkdayjobs.com refused the bot (429)
+- SSP Spain: ValueError: site map lists no Madrid or Barcelona job pages the bot can recognise
+- citizenM: the site's rules (robots.txt) do not allow bots here
+- Aspasios: site answered with error 404
 
 ## Check yourself
 
