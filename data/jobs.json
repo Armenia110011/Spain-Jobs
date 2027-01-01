@@ -1,5 +1,30 @@
 [
  {
+  "title": "Subgerente La Tagliatella - Madrid",
+  "company": "AmRest (La Tagliatella)",
+  "group_name": "AmRest (La Tagliatella)",
+  "city": "Madrid",
+  "level": "Manager",
+  "department": "F&B and restaurants",
+  "employer_type": "Restaurant chain",
+  "stars": "not confirmed",
+  "michelin": "not confirmed",
+  "luxury": false,
+  "group": 1,
+  "posted": "",
+  "place": "",
+  "url": "https://careers.amrest.eu/LaTagliatella/job/MADRID-Subgerente-La-Tagliatella-Madrid-28939/1364860855/",
+  "sources": [
+   "sitemap:careers.amrest.eu"
+  ],
+  "links": [
+   "https://careers.amrest.eu/LaTagliatella/job/MADRID-Subgerente-La-Tagliatella-Madrid-28939/1364860855/"
+  ],
+  "first_seen": "2027-01-01",
+  "last_seen": "2027-01-01",
+  "status": "New"
+ },
+ {
   "title": "SUBGERENTE DE RESTAURANTE - MADRID",
   "company": "Five Guys España",
   "group_name": "Five Guys España",
@@ -319,6 +344,81 @@
   ],
   "links": [
    "https://www.careers-page.com/yurbbanhospitalitygroup/job/5W78X4W3"
+  ],
+  "first_seen": "2027-01-01",
+  "last_seen": "2027-01-01",
+  "status": "New"
+ },
+ {
+  "title": "CONSTRUCTION COST MANAGER",
+  "company": "AmRest (La Tagliatella)",
+  "group_name": "AmRest (La Tagliatella)",
+  "city": "Madrid",
+  "level": "Manager",
+  "department": "F&B and restaurants",
+  "employer_type": "Restaurant chain",
+  "stars": "not confirmed",
+  "michelin": "not confirmed",
+  "luxury": false,
+  "group": 2,
+  "posted": "",
+  "place": "",
+  "url": "https://careers.amrest.eu/Amrest/job/MADRID-CONSTRUCTION-COST-MANAGER-28046/1379072755/",
+  "sources": [
+   "sitemap:careers.amrest.eu"
+  ],
+  "links": [
+   "https://careers.amrest.eu/Amrest/job/MADRID-CONSTRUCTION-COST-MANAGER-28046/1379072755/"
+  ],
+  "first_seen": "2027-01-01",
+  "last_seen": "2027-01-01",
+  "status": "New"
+ },
+ {
+  "title": "Encargado/a La Tagliatella - Madrid",
+  "company": "AmRest (La Tagliatella)",
+  "group_name": "AmRest (La Tagliatella)",
+  "city": "Madrid",
+  "level": "Manager",
+  "department": "F&B and restaurants",
+  "employer_type": "Restaurant chain",
+  "stars": "not confirmed",
+  "michelin": "not confirmed",
+  "luxury": false,
+  "group": 2,
+  "posted": "",
+  "place": "",
+  "url": "https://careers.amrest.eu/LaTagliatella/job/MADRID-Encargadoa-La-Tagliatella-Madrid-28051/1353574455/",
+  "sources": [
+   "sitemap:careers.amrest.eu"
+  ],
+  "links": [
+   "https://careers.amrest.eu/LaTagliatella/job/MADRID-Encargadoa-La-Tagliatella-Madrid-28051/1353574455/"
+  ],
+  "first_seen": "2027-01-01",
+  "last_seen": "2027-01-01",
+  "status": "New"
+ },
+ {
+  "title": "Gerente Sushi Shop - Barcelona",
+  "company": "AmRest (La Tagliatella)",
+  "group_name": "AmRest (La Tagliatella)",
+  "city": "Barcelona",
+  "level": "Manager",
+  "department": "F&B and restaurants",
+  "employer_type": "Restaurant chain",
+  "stars": "not confirmed",
+  "michelin": "not confirmed",
+  "luxury": false,
+  "group": 2,
+  "posted": "",
+  "place": "",
+  "url": "https://careers.amrest.eu/sushishop/job/BARCELONA-Gerente-Sushi-Shop-Barcelona-BARC-08021/1380893555/",
+  "sources": [
+   "sitemap:careers.amrest.eu"
+  ],
+  "links": [
+   "https://careers.amrest.eu/sushishop/job/BARCELONA-Gerente-Sushi-Shop-Barcelona-BARC-08021/1380893555/"
   ],
   "first_seen": "2027-01-01",
   "last_seen": "2027-01-01",
@@ -803,6 +903,31 @@
   "status": "New"
  },
  {
+  "title": "Restaurant & Bar Manager",
+  "company": "Palladium Hotel Group",
+  "group_name": "Palladium Hotel Group",
+  "city": "Barcelona",
+  "level": "Manager",
+  "department": "Bars",
+  "employer_type": "Hotel chain",
+  "stars": "not confirmed",
+  "michelin": "not confirmed",
+  "luxury": false,
+  "group": 2,
+  "posted": "",
+  "place": "",
+  "url": "https://jobs.palladiumhotelgroup.com/job/Barcelona-Restaurant-&-Bar-Manager-Barc/1381077857/",
+  "sources": [
+   "sitemap:jobs.palladiumhotelgroup.com"
+  ],
+  "links": [
+   "https://jobs.palladiumhotelgroup.com/job/Barcelona-Restaurant-&-Bar-Manager-Barc/1381077857/"
+  ],
+  "first_seen": "2027-01-01",
+  "last_seen": "2027-01-01",
+  "status": "New"
+ },
+ {
   "title": "Maître",
   "company": "Saddle",
   "group_name": "Saddle",
@@ -972,6 +1097,31 @@
   ],
   "links": [
    "https://careers.accor.com/global/en/job/jefe-de-recepcion-in-ibis-barcelona-santa-coloma-santa-coloma-de-gramen-jid-121169"
+  ],
+  "first_seen": "2027-01-01",
+  "last_seen": "2027-01-01",
+  "status": "New"
+ },
+ {
+  "title": "Front Desk Manager",
+  "company": "Aire Ancient Baths",
+  "group_name": "Aire Ancient Baths",
+  "city": "Barcelona",
+  "level": "Manager",
+  "department": "Front office and guest relations",
+  "employer_type": "Spa and wellness",
+  "stars": "not confirmed",
+  "michelin": "not confirmed",
+  "luxury": false,
+  "group": 3,
+  "posted": "Tue, 13 Oct 2026 09:35:41",
+  "place": "",
+  "url": "https://careers.beaire.com/jobs/8539801-front-desk-manager",
+  "sources": [
+   "teamtailor:careers.beaire.com"
+  ],
+  "links": [
+   "https://careers.beaire.com/jobs/8539801-front-desk-manager"
   ],
   "first_seen": "2027-01-01",
   "last_seen": "2027-01-01",
@@ -1154,6 +1304,31 @@
   "status": "New"
  },
  {
+  "title": "Front Office Manager - Hotel",
+  "company": "SmartRental",
+  "group_name": "SmartRental",
+  "city": "Madrid",
+  "level": "Manager",
+  "department": "Front office and guest relations",
+  "employer_type": "Serviced apartments",
+  "stars": "not confirmed",
+  "michelin": "not confirmed",
+  "luxury": false,
+  "group": 3,
+  "posted": "Wed, 16 Dec 2026 11:12:16",
+  "place": "",
+  "url": "https://careers.smartrental.com/jobs/8894791-front-office-manager-hotel",
+  "sources": [
+   "teamtailor:careers.smartrental.com"
+  ],
+  "links": [
+   "https://careers.smartrental.com/jobs/8894791-front-office-manager-hotel"
+  ],
+  "first_seen": "2027-01-01",
+  "last_seen": "2027-01-01",
+  "status": "New"
+ },
+ {
   "title": "Event Planner - Novotel Barcelona City",
   "company": "Accor (Sofitel, SLS, Hoxton, Novotel...)",
   "group_name": "Accor (Sofitel, SLS, Hoxton, Novotel...)",
@@ -1173,6 +1348,81 @@
   ],
   "links": [
    "https://careers.accor.com/global/en/job/event-planner-novotel-barcelona-city-in-novotel-barcelona-city-barcelona-spain-jid-41765"
+  ],
+  "first_seen": "2027-01-01",
+  "last_seen": "2027-01-01",
+  "status": "New"
+ },
+ {
+  "title": "Arquitecto/a - Temporal",
+  "company": "AmRest (La Tagliatella)",
+  "group_name": "AmRest (La Tagliatella)",
+  "city": "Madrid",
+  "level": "To review",
+  "department": "F&B and restaurants",
+  "employer_type": "Restaurant chain",
+  "stars": "not confirmed",
+  "michelin": "not confirmed",
+  "luxury": false,
+  "group": 4,
+  "posted": "",
+  "place": "",
+  "url": "https://careers.amrest.eu/Amrest/job/MADRID-Arquitectoa-Temporal-28046/1381226355/",
+  "sources": [
+   "sitemap:careers.amrest.eu"
+  ],
+  "links": [
+   "https://careers.amrest.eu/Amrest/job/MADRID-Arquitectoa-Temporal-28046/1381226355/"
+  ],
+  "first_seen": "2027-01-01",
+  "last_seen": "2027-01-01",
+  "status": "New"
+ },
+ {
+  "title": "CAMARER@ 20H",
+  "company": "AmRest (La Tagliatella)",
+  "group_name": "AmRest (La Tagliatella)",
+  "city": "Madrid",
+  "level": "To review",
+  "department": "F&B and restaurants",
+  "employer_type": "Restaurant chain",
+  "stars": "not confirmed",
+  "michelin": "not confirmed",
+  "luxury": false,
+  "group": 4,
+  "posted": "",
+  "place": "",
+  "url": "https://careers.amrest.eu/LaTagliatella/job/MADRID-CAMARER%40-20H-28050/1381926555/",
+  "sources": [
+   "sitemap:careers.amrest.eu"
+  ],
+  "links": [
+   "https://careers.amrest.eu/LaTagliatella/job/MADRID-CAMARER%40-20H-28050/1381926555/"
+  ],
+  "first_seen": "2027-01-01",
+  "last_seen": "2027-01-01",
+  "status": "New"
+ },
+ {
+  "title": "TRABAJA CON NOSOTROS - KFC Torrejón Corredor",
+  "company": "AmRest (La Tagliatella)",
+  "group_name": "AmRest (La Tagliatella)",
+  "city": "Madrid",
+  "level": "To review",
+  "department": "F&B and restaurants",
+  "employer_type": "Restaurant chain",
+  "stars": "not confirmed",
+  "michelin": "not confirmed",
+  "luxury": false,
+  "group": 4,
+  "posted": "",
+  "place": "",
+  "url": "https://careers.amrest.eu/KFC/job/TORREJ%C3%83%E2%80%9CN-D-ARDOZ-%28MADRID%29-TRABAJA-CON-NOSOTROS-KFC-Torrej%C3%B3n-Corredor-28850/1382627255/",
+  "sources": [
+   "sitemap:careers.amrest.eu"
+  ],
+  "links": [
+   "https://careers.amrest.eu/KFC/job/TORREJ%C3%83%E2%80%9CN-D-ARDOZ-%28MADRID%29-TRABAJA-CON-NOSOTROS-KFC-Torrej%C3%B3n-Corredor-28850/1382627255/"
   ],
   "first_seen": "2027-01-01",
   "last_seen": "2027-01-01",
@@ -1354,6 +1604,131 @@
   "status": "New"
  },
  {
+  "title": "Masajista",
+  "company": "Aire Ancient Baths",
+  "group_name": "Aire Ancient Baths",
+  "city": "Barcelona",
+  "level": "To review",
+  "department": "Other",
+  "employer_type": "Spa and wellness",
+  "stars": "not confirmed",
+  "michelin": "not confirmed",
+  "luxury": false,
+  "group": 4,
+  "posted": "Fri, 13 Nov 2026 09:08:07",
+  "place": "",
+  "url": "https://careers.beaire.com/jobs/8742829-masajista",
+  "sources": [
+   "teamtailor:careers.beaire.com"
+  ],
+  "links": [
+   "https://careers.beaire.com/jobs/8742829-masajista"
+  ],
+  "first_seen": "2027-01-01",
+  "last_seen": "2027-01-01",
+  "status": "New"
+ },
+ {
+  "title": "Masajista 18h",
+  "company": "Aire Ancient Baths",
+  "group_name": "Aire Ancient Baths",
+  "city": "Barcelona",
+  "level": "To review",
+  "department": "Other",
+  "employer_type": "Spa and wellness",
+  "stars": "not confirmed",
+  "michelin": "not confirmed",
+  "luxury": false,
+  "group": 4,
+  "posted": "Tue, 01 Dec 2026 03:58:01",
+  "place": "",
+  "url": "https://careers.beaire.com/jobs/8818006-masajista-18h",
+  "sources": [
+   "teamtailor:careers.beaire.com"
+  ],
+  "links": [
+   "https://careers.beaire.com/jobs/8818006-masajista-18h"
+  ],
+  "first_seen": "2027-01-01",
+  "last_seen": "2027-01-01",
+  "status": "New"
+ },
+ {
+  "title": "Masajista 30h",
+  "company": "Aire Ancient Baths",
+  "group_name": "Aire Ancient Baths",
+  "city": "Barcelona",
+  "level": "To review",
+  "department": "Other",
+  "employer_type": "Spa and wellness",
+  "stars": "not confirmed",
+  "michelin": "not confirmed",
+  "luxury": false,
+  "group": 4,
+  "posted": "Thu, 19 Nov 2026 03:19:23",
+  "place": "",
+  "url": "https://careers.beaire.com/jobs/8765220-masajista-30h",
+  "sources": [
+   "teamtailor:careers.beaire.com"
+  ],
+  "links": [
+   "https://careers.beaire.com/jobs/8765220-masajista-30h"
+  ],
+  "first_seen": "2027-01-01",
+  "last_seen": "2027-01-01",
+  "status": "New"
+ },
+ {
+  "title": "Salesforce Administrator",
+  "company": "Aire Ancient Baths",
+  "group_name": "Aire Ancient Baths",
+  "city": "Barcelona",
+  "level": "To review",
+  "department": "Other",
+  "employer_type": "Spa and wellness",
+  "stars": "not confirmed",
+  "michelin": "not confirmed",
+  "luxury": false,
+  "group": 4,
+  "posted": "Thu, 10 Dec 2026 09:30:55",
+  "place": "",
+  "url": "https://careers.beaire.com/jobs/8868173-salesforce-administrator",
+  "sources": [
+   "teamtailor:careers.beaire.com"
+  ],
+  "links": [
+   "https://careers.beaire.com/jobs/8868173-salesforce-administrator"
+  ],
+  "first_seen": "2027-01-01",
+  "last_seen": "2027-01-01",
+  "status": "New"
+ },
+ {
+  "title": "Personal hostelería IFEMA - 20 a 24 de Enero 2027",
+  "company": "Areas",
+  "group_name": "Areas",
+  "city": "Madrid",
+  "level": "To review",
+  "department": "Other",
+  "employer_type": "Catering and events",
+  "stars": "not confirmed",
+  "michelin": "not confirmed",
+  "luxury": false,
+  "group": 4,
+  "posted": "",
+  "place": "",
+  "url": "https://trabaja.areas.com/jobs/personal-hosteleria-ifema-20-a-24-de-enero-2027",
+  "sources": [
+   "links:areas"
+  ],
+  "links": [
+   "https://trabaja.areas.com/jobs/personal-hosteleria-ifema-20-a-24-de-enero-2027"
+  ],
+  "first_seen": "2027-01-01",
+  "last_seen": "2027-01-01",
+  "status": "New"
+ },
+ {
   "title": "ATENCIÓN AL CLIENTE",
   "company": "Casino Gran Madrid",
   "group_name": "Casino Gran Madrid",
@@ -1423,6 +1798,31 @@
   ],
   "links": [
    "https://jobs.grupohotusa.com/job/Barcelona-Coordinadora-de-Grupos-Eurostars-Grand-Marina-5-Barc-Barcelona/1375862757/"
+  ],
+  "first_seen": "2027-01-01",
+  "last_seen": "2027-01-01",
+  "status": "New"
+ },
+ {
+  "title": "Responsable de Call Center/Contact Center",
+  "company": "H10 Hotels",
+  "group_name": "H10 Hotels",
+  "city": "Barcelona",
+  "level": "Manager",
+  "department": "Other",
+  "employer_type": "Hotel chain",
+  "stars": "not confirmed",
+  "michelin": "not confirmed",
+  "luxury": false,
+  "group": 4,
+  "posted": "",
+  "place": "",
+  "url": "https://jobs.h10hotels.com/jobs/responsable-de-call-center-contact-center",
+  "sources": [
+   "links:h10"
+  ],
+  "links": [
+   "https://jobs.h10hotels.com/jobs/responsable-de-call-center-contact-center"
   ],
   "first_seen": "2027-01-01",
   "last_seen": "2027-01-01",
@@ -1529,6 +1929,211 @@
   "status": "New"
  },
  {
+  "title": "OOCC Madrid Palladium PRO Rewards Unit Development Executive",
+  "company": "Palladium Hotel Group",
+  "group_name": "Palladium Hotel Group",
+  "city": "Madrid",
+  "level": "To review",
+  "department": "Other",
+  "employer_type": "Hotel chain",
+  "stars": "not confirmed",
+  "michelin": "not confirmed",
+  "luxury": false,
+  "group": 4,
+  "posted": "",
+  "place": "",
+  "url": "https://jobs.palladiumhotelgroup.com/job/Pozuelo-de-Alarc%C3%B3n-OOCC-Madrid-Palladium-PRO-Rewards-Unit-Development-Executive-Madr-28224/1379652657/",
+  "sources": [
+   "sitemap:jobs.palladiumhotelgroup.com"
+  ],
+  "links": [
+   "https://jobs.palladiumhotelgroup.com/job/Pozuelo-de-Alarc%C3%B3n-OOCC-Madrid-Palladium-PRO-Rewards-Unit-Development-Executive-Madr-28224/1379652657/"
+  ],
+  "first_seen": "2027-01-01",
+  "last_seen": "2027-01-01",
+  "status": "New"
+ },
+ {
+  "title": "OOCC Madrid Palladium Rewards Activation Campaigns PMO Executive",
+  "company": "Palladium Hotel Group",
+  "group_name": "Palladium Hotel Group",
+  "city": "Madrid",
+  "level": "To review",
+  "department": "Other",
+  "employer_type": "Hotel chain",
+  "stars": "not confirmed",
+  "michelin": "not confirmed",
+  "luxury": false,
+  "group": 4,
+  "posted": "",
+  "place": "",
+  "url": "https://jobs.palladiumhotelgroup.com/job/Pozuelo-de-Alarc%C3%B3n-OOCC-Madrid-Palladium-Rewards-Activation-Campaigns-PMO-Executive-Madr-28224/1379662557/",
+  "sources": [
+   "sitemap:jobs.palladiumhotelgroup.com"
+  ],
+  "links": [
+   "https://jobs.palladiumhotelgroup.com/job/Pozuelo-de-Alarc%C3%B3n-OOCC-Madrid-Palladium-Rewards-Activation-Campaigns-PMO-Executive-Madr-28224/1379662557/"
+  ],
+  "first_seen": "2027-01-01",
+  "last_seen": "2027-01-01",
+  "status": "New"
+ },
+ {
+  "title": "OOCC Madrid Palladium Rewards Partnerships Specialist",
+  "company": "Palladium Hotel Group",
+  "group_name": "Palladium Hotel Group",
+  "city": "Madrid",
+  "level": "To review",
+  "department": "Other",
+  "employer_type": "Hotel chain",
+  "stars": "not confirmed",
+  "michelin": "not confirmed",
+  "luxury": false,
+  "group": 4,
+  "posted": "",
+  "place": "",
+  "url": "https://jobs.palladiumhotelgroup.com/job/Pozuelo-de-Alarc%C3%B3n-OOCC-Madrid-Palladium-Rewards-Partnerships-Specialist-Madr-28224/1379655357/",
+  "sources": [
+   "sitemap:jobs.palladiumhotelgroup.com"
+  ],
+  "links": [
+   "https://jobs.palladiumhotelgroup.com/job/Pozuelo-de-Alarc%C3%B3n-OOCC-Madrid-Palladium-Rewards-Partnerships-Specialist-Madr-28224/1379655357/"
+  ],
+  "first_seen": "2027-01-01",
+  "last_seen": "2027-01-01",
+  "status": "New"
+ },
+ {
+  "title": "Aydte. recepción Residencias de Estudiantes",
+  "company": "Resa (student residences)",
+  "group_name": "Resa (student residences)",
+  "city": "Barcelona",
+  "level": "To review",
+  "department": "Front office and guest relations",
+  "employer_type": "Serviced apartments",
+  "stars": "not confirmed",
+  "michelin": "not confirmed",
+  "luxury": false,
+  "group": 4,
+  "posted": "",
+  "place": "",
+  "url": "https://empleo.resa.es/jobs/aydte-recepcion-residencias-de-estudiantes-0811b64f-4e81-4eb5-9de6-c66879cb09a4",
+  "sources": [
+   "links:resa"
+  ],
+  "links": [
+   "https://empleo.resa.es/jobs/aydte-recepcion-residencias-de-estudiantes-0811b64f-4e81-4eb5-9de6-c66879cb09a4",
+   "https://empleo.resa.es/jobs/aydte-recepcion-residencias-de-estudiantes-2d5ce1ea-24a0-42db-b25b-5ac1c711ad0f",
+   "https://empleo.resa.es/jobs/aydte-recepcion-residencias-de-estudiantes-b73df05d-bad3-4e88-8815-de6c0f1fe351"
+  ],
+  "first_seen": "2027-01-01",
+  "last_seen": "2027-01-01",
+  "status": "New"
+ },
+ {
+  "title": "Aydte. recepción Residencias de Estudiantes",
+  "company": "Resa (student residences)",
+  "group_name": "Resa (student residences)",
+  "city": "Madrid",
+  "level": "To review",
+  "department": "Front office and guest relations",
+  "employer_type": "Serviced apartments",
+  "stars": "not confirmed",
+  "michelin": "not confirmed",
+  "luxury": false,
+  "group": 4,
+  "posted": "",
+  "place": "",
+  "url": "https://empleo.resa.es/jobs/aydte-recepcion-residencias-de-estudiantes-9f56a4ef-4f54-4b6d-8b58-1008cb23c0d1",
+  "sources": [
+   "links:resa"
+  ],
+  "links": [
+   "https://empleo.resa.es/jobs/aydte-recepcion-residencias-de-estudiantes-9f56a4ef-4f54-4b6d-8b58-1008cb23c0d1",
+   "https://empleo.resa.es/jobs/aydte-recepcion-residencias-de-estudiantes-c589db18-a37e-4369-8bee-565ab096ce64",
+   "https://empleo.resa.es/jobs/aydte-recepcion-residencias-de-estudiantes-4d814375-dc3e-4683-9764-c217a12df23f",
+   "https://empleo.resa.es/jobs/aydte-recepcion-residencias-de-estudiantes-3e363854-d017-4b7e-b1b8-23ead60e1e99"
+  ],
+  "first_seen": "2027-01-01",
+  "last_seen": "2027-01-01",
+  "status": "New"
+ },
+ {
+  "title": "Aydte. recepción Residencias de Estudiantes (sustitución Baja IT)",
+  "company": "Resa (student residences)",
+  "group_name": "Resa (student residences)",
+  "city": "Madrid",
+  "level": "To review",
+  "department": "Front office and guest relations",
+  "employer_type": "Serviced apartments",
+  "stars": "not confirmed",
+  "michelin": "not confirmed",
+  "luxury": false,
+  "group": 4,
+  "posted": "",
+  "place": "",
+  "url": "https://empleo.resa.es/jobs/aydte-recepcion-residencias-de-estudiantes-sustitucion-baja-it-ed75550a-9b3a-4a36-9044-e41c8f539ab0",
+  "sources": [
+   "links:resa"
+  ],
+  "links": [
+   "https://empleo.resa.es/jobs/aydte-recepcion-residencias-de-estudiantes-sustitucion-baja-it-ed75550a-9b3a-4a36-9044-e41c8f539ab0"
+  ],
+  "first_seen": "2027-01-01",
+  "last_seen": "2027-01-01",
+  "status": "New"
+ },
+ {
+  "title": "Corporate Facilities Manager",
+  "company": "SmartRental",
+  "group_name": "SmartRental",
+  "city": "Madrid",
+  "level": "Manager",
+  "department": "Other",
+  "employer_type": "Serviced apartments",
+  "stars": "not confirmed",
+  "michelin": "not confirmed",
+  "luxury": false,
+  "group": 4,
+  "posted": "Thu, 26 Nov 2026 12:20:21",
+  "place": "",
+  "url": "https://careers.smartrental.com/jobs/8799749-corporate-facilities-manager",
+  "sources": [
+   "teamtailor:careers.smartrental.com"
+  ],
+  "links": [
+   "https://careers.smartrental.com/jobs/8799749-corporate-facilities-manager"
+  ],
+  "first_seen": "2027-01-01",
+  "last_seen": "2027-01-01",
+  "status": "New"
+ },
+ {
+  "title": "Manager de Expansión - (Business Development Manager)",
+  "company": "SmartRental",
+  "group_name": "SmartRental",
+  "city": "Madrid",
+  "level": "Manager",
+  "department": "Other",
+  "employer_type": "Serviced apartments",
+  "stars": "not confirmed",
+  "michelin": "not confirmed",
+  "luxury": false,
+  "group": 4,
+  "posted": "Thu, 17 Dec 2026 09:26:03",
+  "place": "",
+  "url": "https://careers.smartrental.com/jobs/8900535-manager-de-expansion-business-development-manager",
+  "sources": [
+   "teamtailor:careers.smartrental.com"
+  ],
+  "links": [
+   "https://careers.smartrental.com/jobs/8900535-manager-de-expansion-business-development-manager"
+  ],
+  "first_seen": "2027-01-01",
+  "last_seen": "2027-01-01",
+  "status": "New"
+ },
+ {
   "title": "Junior Development Manager Support (Hospitality / Hotels)",
   "company": "Urban Input Group",
   "group_name": "Urban Input Group",
@@ -1548,6 +2153,231 @@
   ],
   "links": [
    "https://urban-input-group-sl.jobs.personio.com/job/2707797"
+  ],
+  "first_seen": "2027-01-01",
+  "last_seen": "2027-01-01",
+  "status": "New"
+ },
+ {
+  "title": "Responsable de turno KFC - Alcobendas",
+  "company": "AmRest (La Tagliatella)",
+  "group_name": "AmRest (La Tagliatella)",
+  "city": "Madrid",
+  "level": "Supervisor",
+  "department": "F&B and restaurants",
+  "employer_type": "Restaurant chain",
+  "stars": "not confirmed",
+  "michelin": "not confirmed",
+  "luxury": false,
+  "group": 5,
+  "posted": "",
+  "place": "",
+  "url": "https://careers.amrest.eu/KFC/job/MADRID-Responsable-de-turno-KFC-Alcobendas-0/1362573455/",
+  "sources": [
+   "sitemap:careers.amrest.eu"
+  ],
+  "links": [
+   "https://careers.amrest.eu/KFC/job/MADRID-Responsable-de-turno-KFC-Alcobendas-0/1362573455/"
+  ],
+  "first_seen": "2027-01-01",
+  "last_seen": "2027-01-01",
+  "status": "New"
+ },
+ {
+  "title": "Responsable de turno KFC - Cornellà de Llobregat",
+  "company": "AmRest (La Tagliatella)",
+  "group_name": "AmRest (La Tagliatella)",
+  "city": "Barcelona",
+  "level": "Supervisor",
+  "department": "F&B and restaurants",
+  "employer_type": "Restaurant chain",
+  "stars": "not confirmed",
+  "michelin": "not confirmed",
+  "luxury": false,
+  "group": 5,
+  "posted": "",
+  "place": "",
+  "url": "https://careers.amrest.eu/KFC/job/CORNELLA-%28BARCELONA%29-Responsable-de-turno-KFC-Cornell%C3%A0-de-Llobregat-8940/1361450755/",
+  "sources": [
+   "sitemap:careers.amrest.eu"
+  ],
+  "links": [
+   "https://careers.amrest.eu/KFC/job/CORNELLA-%28BARCELONA%29-Responsable-de-turno-KFC-Cornell%C3%A0-de-Llobregat-8940/1361450755/"
+  ],
+  "first_seen": "2027-01-01",
+  "last_seen": "2027-01-01",
+  "status": "New"
+ },
+ {
+  "title": "Responsable de turno KFC - La Barceloneta",
+  "company": "AmRest (La Tagliatella)",
+  "group_name": "AmRest (La Tagliatella)",
+  "city": "Barcelona",
+  "level": "Supervisor",
+  "department": "F&B and restaurants",
+  "employer_type": "Restaurant chain",
+  "stars": "not confirmed",
+  "michelin": "not confirmed",
+  "luxury": false,
+  "group": 5,
+  "posted": "",
+  "place": "",
+  "url": "https://careers.amrest.eu/KFC/job/BARCELONA-Responsable-de-turno-KFC-La-Barceloneta-8003/1337017255/",
+  "sources": [
+   "sitemap:careers.amrest.eu"
+  ],
+  "links": [
+   "https://careers.amrest.eu/KFC/job/BARCELONA-Responsable-de-turno-KFC-La-Barceloneta-8003/1337017255/"
+  ],
+  "first_seen": "2027-01-01",
+  "last_seen": "2027-01-01",
+  "status": "New"
+ },
+ {
+  "title": "Responsable de turno KFC - Madrid centro",
+  "company": "AmRest (La Tagliatella)",
+  "group_name": "AmRest (La Tagliatella)",
+  "city": "Madrid",
+  "level": "Supervisor",
+  "department": "F&B and restaurants",
+  "employer_type": "Restaurant chain",
+  "stars": "not confirmed",
+  "michelin": "not confirmed",
+  "luxury": false,
+  "group": 5,
+  "posted": "",
+  "place": "",
+  "url": "https://careers.amrest.eu/KFC/job/MADRID-Responsable-de-turno-KFC-Madrid-centro-28058/1355817755/",
+  "sources": [
+   "sitemap:careers.amrest.eu"
+  ],
+  "links": [
+   "https://careers.amrest.eu/KFC/job/MADRID-Responsable-de-turno-KFC-Madrid-centro-28058/1355817755/"
+  ],
+  "first_seen": "2027-01-01",
+  "last_seen": "2027-01-01",
+  "status": "New"
+ },
+ {
+  "title": "Responsable de turno KFC - Mataró",
+  "company": "AmRest (La Tagliatella)",
+  "group_name": "AmRest (La Tagliatella)",
+  "city": "Barcelona",
+  "level": "Supervisor",
+  "department": "F&B and restaurants",
+  "employer_type": "Restaurant chain",
+  "stars": "not confirmed",
+  "michelin": "not confirmed",
+  "luxury": false,
+  "group": 5,
+  "posted": "",
+  "place": "",
+  "url": "https://careers.amrest.eu/KFC/job/MATARO-%28BARCELONA%29-Responsable-de-turno-KFC-Matar%C3%B3-8304/1381866655/",
+  "sources": [
+   "sitemap:careers.amrest.eu"
+  ],
+  "links": [
+   "https://careers.amrest.eu/KFC/job/MATARO-%28BARCELONA%29-Responsable-de-turno-KFC-Matar%C3%B3-8304/1381866655/"
+  ],
+  "first_seen": "2027-01-01",
+  "last_seen": "2027-01-01",
+  "status": "New"
+ },
+ {
+  "title": "Responsable de turno KFC - Parquesur",
+  "company": "AmRest (La Tagliatella)",
+  "group_name": "AmRest (La Tagliatella)",
+  "city": "Madrid",
+  "level": "Supervisor",
+  "department": "F&B and restaurants",
+  "employer_type": "Restaurant chain",
+  "stars": "not confirmed",
+  "michelin": "not confirmed",
+  "luxury": false,
+  "group": 5,
+  "posted": "",
+  "place": "",
+  "url": "https://careers.amrest.eu/KFC/job/MADRID-Responsable-de-turno-KFC-Parquesur-28916/1376619355/",
+  "sources": [
+   "sitemap:careers.amrest.eu"
+  ],
+  "links": [
+   "https://careers.amrest.eu/KFC/job/MADRID-Responsable-de-turno-KFC-Parquesur-28916/1376619355/"
+  ],
+  "first_seen": "2027-01-01",
+  "last_seen": "2027-01-01",
+  "status": "New"
+ },
+ {
+  "title": "Responsable de turno KFC - Vic",
+  "company": "AmRest (La Tagliatella)",
+  "group_name": "AmRest (La Tagliatella)",
+  "city": "Barcelona",
+  "level": "Supervisor",
+  "department": "F&B and restaurants",
+  "employer_type": "Restaurant chain",
+  "stars": "not confirmed",
+  "michelin": "not confirmed",
+  "luxury": false,
+  "group": 5,
+  "posted": "",
+  "place": "",
+  "url": "https://careers.amrest.eu/KFC/job/VIC-%28BARCELONA%29-Responsable-de-turno-KFC-Vic-8500/1376423055/",
+  "sources": [
+   "sitemap:careers.amrest.eu"
+  ],
+  "links": [
+   "https://careers.amrest.eu/KFC/job/VIC-%28BARCELONA%29-Responsable-de-turno-KFC-Vic-8500/1376423055/"
+  ],
+  "first_seen": "2027-01-01",
+  "last_seen": "2027-01-01",
+  "status": "New"
+ },
+ {
+  "title": "Responsable de turno La Tagliatella - Las Rozas Heron City",
+  "company": "AmRest (La Tagliatella)",
+  "group_name": "AmRest (La Tagliatella)",
+  "city": "Madrid",
+  "level": "Supervisor",
+  "department": "F&B and restaurants",
+  "employer_type": "Restaurant chain",
+  "stars": "not confirmed",
+  "michelin": "not confirmed",
+  "luxury": false,
+  "group": 5,
+  "posted": "",
+  "place": "",
+  "url": "https://careers.amrest.eu/LaTagliatella/job/LAS-ROZAS-%28MADRID%29-Responsable-de-turno-La-Tagliatella-Las-Rozas-Heron-City-28232/1353855755/",
+  "sources": [
+   "sitemap:careers.amrest.eu"
+  ],
+  "links": [
+   "https://careers.amrest.eu/LaTagliatella/job/LAS-ROZAS-%28MADRID%29-Responsable-de-turno-La-Tagliatella-Las-Rozas-Heron-City-28232/1353855755/"
+  ],
+  "first_seen": "2027-01-01",
+  "last_seen": "2027-01-01",
+  "status": "New"
+ },
+ {
+  "title": "Responsable de turno La Tagliatella - Madrid",
+  "company": "AmRest (La Tagliatella)",
+  "group_name": "AmRest (La Tagliatella)",
+  "city": "Madrid",
+  "level": "Supervisor",
+  "department": "F&B and restaurants",
+  "employer_type": "Restaurant chain",
+  "stars": "not confirmed",
+  "michelin": "not confirmed",
+  "luxury": false,
+  "group": 5,
+  "posted": "",
+  "place": "",
+  "url": "https://careers.amrest.eu/LaTagliatella/job/MADRID-Responsable-de-turno-La-Tagliatella-Madrid-28939/1364861455/",
+  "sources": [
+   "sitemap:careers.amrest.eu"
+  ],
+  "links": [
+   "https://careers.amrest.eu/LaTagliatella/job/MADRID-Responsable-de-turno-La-Tagliatella-Madrid-28939/1364861455/"
   ],
   "first_seen": "2027-01-01",
   "last_seen": "2027-01-01",
@@ -2075,6 +2905,31 @@
   ],
   "links": [
    "https://cataloniahotels.teamtailor.com/jobs/8498913-jefe-a-de-sector"
+  ],
+  "first_seen": "2027-01-01",
+  "last_seen": "2027-01-01",
+  "status": "New"
+ },
+ {
+  "title": "Jefe/a de Turno Recepción en H10 The One Barcelona",
+  "company": "H10 Hotels",
+  "group_name": "H10 Hotels",
+  "city": "Barcelona",
+  "level": "Supervisor",
+  "department": "Front office and guest relations",
+  "employer_type": "Hotel chain",
+  "stars": "not confirmed",
+  "michelin": "not confirmed",
+  "luxury": false,
+  "group": 5,
+  "posted": "",
+  "place": "",
+  "url": "https://jobs.h10hotels.com/jobs/jefe-a-de-turno-recepcion-en-h10-the-one-barcelona-848265c5-d10d-4c1c-8a0e-ff3c6e220bfb",
+  "sources": [
+   "links:h10"
+  ],
+  "links": [
+   "https://jobs.h10hotels.com/jobs/jefe-a-de-turno-recepcion-en-h10-the-one-barcelona-848265c5-d10d-4c1c-8a0e-ff3c6e220bfb"
   ],
   "first_seen": "2027-01-01",
   "last_seen": "2027-01-01",

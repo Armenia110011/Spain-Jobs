@@ -1,0 +1,218 @@
+{
+ "https://careers.honestgreens.com/": {
+  "size": 10771,
+  "hosts": [
+   "api.gohire-partner.com",
+   "api.gohire.io",
+   "careers.honestgreens.com",
+   "gohire-avatars.s3.amazonaws.com",
+   "gohire-website.s3.amazonaws.com",
+   "gohire.io",
+   "jobs.gohire.io",
+   "kit.fontawesome.com",
+   "twitter.com",
+   "widget.gohire.io",
+   "www.facebook.com",
+   "www.googletagmanager.com",
+   "www.honestgreens.com",
+   "www.instagram.com",
+   "www.linkedin.com"
+  ],
+  "links": [
+   "../../assets/css/jobBoard.css",
+   "https://jobs.gohire.io/assets/css/jobs.css",
+   "https://jobs.gohire.io/assets/css/reset.css"
+  ],
+  "ld": false
+ },
+ "https://jobs.hotel-bb.com/": {
+  "size": 105501,
+  "hosts": [
+   "bb-hotels.magnet.work",
+   "i.hellowork.com",
+   "www.googletagmanager.com",
+   "youtu.be",
+   "youtube.com"
+  ],
+  "links": [
+   "/build/JobOfferCount-283a52d123abb8b236fe.chunk.js",
+   "/build/JobOffersSearchHelper-8ce115f2b48f50250fab.chunk.js",
+   "/build/useJobOfferDetails-6038dc209e47f58e5f72.chunk.js",
+   "/build/useJobOffersSwiper-e4cadefb2388279c1258.chunk.js"
+  ],
+  "ld": false
+ },
+ "https://careers.newrest.eu/en": {
+  "size": 71355,
+  "hosts": [
+   "api.digitalrecruiters.com",
+   "careers.newrest.eu",
+   "graduate.newrest.eu",
+   "i.ytimg.com",
+   "ogp.me",
+   "twitter.com",
+   "www.cegid.com",
+   "www.facebook.com",
+   "www.googletagmanager.com",
+   "www.instagram.com",
+   "www.linkedin.com",
+   "www.newrest.eu",
+   "www.w3.org",
+   "www.youtube.com"
+  ],
+  "links": [
+   "/_nuxt/ApplyJob-DC4GRqLY.js",
+   "/_nuxt/JobAdPage-DRf9d9OS.js",
+   "/_nuxt/_jobAdBroadcastHash-BcAoNe9i.js",
+   "/_nuxt/_jobAddressSlug-5ex8M8qY.js",
+   "/_nuxt/_jobExternalSlug-ZX-G01bx.js",
+   "/_nuxt/_jobSlug-CMU8UPPl.js",
+   "/_nuxt/jobAdsListing-Diy5h23V.js"
+  ],
+  "ld": false
+ },
+ "https://careers.honestgreens.com/sitemap.xml": "404 Client Error: Not Found for url: https://careers.honestgreens.com/sitemap.xml",
+ "https://jobs.hotel-bb.com/sitemap.xml": {
+  "size": 3170,
+  "hosts": [
+   "jobs.hotel-bb.com",
+   "www.sitemaps.org"
+  ],
+  "links": [
+   "https://jobs.hotel-bb.com/de",
+   "https://jobs.hotel-bb.com/de/offer/11853-MTE0OTY0LThnd0RIWA",
+   "https://jobs.hotel-bb.com/de/offer/11853-MTE0OTY0LUg0RTkyNg",
+   "https://jobs.hotel-bb.com/de/offer/11853-MTE0OTY0LWNhY28wYg",
+   "https://jobs.hotel-bb.com/de/offer/11853-MTE0OTY0LXVEUWEzdg",
+   "https://jobs.hotel-bb.com/de/search",
+   "https://jobs.hotel-bb.com/en",
+   "https://jobs.hotel-bb.com/en/offer/11853-MTE0OTY0LThnd0RIWA",
+   "https://jobs.hotel-bb.com/en/offer/11853-MTE0OTY0LUg0RTkyNg",
+   "https://jobs.hotel-bb.com/en/offer/11853-MTE0OTY0LWNhY28wYg",
+   "https://jobs.hotel-bb.com/en/offer/11853-MTE0OTY0LXVEUWEzdg",
+   "https://jobs.hotel-bb.com/en/search"
+  ],
+  "ld": false
+ },
+ "https://careers.newrest.eu/sitemap.xml": {
+  "size": 195313,
+  "hosts": [
+   "careers.newrest.eu",
+   "www.w3.org"
+  ],
+  "links": [
+   "https://careers.newrest.eu/en/annonce/4738397-on-the-job-trainer-77032-houston",
+   "https://careers.newrest.eu/es/annonce/4517261-ferias-de-empleo-personal-para-cpp-lir-costa-rica",
+   "https://careers.newrest.eu/es/annonce/4517271-ferias-de-empleo-personal-para-proyectos-costa-rica"
+  ],
+  "ld": false
+ },
+ "https://jobs.palladiumhotelgroup.com/sitemap.xml": {
+  "size": 3621,
+  "hosts": [
+   "jobs.palladiumhotelgroup.com",
+   "www.google.com"
+  ],
+  "links": [
+   "https://jobs.palladiumhotelgroup.com/job/Adeje-T%C3%89CNICO-INFORM%C3%81TICO-Sant-38678/1379660857/",
+   "https://jobs.palladiumhotelgroup.com/job/Barcelona-Restaurant-&amp;-Bar-Manager-Barc/1381077857/",
+   "https://jobs.palladiumhotelgroup.com/job/Heroes-de-Espana-Agente-de-Viajes-Corporativo-Bale/1378494457/",
+   "https://jobs.palladiumhotelgroup.com/job/Heroes-de-Espana-Only-YOU-Atocha-Restaurant-Supervisor-Madr/1377646157/",
+   "https://jobs.palladiumhotelgroup.com/job/Heroes-de-Espana-Pasteleroa-Madr/1381200857/",
+   "https://jobs.palladiumhotelgroup.com/job/Heroes-de-Espana-Pr%C3%A1cticas-Back-Office-Contact-Center-Oficinas-Madrid-Madr/1381081357/",
+   "https://jobs.palladiumhotelgroup.com/job/Heroes-de-Espana-Pr%C3%A1cticas-Departamento-Financiero-Oficinas-centrales-Madrid-Madr/1381072557/",
+   "https://jobs.palladiumhotelgroup.com/job/Heroes-de-Espana-Pr%C3%A1cticas-Talent-Acquisition-&amp;-Recruitment-Oficinas-centrales-Madrid-Madr/1377454157/",
+   "https://jobs.palladiumhotelgroup.com/job/Heroes-de-Espana-T%C3%A9cnico-de-Administraci%C3%B3n-de-Personal-y-RR_LL-Bale/1366524957/",
+   "https://jobs.palladiumhotelgroup.com/job/Malaga-OY-M%C3%A1laga-Sous-Chef-M%C3%A1la/1380551357/",
+   "https://jobs.palladiumhotelgroup.com/job/Pozuelo-de-Alarc%C3%B3n-OOCC-Madrid-Palladium-PRO-Rewards-Unit-Development-Executive-Madr-28224/1379652657/",
+   "https://jobs.palladiumhotelgroup.com/job/Pozuelo-de-Alarc%C3%B3n-OOCC-Madrid-Palladium-Rewards-Activation-Campaigns-PMO-Executive-Madr-28224/1379662557/"
+  ],
+  "ld": false
+ },
+ "https://jobs.h10hotels.com/jobs": {
+  "size": 21894,
+  "hosts": [
+   "assets.bizneo.com",
+   "hello.bizneo.com",
+   "jobs.h10hotels.com",
+   "www.h10hotels.com"
+  ],
+  "links": [
+   "/jobs?page=13",
+   "/jobs?page=14",
+   "/jobs?page=15",
+   "/jobs?page=2",
+   "/jobs?page=3",
+   "https://jobs.h10hotels.com/jobs/aux-admin-pisos-en-h10-rubicon-horizons-collection-1d0f34a4-10c2-4df1-b53b-e5b99e6789ae",
+   "https://jobs.h10hotels.com/jobs/bartender-en-h10-the-one-barcelona",
+   "https://jobs.h10hotels.com/jobs/cocinero-a-en-h10-atlantic-sunset-60d58377-f6bf-4059-8a97-38a6dd16a2c4",
+   "https://jobs.h10hotels.com/jobs/jefe-de-animacion-en-h10-salauris-palace",
+   "https://jobs.h10hotels.com/jobs/jefe-de-cocina-en-h10-berlin-ku-damm",
+   "https://jobs.h10hotels.com/jobs/oficial-de-mantenimiento-en-h10-porto-poniente-0af053d4-eb9d-4179-a3ac-4f7226efd77a",
+   "https://jobs.h10hotels.com/jobs/recepcionista-en-h10-cubik-9c245bd2-81d3-4ef1-953e-eaf32cb5f475"
+  ],
+  "ld": false
+ },
+ "https://join.com/companies/tseyang": "410 Client Error: Gone for url: https://join.com/companies/tseyang",
+ "https://room-matehotels.com/es/trabaja-con-nosotros/": {
+  "size": 152632,
+  "hosts": [
+   "js.mirai.com",
+   "player.vimeo.com",
+   "policies.google.com",
+   "room-matehotels.com",
+   "roommatehotels.whistlelink.com",
+   "schema.org",
+   "static.mirai.com",
+   "www.emascaro.com",
+   "www.facebook.com",
+   "www.google-analytics.com",
+   "www.google.com",
+   "www.googletagmanager.com",
+   "www.instagram.com",
+   "www.linkedin.com",
+   "www.room-matehotels.com",
+   "www.w3.org",
+   "www.youtube.com"
+  ],
+  "links": [],
+  "ld": false
+ },
+ "https://grupodanigarcia.com/empleo/": {
+  "size": 154624,
+  "hosts": [
+   "alegalstory.com",
+   "aleli.hu",
+   "api.w.org",
+   "bibobudapest.hu",
+   "biborestaurants.com",
+   "canaldenuncias.grupodanigarcia.com",
+   "cdn.jsdelivr.net",
+   "cdn.lr-in-prod.com",
+   "cdnjs.cloudflare.com",
+   "cdp-eu.customer.io",
+   "docs.customer.io",
+   "empleo.grupodanigarcia.com",
+   "es-es.facebook.com",
+   "fonts.googleapis.com",
+   "gmpg.org",
+   "grupodanigarcia.com",
+   "holithemes.com",
+   "lacabanemarbella.com",
+   "lenarestaurants.com",
+   "lobitorestaurants.com",
+   "motelparticulier.com",
+   "n8n.nubedev.es",
+   "nubeseo.es",
+   "s.w.org",
+   "smokedroomrestaurants.com"
+  ],
+  "links": [
+   "https://grupodanigarcia.com/empleo/",
+   "https://grupodanigarcia.com/en/empleo/",
+   "https://grupodanigarcia.com/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fgrupodanigarcia.com%2Fempleo%2F",
+   "https://grupodanigarcia.com/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fgrupodanigarcia.com%2Fempleo%2F&#038;format=xml"
+  ],
+  "ld": false
+ }
+}

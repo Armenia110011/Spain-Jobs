@@ -1,8 +1,44 @@
 {
- "finished": "2027-01-01 20:28",
+ "finished": "2027-01-01 20:35",
  "started_by": "push",
- "connected": 73,
- "failed": [],
+ "connected": 88,
+ "failed": [
+  {
+   "name": "Lopesan",
+   "source": "sitemap:jobs.lopesan.com",
+   "error": "ValueError: site map lists no Madrid or Barcelona job pages the bot can recognise",
+   "blocked": false,
+   "tried": "2027-01-01"
+  },
+  {
+   "name": "Tse Yang",
+   "source": "join:tseyang",
+   "error": "site answered with error 410",
+   "blocked": false,
+   "tried": "2027-01-01"
+  },
+  {
+   "name": "Grupo La Fábrica",
+   "source": "join:grupolafabrica",
+   "error": "ValueError: no job links found on the careers page",
+   "blocked": false,
+   "tried": "2027-01-01"
+  },
+  {
+   "name": "Boa-Bao",
+   "source": "join:boabao",
+   "error": "ValueError: no job links found on the careers page",
+   "blocked": false,
+   "tried": "2027-01-01"
+  },
+  {
+   "name": "Regina Hotel Madrid",
+   "source": "join:hotelreginamadrid",
+   "error": "ValueError: no job links found on the careers page",
+   "blocked": false,
+   "tried": "2027-01-01"
+  }
+ ],
  "check_yourself": [
   {
    "name": "Radisson Hotel Group",
@@ -63,12 +99,6 @@
    "type": "Hotel chain",
    "check_yourself": "https://jobs.hilton.com",
    "why": "its site map does not list the jobs"
-  },
-  {
-   "name": "RIU Hotels & Resorts",
-   "type": "Hotel chain",
-   "check_yourself": "https://jobs.riu.com",
-   "why": "the bot cannot see which jobs are in Madrid or Barcelona"
   },
   {
    "name": "Hyatt",
@@ -178,14 +208,23 @@
   "greenhouse:thesocialhub",
   "join:caterina",
   "join:myspacebarcelona",
+  "links:abba",
+  "links:areas",
+  "links:bluesea",
   "links:companium",
   "links:confuego",
   "links:diverxo",
   "links:evenia",
+  "links:h10",
+  "links:princess",
+  "links:resa",
   "links:sagardi",
   "links:sirhotels",
   "links:streetxo",
+  "links:sushita",
+  "links:totem",
   "links:tragaluz",
+  "links:urso",
   "links:yurbban",
   "page:http://elimparcialmadrid.com/trabaja-con-nosotros/",
   "page:http://www.bokadogrupo.com/es/trabaja-con-nosotros",
@@ -482,20 +521,26 @@
   "recruitee:odysseyhotelgroup",
   "recruitee:theentouragegroup",
   "sitemap:careers.accor.com",
+  "sitemap:careers.amrest.eu",
   "sitemap:careers.fourseasons.com",
   "sitemap:careers.marriott.com",
   "sitemap:careers.melia.com",
+  "sitemap:careers.pestanagroup.com",
   "sitemap:euamcareers.minorhotels.com",
   "sitemap:jobs.clubmetropolitan.com",
   "sitemap:jobs.grupohotusa.com",
+  "sitemap:jobs.palladiumhotelgroup.com",
   "teamtailor:alliron",
+  "teamtailor:careers.beaire.com",
   "teamtailor:careers.bobw.co",
+  "teamtailor:careers.smartrental.com",
   "teamtailor:careers.unicohotels.com",
   "teamtailor:cataloniahotels",
   "teamtailor:empleo.fiveguys.es",
   "teamtailor:florentine",
   "teamtailor:hesperiaworld",
   "teamtailor:jobs.bigmammagroup.com",
+  "teamtailor:jobs.riu.com",
   "teamtailor:nomade",
   "teamtailor:recrutement.evokcollection.com",
   "teamtailor:wingspain",
@@ -621,17 +666,32 @@
   "viterbit:vinccihoteles": 0,
   "factorial:sofitel": 0,
   "factorial:museodeljamon": 0,
-  "links:companium": 28
+  "links:companium": 28,
+  "links:h10": 30,
+  "links:princess": 22,
+  "links:abba": 0,
+  "links:urso": 0,
+  "links:areas": 4,
+  "links:sushita": 2,
+  "links:bluesea": 10,
+  "links:totem": 0,
+  "links:resa": 29,
+  "teamtailor:jobs.riu.com": 37,
+  "teamtailor:careers.beaire.com": 51,
+  "teamtailor:careers.smartrental.com": 13,
+  "sitemap:jobs.palladiumhotelgroup.com": 4,
+  "sitemap:careers.amrest.eu": 23,
+  "sitemap:careers.pestanagroup.com": 0
  },
- "open": 86,
- "new": 86,
+ "open": 120,
+ "new": 120,
  "closed_today": 0,
  "groups": {
-  "Best match": 13,
-  "F&B management": 25,
-  "Front office and operations": 8,
-  "Supervisor jobs": 24,
-  "To review": 16
+  "Best match": 14,
+  "F&B management": 29,
+  "Front office and operations": 10,
+  "Supervisor jobs": 34,
+  "To review": 33
  },
  "adzuna_hour": null,
  "adzuna_full": null

@@ -1,11 +1,13 @@
 # Hospitality management jobs: Madrid and Barcelona
 
-Last run: 2027-01-01 20:28 (Madrid time). **86 open jobs**, 86 new today. Employers connected: 73. Failed today: 0. Check yourself: 25.
+Last run: 2027-01-01 20:35 (Madrid time). **120 open jobs**, 120 new today. Employers connected: 88. Failed today: 5. Check yourself: 24.
 
 Tap a title to open the page where you apply. Stars and Michelin: not confirmed unless shown.
 
-## Best match (13)
+## Best match (14)
 
+- [Subgerente La Tagliatella - Madrid](https://careers.amrest.eu/LaTagliatella/job/MADRID-Subgerente-La-Tagliatella-Madrid-28939/1364860855/)  
+  AmRest (La Tagliatella) · Madrid · Manager · F&B and restaurants · **NEW**
 - [SUBGERENTE DE RESTAURANTE - MADRID](https://empleo.fiveguys.es/jobs/8303805-subgerente-de-restaurante-madrid)  
   Five Guys España · Madrid · Manager · F&B and restaurants · **NEW**
 - [Subgerente de Restaurante - BARCELONA](https://empleo.fiveguys.es/jobs/8883557-subgerente-de-restaurante-barcelona)  
@@ -33,8 +35,14 @@ Tap a title to open the page where you apply. Stars and Michelin: not confirmed 
 - [Assistant Front Office Manager - Barcelona](https://www.careers-page.com/yurbbanhospitalitygroup/job/5W78X4W3)  
   Yurbban Hospitality · Barcelona · Assistant manager · Front office and guest relations · **NEW**
 
-## F&B management (25)
+## F&B management (29)
 
+- [CONSTRUCTION COST MANAGER](https://careers.amrest.eu/Amrest/job/MADRID-CONSTRUCTION-COST-MANAGER-28046/1379072755/)  
+  AmRest (La Tagliatella) · Madrid · Manager · F&B and restaurants · **NEW**
+- [Encargado/a La Tagliatella - Madrid](https://careers.amrest.eu/LaTagliatella/job/MADRID-Encargadoa-La-Tagliatella-Madrid-28051/1353574455/)  
+  AmRest (La Tagliatella) · Madrid · Manager · F&B and restaurants · **NEW**
+- [Gerente Sushi Shop - Barcelona](https://careers.amrest.eu/sushishop/job/BARCELONA-Gerente-Sushi-Shop-Barcelona-BARC-08021/1380893555/)  
+  AmRest (La Tagliatella) · Barcelona · Manager · F&B and restaurants · **NEW**
 - [Jefe/a de Bares](https://cataloniahotels.teamtailor.com/jobs/8948118-jefe-a-de-bares)  
   Catalonia Hotels & Resorts · Barcelona · Head of department · Bars · **NEW**
 - [Maitre](https://cataloniahotels.teamtailor.com/jobs/8573188-maitre)  
@@ -73,6 +81,8 @@ Tap a title to open the page where you apply. Stars and Michelin: not confirmed 
   Meliá (Gran Meliá, ME, Meliá, INNSiDE) · Madrid · Manager · F&B and restaurants · **NEW**
 - [Food & Beverage Manager - Meliá Madrid Princesa](https://careers.melia.com/job/Madrid-Food-&-Beverage-Manager-Meli%C3%A1-Madrid-Princesa/1462094633/)  
   Meliá (Gran Meliá, ME, Meliá, INNSiDE) · Madrid · Manager · F&B and restaurants · **NEW**
+- [Restaurant & Bar Manager](https://jobs.palladiumhotelgroup.com/job/Barcelona-Restaurant-&-Bar-Manager-Barc/1381077857/)  
+  Palladium Hotel Group · Barcelona · Manager · Bars · **NEW**
 - [Maître](https://saddle-madrid.com/trabaja-con-nosotros/)  
   Saddle · Madrid · Head of department · F&B and restaurants · **NEW**
 - [Jefe de Sala](https://grupoisabellas.com/es/job-openings/)  
@@ -86,10 +96,12 @@ Tap a title to open the page where you apply. Stars and Michelin: not confirmed 
 - [Gerente/a de restaurante - Tierra Burrito](https://tierra-burritos.viterbit.site/gerente-a-de-restaurante-tierra-burrito-12XYptWbdI0V/)  
   Tierra Burrito · Madrid · Manager · F&B and restaurants · **NEW**
 
-## Front office and operations (8)
+## Front office and operations (10)
 
 - [Jefe de Recepción](https://careers.accor.com/global/en/job/jefe-de-recepcion-in-ibis-barcelona-santa-coloma-santa-coloma-de-gramen-jid-121169)  
   Accor (Sofitel, SLS, Hoxton, Novotel...) · Barcelona · Head of department · Front office and guest relations · **NEW**
+- [Front Desk Manager](https://careers.beaire.com/jobs/8539801-front-desk-manager)  
+  Aire Ancient Baths · Barcelona · Manager · Front office and guest relations · **NEW**
 - [General Manager - Almanac Barcelona](https://www.almanachotels.com/careers/)  
   Almanac · Barcelona · General manager · Operations and general management · **NEW**
 - [Jefe/a de Recepción - Eurostars Grand Marina 5\*](https://jobs.grupohotusa.com/job/Barcelona-Jefea-de-Recepci%C3%B3n-Eurostars-Grand-Marina-5-Apro-Barcelona/1371947957/)  
@@ -104,9 +116,29 @@ Tap a title to open the page where you apply. Stars and Michelin: not confirmed 
   Nômade · Madrid · Manager · Front office and guest relations · **NEW**
 - [General Manager - Hotel Sir Victor](https://careers.sirclecollection.com/o/general-manager-hotel-sir-victor)  
   Sir Hotels (Sir Victor) · Barcelona · General manager · Operations and general management · **NEW**
+- [Front Office Manager - Hotel](https://careers.smartrental.com/jobs/8894791-front-office-manager-hotel)  
+  SmartRental · Madrid · Manager · Front office and guest relations · **NEW**
 
-## Supervisor jobs (24)
+## Supervisor jobs (34)
 
+- [Responsable de turno KFC - Alcobendas](https://careers.amrest.eu/KFC/job/MADRID-Responsable-de-turno-KFC-Alcobendas-0/1362573455/)  
+  AmRest (La Tagliatella) · Madrid · Supervisor · F&B and restaurants · **NEW**
+- [Responsable de turno KFC - Cornellà de Llobregat](https://careers.amrest.eu/KFC/job/CORNELLA-%28BARCELONA%29-Responsable-de-turno-KFC-Cornell%C3%A0-de-Llobregat-8940/1361450755/)  
+  AmRest (La Tagliatella) · Barcelona · Supervisor · F&B and restaurants · **NEW**
+- [Responsable de turno KFC - La Barceloneta](https://careers.amrest.eu/KFC/job/BARCELONA-Responsable-de-turno-KFC-La-Barceloneta-8003/1337017255/)  
+  AmRest (La Tagliatella) · Barcelona · Supervisor · F&B and restaurants · **NEW**
+- [Responsable de turno KFC - Madrid centro](https://careers.amrest.eu/KFC/job/MADRID-Responsable-de-turno-KFC-Madrid-centro-28058/1355817755/)  
+  AmRest (La Tagliatella) · Madrid · Supervisor · F&B and restaurants · **NEW**
+- [Responsable de turno KFC - Mataró](https://careers.amrest.eu/KFC/job/MATARO-%28BARCELONA%29-Responsable-de-turno-KFC-Matar%C3%B3-8304/1381866655/)  
+  AmRest (La Tagliatella) · Barcelona · Supervisor · F&B and restaurants · **NEW**
+- [Responsable de turno KFC - Parquesur](https://careers.amrest.eu/KFC/job/MADRID-Responsable-de-turno-KFC-Parquesur-28916/1376619355/)  
+  AmRest (La Tagliatella) · Madrid · Supervisor · F&B and restaurants · **NEW**
+- [Responsable de turno KFC - Vic](https://careers.amrest.eu/KFC/job/VIC-%28BARCELONA%29-Responsable-de-turno-KFC-Vic-8500/1376423055/)  
+  AmRest (La Tagliatella) · Barcelona · Supervisor · F&B and restaurants · **NEW**
+- [Responsable de turno La Tagliatella - Las Rozas Heron City](https://careers.amrest.eu/LaTagliatella/job/LAS-ROZAS-%28MADRID%29-Responsable-de-turno-La-Tagliatella-Las-Rozas-Heron-City-28232/1353855755/)  
+  AmRest (La Tagliatella) · Madrid · Supervisor · F&B and restaurants · **NEW**
+- [Responsable de turno La Tagliatella - Madrid](https://careers.amrest.eu/LaTagliatella/job/MADRID-Responsable-de-turno-La-Tagliatella-Madrid-28939/1364861455/)  
+  AmRest (La Tagliatella) · Madrid · Supervisor · F&B and restaurants · **NEW**
 - [Encargado/a de Turno - BARCELONA](https://empleo.fiveguys.es/jobs/8883588-encargado-a-de-turno-barcelona)  
   Five Guys España · Barcelona · Supervisor · F&B and restaurants · **NEW**
 - [Encargado/a de turno de Restaurante - MADRID](https://empleo.fiveguys.es/jobs/8507358-encargado-a-de-turno-de-restaurante-madrid)  
@@ -149,6 +181,8 @@ Tap a title to open the page where you apply. Stars and Michelin: not confirmed 
   Accor (Sofitel, SLS, Hoxton, Novotel...) · Barcelona · Supervisor · Front office and guest relations · **NEW**
 - [Jefe/a de Sector](https://cataloniahotels.teamtailor.com/jobs/8498913-jefe-a-de-sector)  
   Catalonia Hotels & Resorts · Barcelona · Supervisor · Other · **NEW**
+- [Jefe/a de Turno Recepción en H10 The One Barcelona](https://jobs.h10hotels.com/jobs/jefe-a-de-turno-recepcion-en-h10-the-one-barcelona-848265c5-d10d-4c1c-8a0e-ff3c6e220bfb)  
+  H10 Hotels · Barcelona · Supervisor · Front office and guest relations · **NEW**
 - [B&F Supervisor - Renaissance Barcelona](https://careers.marriott.com/b-f-supervisor-renaissance-barcelona/job/P1-7934742-0)  
   Marriott (W, EDITION, Hotel Arts, Palace, AC...) · Barcelona · Supervisor · Other · **NEW**
 - [Guest Experience Supervisor - Hotel Arts Barcelona](https://careers.marriott.com/guest-experience-supervisor-hotel-arts-barcelona/job/P1-7843637-0)  
@@ -156,10 +190,16 @@ Tap a title to open the page where you apply. Stars and Michelin: not confirmed 
 - [Jefe/a de Sector](https://careers.unicohotels.com/jobs/8824887-jefe-a-de-sector)  
   Único Hotels · Madrid · Supervisor · Other · **NEW**
 
-## To review (16)
+## To review (33)
 
 - [Event Planner - Novotel Barcelona City](https://careers.accor.com/global/en/job/event-planner-novotel-barcelona-city-in-novotel-barcelona-city-barcelona-spain-jid-41765)  
   Accor (Sofitel, SLS, Hoxton, Novotel...) · Barcelona · To review · Events and banqueting · **NEW**
+- [Arquitecto/a - Temporal](https://careers.amrest.eu/Amrest/job/MADRID-Arquitectoa-Temporal-28046/1381226355/)  
+  AmRest (La Tagliatella) · Madrid · To review · F&B and restaurants · **NEW**
+- [CAMARER@ 20H](https://careers.amrest.eu/LaTagliatella/job/MADRID-CAMARER%40-20H-28050/1381926555/)  
+  AmRest (La Tagliatella) · Madrid · To review · F&B and restaurants · **NEW**
+- [TRABAJA CON NOSOTROS - KFC Torrejón Corredor](https://careers.amrest.eu/KFC/job/TORREJ%C3%83%E2%80%9CN-D-ARDOZ-%28MADRID%29-TRABAJA-CON-NOSOTROS-KFC-Torrej%C3%B3n-Corredor-28850/1382627255/)  
+  AmRest (La Tagliatella) · Madrid · To review · F&B and restaurants · **NEW**
 - [Junior Assistant Manager (H/M)](https://jobs.bigmammagroup.com/jobs/8872440-junior-assistant-manager-h-m)  
   Big Mamma · Madrid · To review · F&B and restaurants · **NEW**
 - [Gestor Eventos hotel (media jornada)](https://cataloniahotels.teamtailor.com/jobs/8116019-gestor-eventos-hotel-media-jornada)  
@@ -174,12 +214,24 @@ Tap a title to open the page where you apply. Stars and Michelin: not confirmed 
   Meliá (Gran Meliá, ME, Meliá, INNSiDE) · Madrid · To review · Events and banqueting · **NEW**
 - [Conference Executive](https://careers.accor.com/global/en/job/conference-executive-in-sls-barcelona-barcelona-spain-jid-120181)  
   Accor (Sofitel, SLS, Hoxton, Novotel...) · Barcelona · To review · Other · **NEW**
+- [Masajista](https://careers.beaire.com/jobs/8742829-masajista)  
+  Aire Ancient Baths · Barcelona · To review · Other · **NEW**
+- [Masajista 18h](https://careers.beaire.com/jobs/8818006-masajista-18h)  
+  Aire Ancient Baths · Barcelona · To review · Other · **NEW**
+- [Masajista 30h](https://careers.beaire.com/jobs/8765220-masajista-30h)  
+  Aire Ancient Baths · Barcelona · To review · Other · **NEW**
+- [Salesforce Administrator](https://careers.beaire.com/jobs/8868173-salesforce-administrator)  
+  Aire Ancient Baths · Barcelona · To review · Other · **NEW**
+- [Personal hostelería IFEMA - 20 a 24 de Enero 2027](https://trabaja.areas.com/jobs/personal-hosteleria-ifema-20-a-24-de-enero-2027)  
+  Areas · Madrid · To review · Other · **NEW**
 - [ATENCIÓN AL CLIENTE](https://casinogranmadrid.viterbit.site/atencion-al-cliente-F52c60QtWmvl/)  
   Casino Gran Madrid · Madrid · To review · Other · **NEW**
 - [Gestor/a de Apartamentos Corporativos Madrid](https://join.com/companies/caterina/17032938-gestor-a-de-apartamentos-corporativos-madrid)  
   Caterina · Madrid · To review · Other · **NEW**
 - [Coordinador/a de Grupos - Eurostars Grand Marina 5\*](https://jobs.grupohotusa.com/job/Barcelona-Coordinadora-de-Grupos-Eurostars-Grand-Marina-5-Barc-Barcelona/1375862757/)  
   Eurostars / Grupo Hotusa · Barcelona · To review · Other · **NEW**
+- [Responsable de Call Center/Contact Center](https://jobs.h10hotels.com/jobs/responsable-de-call-center-contact-center)  
+  H10 Hotels · Barcelona · Manager · Other · **NEW**
 - [Guest Experience Expert - Renaissance Barcelona](https://careers.marriott.com/guest-experience-expert-renaissance-barcelona/job/P1-8047623-0)  
   Marriott (W, EDITION, Hotel Arts, Palace, AC...) · Barcelona · To review · Front office and guest relations · **NEW**
 - [W Insider Coordinator (Guest relations) - W Barcelona](https://careers.marriott.com/w-insider-coordinator-guest-relations-w-barcelona/job/P1-7955083-0)  
@@ -188,9 +240,32 @@ Tap a title to open the page where you apply. Stars and Michelin: not confirmed 
   Meliá (Gran Meliá, ME, Meliá, INNSiDE) · Barcelona · To review · Front office and guest relations · **NEW**
 - [Customer Experience Area Madrid](https://careers.melia.com/job/Madrid-Customer-Experience-Area-Madrid/1422180033/)  
   Meliá (Gran Meliá, ME, Meliá, INNSiDE) · Madrid · To review · Other · **NEW**
+- [OOCC Madrid Palladium PRO Rewards Unit Development Executive](https://jobs.palladiumhotelgroup.com/job/Pozuelo-de-Alarc%C3%B3n-OOCC-Madrid-Palladium-PRO-Rewards-Unit-Development-Executive-Madr-28224/1379652657/)  
+  Palladium Hotel Group · Madrid · To review · Other · **NEW**
+- [OOCC Madrid Palladium Rewards Activation Campaigns PMO Executive](https://jobs.palladiumhotelgroup.com/job/Pozuelo-de-Alarc%C3%B3n-OOCC-Madrid-Palladium-Rewards-Activation-Campaigns-PMO-Executive-Madr-28224/1379662557/)  
+  Palladium Hotel Group · Madrid · To review · Other · **NEW**
+- [OOCC Madrid Palladium Rewards Partnerships Specialist](https://jobs.palladiumhotelgroup.com/job/Pozuelo-de-Alarc%C3%B3n-OOCC-Madrid-Palladium-Rewards-Partnerships-Specialist-Madr-28224/1379655357/)  
+  Palladium Hotel Group · Madrid · To review · Other · **NEW**
+- [Aydte. recepción Residencias de Estudiantes](https://empleo.resa.es/jobs/aydte-recepcion-residencias-de-estudiantes-0811b64f-4e81-4eb5-9de6-c66879cb09a4)  
+  Resa (student residences) · Barcelona · To review · Front office and guest relations · **NEW**
+- [Aydte. recepción Residencias de Estudiantes](https://empleo.resa.es/jobs/aydte-recepcion-residencias-de-estudiantes-9f56a4ef-4f54-4b6d-8b58-1008cb23c0d1)  
+  Resa (student residences) · Madrid · To review · Front office and guest relations · **NEW**
+- [Aydte. recepción Residencias de Estudiantes (sustitución Baja IT)](https://empleo.resa.es/jobs/aydte-recepcion-residencias-de-estudiantes-sustitucion-baja-it-ed75550a-9b3a-4a36-9044-e41c8f539ab0)  
+  Resa (student residences) · Madrid · To review · Front office and guest relations · **NEW**
+- [Corporate Facilities Manager](https://careers.smartrental.com/jobs/8799749-corporate-facilities-manager)  
+  SmartRental · Madrid · Manager · Other · **NEW**
+- [Manager de Expansión - (Business Development Manager)](https://careers.smartrental.com/jobs/8900535-manager-de-expansion-business-development-manager)  
+  SmartRental · Madrid · Manager · Other · **NEW**
 - [Junior Development Manager Support (Hospitality / Hotels)](https://urban-input-group-sl.jobs.personio.com/job/2707797)  
   Urban Input Group · Barcelona · To review · Other · **NEW**
 
+## Failed today (their jobs are not closed)
+
+- Lopesan: ValueError: site map lists no Madrid or Barcelona job pages the bot can recognise
+- Tse Yang: site answered with error 410
+- Grupo La Fábrica: ValueError: no job links found on the careers page
+- Boa-Bao: ValueError: no job links found on the careers page
+- Regina Hotel Madrid: ValueError: no job links found on the careers page
 
 ## Check yourself
 
@@ -204,7 +279,6 @@ Tap a title to open the page where you apply. Stars and Michelin: not confirmed 
 - [ILUNION Hotels](https://ilunion.epreselec.com/Ofertas/Ofertas.aspx): the page is protected by a CAPTCHA
 - [Compass Group](https://compassgroup.epreselec.com/Ofertas/Ofertas.aspx): the page is protected by a CAPTCHA
 - [Hilton](https://jobs.hilton.com): its site map does not list the jobs
-- [RIU Hotels & Resorts](https://jobs.riu.com): the bot cannot see which jobs are in Madrid or Barcelona
 - [Hyatt](https://careers.hyatt.com): the site refuses bots
 - [IHG (InterContinental, Kimpton)](https://careers.ihg.com): the site refuses bots
 - [citizenM](https://citizenm.pinpointhq.com): the site's rules do not allow bots
