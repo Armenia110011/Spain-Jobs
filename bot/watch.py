@@ -8,8 +8,8 @@ from .rules import norm, has, city, level, department, group
 
 # job boards and sites that do not want bots: never opened here
 NEVER = r"linkedin|indeed|infojobs|turijobs|jobleads|hosco|hosteleo|jobtoday|harri\.com|smartrecruiters|epreselec|necesitocamarero|randstad|infoempleo|join\.chat|whatsapp|facebook|instagram|google\.|cheerfy"
-ELSEWHERE = ["valencia", "sevilla", "malaga", "marbella", "ibiza", "eivissa", "mallorca", "palma", "menorca", "tenerife", "lanzarote", "fuerteventura", "gran canaria", "bilbao", "zaragoza", "alicante", "murcia", "granada", "cordoba", "toledo", "girona", "tarragona", "sitges", "lleida", "san sebastian", "donostia", "santander", "cadiz", "almeria", "andorra", "lisboa", "lisbon", "porto", "paris", "london", "berlin", "milan", "roma", "miami", "dubai", "mexico", "salamanca", "valladolid", "vigo", "coruna", "oviedo", "gijon", "pamplona", "logrono", "huelva", "burgos", "castellon", "benidorm", "costa brava", "punta cana"]
-NOT_A_JOB = r"[?!¿¡\"“”@:]|\.$|tratamiento|privacidad|cookie|\b(nuestr|tu|tus|your|our|ser|somos|eres|mi|soy)\w*\b|^-|^(el|la|los|las|the|un|una|si|por|como|about|meet)\b|experiencia|funciones|requisit|formulario|whats"
+ELSEWHERE = ["valencia", "sevilla", "malaga", "marbella", "ibiza", "eivissa", "mallorca", "palma", "menorca", "tenerife", "lanzarote", "fuerteventura", "gran canaria", "bilbao", "zaragoza", "alicante", "murcia", "granada", "cordoba", "toledo", "girona", "tarragona", "sitges", "lleida", "san sebastian", "donostia", "santander", "cadiz", "almeria", "andorra", "lisboa", "lisbon", "porto", "paris", "london", "berlin", "milan", "roma", "miami", "dubai", "mexico", "salamanca", "valladolid", "vigo", "coruna", "oviedo", "gijon", "pamplona", "logrono", "huelva", "burgos", "castellon", "benidorm", "costa brava", "punta cana", "brussels", "bruselas", "bruxelles", "prague", "praga", "vienna", "amsterdam", "nice", "marrakech", "riyadh", "saudi", "vietnam", "vietnamese", "doha", "germany", "france", "italy", "portugal"]
+NOT_A_JOB = r"[?!¿¡\"“”@:]|\.$|tratamiento|privacidad|cookie|\b(nuestr|tu|tus|your|our|ser|somos|eres|mi|soy)\w*\b|^-|^(el|la|los|las|the|un|una|si|por|como|about|meet)\b|experiencia|funciones|requisit|formulario|whats|^(de|ayudar|gerer|gérer|toggle|juego) |^(2a |2o )?\w+ de sala de | — |^\w+ \w+ [–—-] |tag manager|group$|hotels$"
 
 
 def spoken(x):
@@ -37,8 +37,14 @@ def titles(page, text, site, cfg):
             continue
         h = re.search(r"href=[\"']([^\"'#]+)", m.group(2) + m.group(3)) or re.match(r"(?is).{0,600}?<a[^>]+href=[\"']([^\"'#]+)", text[m.end():])
         u = urljoin(page, html.unescape(h.group(1))) if h and m.group(1) == "a" else page
-        out.setdefault((norm(t), where), (t, u if u.startswith("http") and not re.search(NEVER, u, re.I) else page, where))
-    return list(out.values())
+        if norm(t) in ("responsable", "encargado", "manager", "director", "hot manager", "supervisor"):
+            continue        # a word, not a clear vacancy
+        named = bool(city(t, cfg) or city(near, cfg))
+        out.setdefault((norm(t), where), (t, u if u.startswith("http") and not re.search(NEVER, u, re.I) else page, where, named))
+    found = list(out.values())
+    if len(found) > 8:        # a worldwide list: keep only jobs that name our cities themselves
+        found = [f for f in found if f[3]]
+    return [f[:3] for f in found]
 
 
 def one(site, cfg):
