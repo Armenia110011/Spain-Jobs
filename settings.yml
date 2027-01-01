@@ -32,7 +32,7 @@ levels:                # first level that matches wins
 
 always_exclude: [internshipp, intern, interns, internship, internships, practicas, trainee, trainees, trainee programme, becario, beca, apprentice, aprendiz, working student, estudiante, supervisor, supervisora, supervisores]
 never_manager: [jefe de partida, jefe de rango, jefe de sector, chef de partie, chef de rang, demi chef, night auditor]
-exclude_if_no_manager_word: [waiter, waitress, waiters, server, camarero, camarera, camareros, runner, commis, ayudante, auxiliar, receptionist, recepcionista, recepcionistas, botones, bellboy, bellman, host, hostess, cocinero, cocinera, cocineros, cook, barista, barman, bartender, barback, mozo, limpieza, cleaner, room attendant, housekeeping attendant, attendant, valet, agent, agente, clerk, friegaplatos, dishwasher, steward, kitchen porter, porter, doorman, tecnico de mantenimiento, maintenance technician, repartidor, rider, dependiente, team member, crew, socorrista, lifeguard, therapist, terapeuta, pastelero, oficial, animador, administrativo, administratiu, contable, tecnico, tecnic, monitor, monitors, "personal (de|equipo|mantenimiento)", dependientes, sushiman, "mantenimiento y", "especialista mantenimiento", equip, candidatura]
+exclude_if_no_manager_word: [waiter, waitress, waiters, server, camarero, camarera, camareros, runner, commis, ayudante, auxiliar, receptionist, recepcionista, recepcionistas, botones, bellboy, bellman, host, hostess, cocinero, cocinera, cocineros, cook, barista, barman, bartender, barback, mozo, limpieza, cleaner, room attendant, housekeeping attendant, attendant, valet, agent, agente, clerk, friegaplatos, dishwasher, steward, kitchen porter, porter, doorman, tecnico de mantenimiento, maintenance technician, repartidor, rider, dependiente, team member, crew, socorrista, lifeguard, therapist, terapeuta, pastelero, oficial, animador, administrativo, administratiu, contable, tecnico, tecnic, monitor, monitors, "personal (de|equipo|mantenimiento)", dependientes, sushiman, "mantenimiento y", "especialista mantenimiento", equip, candidatura, abogado, interiorista, interiorsta, delineante, florist, bellhop, fisioterapeuta, night audit, housekeeper, "quieres trabajar"]
 send_to_review: ["junior [a-z ]*manager", turno, shift, assistant to, management assistant, asistente de direccion, community manager, account manager, team leader, project manager, product manager]
 
 departments:           # first match wins
@@ -45,7 +45,7 @@ departments:           # first match wins
   Housekeeping: [housekeeping, housekeeper, gobernanta, gobernante, subgobernanta, pisos, laundry, lavanderia]
   Revenue and reservations: [revenue, reservations, reservation, reservas, distribution]
   Sales and marketing: [sales, ventas, comercial, marketing, membership, communications, comunicacion, pr, brand, digital, ecommerce]
-  HR and training: [hr, human resources, people, rrhh, recursos humanos, training, formacion, talent, talento, learning]
+  HR and training: [hr, payroll, nominas, human resources, people, rrhh, recursos humanos, training, formacion, talent, talento, learning]
   Finance: [finance, finanzas, financial, financiero, accounting, contable, controller, administracion, compras, purchasing, procurement]
   Engineering and quality: [engineering, mantenimiento, maintenance, quality, calidad, sustainability, it, sistemas, security, seguridad]
   Rooms: [rooms, room division, alojamiento]

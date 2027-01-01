@@ -7,6 +7,7 @@ def norm(s):
     s = re.sub(r"\bfood (?:and|&|y) beverages?\b|\bf ?(?:&|and|y) ?b\b|\balimentos y bebidas\b|\ba ?& ?b\b|\bfnb\b", "f&b", s)
     s = re.sub(r"(\w)\s?[/(]-?(?:a|as|o|os|ra|ora|e|es)\b\)?", r"\1", s)        # Jefe/a, Director(a)
     s = re.sub(r"\b2[ºª°.]?[oa]? (?=maitre|jefe|de cocina|chef)", "segundo ", s)
+    s = re.sub(r"\bmgr\b", "manager", s)
     return re.sub(r"\s+", " ", re.sub(r"[^\w&' ]", " ", s)).strip()
 
 

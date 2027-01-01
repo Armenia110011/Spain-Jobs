@@ -53,6 +53,8 @@ def get(url, **kw):
     if r.status_code in (401, 403, 405, 429):
         raise Blocked(f"{urlsplit(url).netloc} refused the bot ({r.status_code})")
     r.raise_for_status()
+    if "charset" not in r.headers.get("content-type", "").lower():
+        r.encoding = "utf-8"
     final = r.url
     if urlsplit(final).netloc != urlsplit(url).netloc and not robots(final).can_fetch(UA, final):
         raise Blocked(f"robots.txt does not allow {urlsplit(final).netloc}")

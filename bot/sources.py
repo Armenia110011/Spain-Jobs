@@ -14,9 +14,9 @@ def clean(t):
     return re.sub(r"\s+", " ", re.sub(r"\|\s*(?=\|)", "", t)).strip(" |-")
 
 
-def job(title, location, url, posted="", employer=None):
+def job(title, location, url, posted="", employer=None, place=""):
     return dict(title=clean(title), location=(location or "").strip(),
-                url=url, posted=(posted or "")[:25], employer=employer)
+                url=url, posted=(posted or "")[:25], employer=employer, place=clean(place))
 
 
 def greenhouse(i, _):
@@ -128,14 +128,16 @@ def details(urls, simple=False):
         if not p and t:             # older label style: the city is in the page address
             out.append(job(t.group(1), unquote(urlsplit(u).path).replace("-", " "), u))
             continue
-        h1 = re.search(r"<h1[^>]*>(.*?)</h1>", text, re.S)
+        h1 = re.search(r"<h1[^>]*>(.*?)</h1>", text, re.S) or re.search(r"<title>[^<|]*\|([^<]+)</title>", text)
         if not p and simple and h1:
-            out.append(job(re.sub("<.*?>", " ", h1.group(1)), unquote(urlsplit(u).path).replace("-", " "), u))
+            city = re.findall(r">\s*(Madrid|Barcelona)\s*<", text)[:1]
+            out.append(job(re.sub("<.*?>", " ", h1.group(1)), ", ".join([unquote(urlsplit(u).path).replace("-", " ")] + city), u))
             continue
         if not p:
             missing += 1
             continue
-        out.append(job(p.get("title"), where(p), u, str(p.get("datePosted") or "")))
+        org = p.get("hiringOrganization")
+        out.append(job(p.get("title"), where(p), u, str(p.get("datePosted") or ""), place=str(org.get("name") or "") if isinstance(org, dict) else ""))
     if missing:
         raise ValueError(f"{missing} of {len(urls)} job pages could not be understood")
     return out
@@ -147,7 +149,7 @@ def linked(page, pattern, cfg=None):
     urls = sorted(u for u in urls if re.search(pattern, u))
     if not urls and not re.search(r"no (hay|tenemos|open|current)|sin ofertas|0 (jobs|ofertas)|no jobs|próximamente|actualmente no", text, re.I):
         raise ValueError("no job links found on the careers page")
-    return details(not_junior(urls, cfg) if cfg else urls)
+    return details(not_junior(urls, cfg) if cfg else urls, bool(cfg and cfg["employer"].get("simple")))
 
 
 def links(i, cfg):

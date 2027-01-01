@@ -27,6 +27,12 @@ def key(employer, title, c):
     return f"{norm(employer)}|{norm(title)}|{c}"
 
 
+def place(r, e):
+    """The hotel or restaurant name, when the page gives one and the title does not already say it."""
+    p = r.get("place") or ""
+    return "" if not p or len(p) > 60 or norm(p) in norm(r["title"] + " " + e["name"]) else p
+
+
 def merge(old, results, cfg, today):
     """old: {key: job}. Returns the new {key: job} and the list of sources that failed."""
     found, ok, failed = {}, set(), []
@@ -50,7 +56,7 @@ def merge(old, results, cfg, today):
             dep = department(r["title"], cfg, kind)
             j = found.setdefault(k, dict(title=r["title"], company=emp, group_name=e["name"], city=c, level=lvl, department=dep,
                  employer_type=e.get("type", "not confirmed"), stars=e.get("stars", "not confirmed"), michelin=e.get("michelin", "not confirmed"),
-                 luxury=bool(e.get("luxury")), group=group(r["title"], lvl, dep, cfg, kind), posted=r["posted"], url=r["url"], sources=[], links=[]))
+                 luxury=bool(e.get("luxury")), group=group(r["title"], lvl, dep, cfg, kind), posted=r["posted"], place=place(r, e), url=r["url"], sources=[], links=[]))
             if r["url"] not in j["links"]:
                 j["links"].append(r["url"])
             if sid not in j["sources"]:
@@ -106,8 +112,8 @@ def listing(jobs, run):
 
 def page(jobs, run, market):
     """The phone page. Everything it needs is inside one file."""
-    keep = ("title", "company", "city", "level", "department", "group", "url", "status", "first_seen")
-    data = dict(jobs=[{k: j[k] for k in keep} for j in sorted(jobs, key=order) if j["status"] != "Closed"], finished=run["finished"],
+    keep = ("title", "place", "company", "city", "level", "department", "group", "url", "status", "first_seen")
+    data = dict(jobs=[{k: j.get(k, "") for k in keep} for j in sorted(jobs, key=order) if j["status"] != "Closed"], finished=run["finished"],
                 check=[dict(name=e["name"], url=e["check_yourself"], why=e["why"]) for e in run["check_yourself"]]
                 + [dict(name=f["name"], url="https://" + f["source"].split(":", 1)[1], why="could not be read today: " + f["error"]) for f in run["failed"] if f["blocked"]], missing=market, groups=GROUPS)
     return open("bot/page.html").read().replace("__DATA__", json.dumps(data, ensure_ascii=False).replace("<", "\\u003c"))

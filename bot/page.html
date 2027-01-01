@@ -23,7 +23,7 @@ const CITIES=["Madrid","Barcelona","Both"],plural=(n,w)=>n+" "+(n==1?w:w=="compa
 $("city").innerHTML=CITIES.map(c=>`<button data-c="${c}">${c}</button>`).join("");
 $("kind").innerHTML='<option value="0">All management</option>'+Object.entries(D.groups).map(([k,v])=>`<option value="${k}">${E(v)}</option>`).join("");
 const inCity=c=>S.city=="Both"||c.includes(S.city);
-const line=(j,co)=>`<a class="j" href="${E(j.url)}" target="_blank" rel="noopener"><b>${E(j.title)}</b><small>${co?E(j.company)+" · ":""}${S.city=="Both"||j.city.includes("+")?E(j.city)+" · ":""}${j.group==4?"Level unclear":E(j.level)} · ${E(j.department)}${j.url.includes("adzuna")?" · Jobs by Adzuna":""}</small>${j.group==1?'<br><span class="best">Best match</span>':""}</a>`;
+const line=(j,co)=>`<a class="j" href="${E(j.url)}" target="_blank" rel="noopener"><b>${E(j.title)}</b><small>${j.place?E(j.place)+" · ":""}${co?E(j.company)+" · ":""}${S.city=="Both"||j.city.includes("+")?E(j.city)+" · ":""}${j.group==4?"Level unclear":E(j.level)} · ${E(j.department)}${j.url.includes("adzuna")?" · Jobs by Adzuna":""}</small>${j.group==1?'<br><span class="best">Best match</span>':""}</a>`;
 function jobs(){const q=$("q").value.trim().toLowerCase(),k=+$("kind").value;
  const js=D.jobs.filter(j=>inCity(j.city)&&(k?j.group==k:j.group<4)&&(!q||(j.title+" "+j.company+" "+j.department).toLowerCase().includes(q))),by={};
  js.forEach(j=>(by[j.company]??=[]).push(j));const cs=Object.keys(by).sort((a,b)=>by[b].length-by[a].length||a.localeCompare(b)),best=js.filter(j=>j.group==1),rev=D.jobs.filter(j=>inCity(j.city)&&j.group==4).length;
