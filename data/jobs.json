@@ -453,6 +453,56 @@
   "status": "New"
  },
  {
+  "title": "Jefe de Barra de Ostras",
+  "company": "La Parada",
+  "group_name": "La Parada",
+  "city": "Barcelona",
+  "level": "Head of department",
+  "department": "F&B and restaurants",
+  "employer_type": "Restaurant",
+  "stars": "not confirmed",
+  "michelin": "not confirmed",
+  "luxury": false,
+  "group": 2,
+  "posted": "",
+  "place": "",
+  "url": "https://www.elnacionalbcn.com/ofertas-trabajo/",
+  "sources": [
+   "page:https://www.elnacionalbcn.com/ofertas-trabajo/"
+  ],
+  "links": [
+   "https://www.elnacionalbcn.com/ofertas-trabajo/"
+  ],
+  "first_seen": "2027-01-01",
+  "last_seen": "2027-01-01",
+  "status": "New"
+ },
+ {
+  "title": "Director/a de restaurante",
+  "company": "La Pescadería",
+  "group_name": "La Pescadería",
+  "city": "Madrid",
+  "level": "Director",
+  "department": "F&B and restaurants",
+  "employer_type": "Restaurant",
+  "stars": "not confirmed",
+  "michelin": "not confirmed",
+  "luxury": false,
+  "group": 2,
+  "posted": "",
+  "place": "",
+  "url": "https://www.lamuccacompany.com/trabaja-con-nosotros/",
+  "sources": [
+   "page:https://www.lamuccacompany.com/trabaja-con-nosotros/"
+  ],
+  "links": [
+   "https://www.lamuccacompany.com/trabaja-con-nosotros/"
+  ],
+  "first_seen": "2027-01-01",
+  "last_seen": "2027-01-01",
+  "status": "New"
+ },
+ {
   "title": "Gerente de Restaurante - Lateral Madrid",
   "company": "Lateral",
   "group_name": "Lateral",
@@ -597,6 +647,31 @@
   ],
   "links": [
    "https://careers.melia.com/job/Madrid-Food-&-Beverage-Manager-Meli%C3%A1-Madrid-Princesa/1462094633/"
+  ],
+  "first_seen": "2027-01-01",
+  "last_seen": "2027-01-01",
+  "status": "New"
+ },
+ {
+  "title": "Jefe de Sala",
+  "company": "Senyor Parellada",
+  "group_name": "Senyor Parellada",
+  "city": "Barcelona",
+  "level": "Head of department",
+  "department": "F&B and restaurants",
+  "employer_type": "Restaurant",
+  "stars": "not confirmed",
+  "michelin": "not confirmed",
+  "luxury": false,
+  "group": 2,
+  "posted": "",
+  "place": "",
+  "url": "https://grupoisabellas.com/es/job-openings/",
+  "sources": [
+   "page:https://grupoisabellas.com/es/job-openings/"
+  ],
+  "links": [
+   "https://grupoisabellas.com/es/job-openings/"
   ],
   "first_seen": "2027-01-01",
   "last_seen": "2027-01-01",
