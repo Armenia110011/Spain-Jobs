@@ -22,16 +22,16 @@ best_match:            # shown first
   - assistant maitre
 
 levels:                # first level that matches wins
-  Assistant manager: [assistant manager, assistant general manager, assistant director, "assistant [a-z& ]{1,40} manager", "assistant [a-z& ]{1,40} director", deputy, subdirector, subdireccion, subjefe, "segundo (maitre|jefe|de cocina)", "2o (maitre|jefe|de cocina)", sous chef, subgobernanta, assistant executive housekeeper, assistant head, "adjunto a? ?(la |al )?(direccion|director|jefe)", duty manager, night manager, jefe de noche]
+  Assistant manager: [assistant manager, assistant general manager, assistant director, "assistant [a-z& ]{1,40} manager", "assistant [a-z& ]{1,40} director", deputy, subdirector, subdireccion, subjefe, "segundos? (maitre|jefe|de cocina)", "2o (maitre|jefe|de cocina)", sous chef, subgobernanta, assistant executive housekeeper, assistant head, "adjunto a? ?(la |al )?(direccion|director|jefe|responsable)", duty manager, night manager, jefe de noche]
   General manager: [general manager, director general, hotel manager, "director (de|del) hotel", "hotel director", managing director, cluster general manager]
   Director: [director, directora, direccion de, vice president, vp, chief]
   Head of department: [head, jefe, jefa, executive chef, chef ejecutivo, head chef, executive housekeeper, gobernanta, gobernante, maitre, "chef de cocina"]
-  Manager: [manager, gerente, encargado, encargada, responsable]
+  Manager: [manager, gerente, encargado, encargada, encargados, responsable, subgerente]
 
-always_exclude: [intern, interns, internship, internships, practicas, trainee, trainees, trainee programme, becario, beca, apprentice, aprendiz, working student, estudiante, supervisor, supervisora, supervisores]
+always_exclude: [internshipp, intern, interns, internship, internships, practicas, trainee, trainees, trainee programme, becario, beca, apprentice, aprendiz, working student, estudiante, supervisor, supervisora, supervisores]
 never_manager: [jefe de partida, jefe de rango, jefe de sector, chef de partie, chef de rang, demi chef, night auditor]
-exclude_if_no_manager_word: [waiter, waitress, waiters, server, camarero, camarera, camareros, runner, commis, ayudante, auxiliar, receptionist, recepcionista, recepcionistas, botones, bellboy, bellman, host, hostess, cocinero, cocinera, cocineros, cook, barista, barman, bartender, barback, mozo, limpieza, cleaner, room attendant, housekeeping attendant, attendant, valet, agent, agente, clerk, friegaplatos, dishwasher, steward, kitchen porter, porter, doorman, tecnico de mantenimiento, maintenance technician, repartidor, rider, dependiente, team member, crew, socorrista, lifeguard, therapist, terapeuta, pastelero, oficial]
-send_to_review: [turno, shift, assistant to, management assistant, asistente de direccion, community manager, account manager, team leader, project manager, product manager]
+exclude_if_no_manager_word: [waiter, waitress, waiters, server, camarero, camarera, camareros, runner, commis, ayudante, auxiliar, receptionist, recepcionista, recepcionistas, botones, bellboy, bellman, host, hostess, cocinero, cocinera, cocineros, cook, barista, barman, bartender, barback, mozo, limpieza, cleaner, room attendant, housekeeping attendant, attendant, valet, agent, agente, clerk, friegaplatos, dishwasher, steward, kitchen porter, porter, doorman, tecnico de mantenimiento, maintenance technician, repartidor, rider, dependiente, team member, crew, socorrista, lifeguard, therapist, terapeuta, pastelero, oficial, animador, administrativo, administratiu, contable, tecnico, tecnic, monitor, monitors]
+send_to_review: ["junior [a-z ]*manager", turno, shift, assistant to, management assistant, asistente de direccion, community manager, account manager, team leader, project manager, product manager]
 
 departments:           # first match wins
   Kitchen: [chef, kitchen, cocina, culinary, pastry, pasteleria]

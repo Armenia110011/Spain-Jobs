@@ -12,7 +12,7 @@ def test_levels():
         "General Manager": "General manager", "Maître / Jefe de sala": "Head of department", "Director/a de Hotel": "General manager",
         "Sous Chef": "Assistant manager", "Housekeeping Supervisor": None, "F&B Intern": None, "Camarero/a": None, "Jefe/a de Partida": None,
         "Chef de Partie": None, "Prácticas Recepción": None, "Recepcionista": None, "Management Trainee Programme": None,
-        "Encargado de turno": "To review", "Sommelier": "To review", "Comercial Eventos hotel": "To review", "Management Assistant": "To review"}.items():
+        "Recepcionista turno noche": None, "Técnico/a de Sistemas": None, "Encargados/as de Cocina": "Manager", "Segundos/as de cocina": "Assistant manager", "Junior Development Manager Support": "To review", "Encargado de turno": "To review", "Sommelier": "To review", "Comercial Eventos hotel": "To review", "Management Assistant": "To review"}.items():
         assert level(t, C) == want, (t, level(t, C))
 
 
@@ -21,6 +21,12 @@ def test_city_and_group():
     assert city("Palma, Spain", C) is None and city("Comunidad de Madrid", C) == "Madrid"
     g = lambda t: group(t, level(t, C), department(t, C), C)
     assert [g(t) for t in ("Assistant F&B Manager", "Subdirector/a Restaurante", "Segundo Maître", "Assistant Director of Food & Beverage", "Restaurant Manager", "Revenue Manager", "Sommelier")] == [1, 1, 1, 1, 2, 3, 4]
+
+
+def test_restaurant_assistant_manager_is_best_match():
+    t = "MR PORTER - Assistant Manager"
+    assert group(t, level(t, C), department(t, C, "Restaurant group"), C, "Restaurant group") == 1
+    assert group(t, level(t, C), department(t, C, "Hotel"), C, "Hotel") == 3
 
 
 def test_open_closed_failed():

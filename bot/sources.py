@@ -4,7 +4,7 @@ import gzip, html, json, os, re
 import xml.etree.ElementTree as ET
 from urllib.parse import urljoin, urlsplit, unquote
 from . import net
-from .rules import norm
+from .rules import level, norm
 
 MAX_PAGES = 120     # most job pages opened for one employer in one run
 
@@ -118,6 +118,10 @@ def details(urls):
                 continue
             raise
         p = next(postings(text), None)
+        t = re.search(r'itemprop="title"[^>]*>([^<]+)', text)
+        if not p and t:             # older label style: the city is in the page address
+            out.append(job(t.group(1), unquote(urlsplit(u).path).replace("-", " "), u))
+            continue
         if not p:
             missing += 1
             continue
@@ -141,7 +145,21 @@ def linked(page, pattern):
 
 
 def factorial(i, _):
-    return linked(f"https://{i}.factorial.es/", r"/job_posting/")
+    """Title and city are both on the list page, so one visit is enough."""
+    text = net.get(f"https://{i}.factorial.es/").text
+    out = []
+    for block in re.findall(r"<li class=['\"]job-offer-item.*?</li>", text, re.S):
+        u = re.search(r"data-job-postings-url=['\"]([^'\"]+)", block)
+        loc = re.search(r"data-location-key=['\"]([^'\"]*)", block)
+        t = re.search(r"factorial__headingFontFamily[^>]*>(.*?)<", block, re.S)
+        if not u:
+            continue        # "send us your CV" box, not a real job
+        if not (loc and t):
+            raise ValueError("the page layout changed")
+        out.append(job(t.group(1), loc.group(1).replace("city:", ""), u.group(1)))
+    if not out and "/job_posting/" in text:
+        raise ValueError("the page layout changed")
+    return out
 
 
 def join(i, _):
@@ -149,7 +167,7 @@ def join(i, _):
 
 
 def sitemap(i, cfg):
-    """Big careers sites: read the site's own map, open only Madrid/Barcelona job pages."""
+    """Big careers sites: read the site's own map, open only Madrid/Barcelona pages that are not junior jobs."""
     rp = net.robots(f"https://{i}/")
     todo, urls, read = list(rp.site_maps() or [f"https://{i}/sitemap.xml"]), set(), 0
     todo = [t for t in todo if urlsplit(t).netloc == i]
@@ -168,7 +186,8 @@ def sitemap(i, cfg):
             urls |= {u for u in locs if re.search(r"/jobs?/", u) and any(c in norm(unquote(u)) for c in cities)}
     if not urls:
         raise ValueError("site map lists no Madrid or Barcelona job pages the bot can recognise")
-    return details(sorted(urls))
+    wanted = [u for u in sorted(urls) if level(unquote(urlsplit(u).path).replace("-", " ").replace("/", " "), cfg)]
+    return details(wanted)
 
 
 def adzuna(_, cfg):

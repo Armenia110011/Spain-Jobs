@@ -5,7 +5,7 @@ import re, unicodedata
 def norm(s):
     s = "".join(c for c in unicodedata.normalize("NFKD", s or "") if not unicodedata.combining(c)).lower()
     s = re.sub(r"\bfood (?:and|&|y) beverages?\b|\bf ?(?:&|and|y) ?b\b|\balimentos y bebidas\b|\ba ?& ?b\b|\bfnb\b", "f&b", s)
-    s = re.sub(r"(\w)\s?[/(]-?(?:a|as|o|os|ra|ora|e)\b\)?", r"\1", s)        # Jefe/a, Director(a)
+    s = re.sub(r"(\w)\s?[/(]-?(?:a|as|o|os|ra|ora|e|es)\b\)?", r"\1", s)        # Jefe/a, Director(a)
     s = re.sub(r"\b2[ºª°.]?[oa]? (?=maitre|jefe|de cocina|chef)", "segundo ", s)
     return re.sub(r"\s+", " ", re.sub(r"[^\w&' ]", " ", s)).strip()
 
@@ -26,7 +26,7 @@ def level(title, cfg):
     t = norm(title)
     if has(t, cfg["always_exclude"]) or has(t, cfg["never_manager"]):
         return None
-    if has(t, cfg["send_to_review"]):
+    if has(t, cfg["send_to_review"]) and not has(t, cfg["exclude_if_no_manager_word"]):
         return "To review"
     for name, words in cfg["levels"].items():
         if has(t, words):
@@ -34,15 +34,20 @@ def level(title, cfg):
     return None if has(t, cfg["exclude_if_no_manager_word"]) else "To review"
 
 
-def department(title, cfg):
+def department(title, cfg, employer_type=""):
     t = norm(title)
-    return next((d for d, w in cfg["departments"].items() if has(t, w)), "Other")
+    dep = next((d for d, w in cfg["departments"].items() if has(t, w)), "Other")
+    if employer_type.startswith("Restaurant") and dep in ("Other", "Operations and general management"):
+        return "F&B and restaurants"
+    return dep
 
 
-def group(title, lvl, dep, cfg):
+def group(title, lvl, dep, cfg, employer_type=""):
     t = re.sub(r" (de|del|la|of) ", " ", norm(title))
     if lvl == "To review":
         return 4
     if has(t, [re.sub(r" (de|del|la|of) ", " ", norm(b)) for b in cfg["best_match"]]):
         return 1
+    if employer_type.startswith("Restaurant") and has(t, ["assistant manager", "assistant general manager", "subdirector", "subgerente"]):
+        return 1        # at a restaurant this is the Assistant Restaurant Manager
     return 2 if dep in cfg["fnb_departments"] else 3

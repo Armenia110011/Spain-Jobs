@@ -30,6 +30,6 @@ jobs:
         run: |
           git config user.name "job-bot"
           git config user.email "job-bot@users.noreply.github.com"
-          git add data JOBS.md
+          git add data docs JOBS.md
           git commit -m "Daily job search results" || exit 0
           git pull --rebase && git push

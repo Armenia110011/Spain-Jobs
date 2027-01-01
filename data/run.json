@@ -1,0 +1,138 @@
+{
+ "finished": "2027-01-01 15:44",
+ "started_by": "manual",
+ "connected": 16,
+ "failed": [
+  {
+   "name": "Wingstop España",
+   "source": "teamtailor:wingspain",
+   "error": "site could not be reached",
+   "blocked": false
+  },
+  {
+   "name": "Omicron Hotels",
+   "source": "workable:omicron-hotels",
+   "error": "site could not be reached",
+   "blocked": false
+  },
+  {
+   "name": "Wecamp",
+   "source": "factorial:wecamp",
+   "error": "site could not be reached",
+   "blocked": false
+  },
+  {
+   "name": "Ehogroup",
+   "source": "factorial:ehogroup",
+   "error": "site could not be reached",
+   "blocked": false
+  },
+  {
+   "name": "Grupo Equo",
+   "source": "factorial:grupoequo",
+   "error": "site could not be reached",
+   "blocked": false
+  },
+  {
+   "name": "Roc Hotels",
+   "source": "factorial:roc-hotels",
+   "error": "site could not be reached",
+   "blocked": false
+  },
+  {
+   "name": "Seaside Collection",
+   "source": "factorial:seaside-collection",
+   "error": "site could not be reached",
+   "blocked": false
+  },
+  {
+   "name": "Grupo Restalia",
+   "source": "factorial:gruporestalia",
+   "error": "site could not be reached",
+   "blocked": false
+  },
+  {
+   "name": "Gastroportal",
+   "source": "factorial:gastroportal",
+   "error": "site could not be reached",
+   "blocked": false
+  },
+  {
+   "name": "RIU Hotels & Resorts",
+   "source": "sitemap:jobs.riu.com",
+   "error": "site could not be reached",
+   "blocked": false
+  }
+ ],
+ "check_yourself": [
+  {
+   "name": "Accor",
+   "type": "Hotel chain",
+   "check_yourself": "https://careers.accor.com",
+   "why": "its job system tells bots to stay out"
+  },
+  {
+   "name": "Radisson Hotel Group",
+   "type": "Hotel chain",
+   "check_yourself": "https://careers.smartrecruiters.com/RHG",
+   "why": "its job system tells bots to stay out"
+  },
+  {
+   "name": "Motel One",
+   "type": "Hotel chain",
+   "check_yourself": "https://careers.smartrecruiters.com/MotelOne",
+   "why": "its job system tells bots to stay out"
+  },
+  {
+   "name": "DO & CO",
+   "type": "Catering and events",
+   "check_yourself": "https://careers.smartrecruiters.com/DOCO1",
+   "why": "its job system tells bots to stay out"
+  },
+  {
+   "name": "Relais & Châteaux",
+   "type": "Hotel chain",
+   "check_yourself": "https://careers.smartrecruiters.com/RelaisChateaux",
+   "why": "its job system tells bots to stay out"
+  },
+  {
+   "name": "Mandarin Oriental",
+   "type": "Hotel chain",
+   "check_yourself": "https://careers.mandarinoriental.com",
+   "why": "the site refuses to show its rules for bots, so the bot stays out"
+  },
+  {
+   "name": "Marriott",
+   "type": "Hotel chain",
+   "check_yourself": "https://careers.marriott.com",
+   "why": "job addresses do not show the city; needs its own reader"
+  }
+ ],
+ "read": {
+  "greenhouse:sohohouseco": 213,
+  "greenhouse:thesocialhub": 97,
+  "teamtailor:nomade": 19,
+  "teamtailor:cataloniahotels": 100,
+  "teamtailor:hesperiaworld": 54,
+  "teamtailor:florentine": 0,
+  "recruitee:theentouragegroup": 100,
+  "personio:urban-input-group-sl": 1,
+  "factorial:gruprv": 11,
+  "factorial:feelathome": 3,
+  "factorial:leroomservice": 0,
+  "factorial:teresacarlesflaxandkale": 10,
+  "factorial:gruponomo": 8,
+  "factorial:grupo-gastroadictos": 19,
+  "join:myspacebarcelona": 2,
+  "sitemap:euamcareers.minorhotels.com": 23
+ },
+ "open": 41,
+ "new": 41,
+ "closed_today": 0,
+ "groups": {
+  "Best match": 2,
+  "Other F&B management": 4,
+  "All other departments": 18,
+  "To review": 17
+ }
+}
