@@ -1,5 +1,5 @@
 {
- "finished": "2027-01-01 16:46",
+ "finished": "2027-01-01 16:48",
  "started_by": "push",
  "connected": 51,
  "failed": [
@@ -8,27 +8,6 @@
    "source": "sitemap:barcelo.wd3.myworkdayjobs.com",
    "error": "barcelo.wd3.myworkdayjobs.com refused the bot (429)",
    "blocked": true,
-   "tried": "2027-01-01"
-  },
-  {
-   "name": "SSP Spain",
-   "source": "sitemap:careers.foodtravelexperts.com",
-   "error": "ValueError: site map lists no Madrid or Barcelona job pages the bot can recognise",
-   "blocked": false,
-   "tried": "2027-01-01"
-  },
-  {
-   "name": "citizenM",
-   "source": "pinpoint:citizenm",
-   "error": "the site's rules (robots.txt) do not allow bots here",
-   "blocked": true,
-   "tried": "2027-01-01"
-  },
-  {
-   "name": "Aspasios",
-   "source": "factorial:aspasios",
-   "error": "site answered with error 404",
-   "blocked": false,
    "tried": "2027-01-01"
   }
  ],
@@ -104,6 +83,54 @@
    "type": "Hotel chain",
    "check_yourself": "https://careers.ihg.com",
    "why": "the site refuses bots"
+  },
+  {
+   "name": "citizenM",
+   "type": "Hotel chain",
+   "check_yourself": "https://citizenm.pinpointhq.com",
+   "why": "the site's rules do not allow bots"
+  },
+  {
+   "name": "Zuma Madrid",
+   "type": "Fine dining",
+   "check_yourself": "https://harri.com/Zuma-Madrid",
+   "why": "its jobs are on Harri, which forbids bots"
+  },
+  {
+   "name": "Generator",
+   "type": "Hostel chain",
+   "check_yourself": "https://harri.com/Generator-All-Brands",
+   "why": "its jobs are on Harri, which forbids bots"
+  },
+  {
+   "name": "Iberostar",
+   "type": "Hotel chain",
+   "check_yourself": "https://www.grupoiberostar.com/es/portal-de-empleo/",
+   "why": "the page is protected by a CAPTCHA"
+  },
+  {
+   "name": "VP Hoteles (VP Plaza España Design)",
+   "type": "Hotel chain",
+   "check_yourself": "https://www.vphoteles.com/empleo-hoteles/",
+   "why": "the page is protected by a CAPTCHA"
+  },
+  {
+   "name": "Azotea Grupo",
+   "type": "Restaurant group",
+   "check_yourself": "https://azoteagrupo.epreselec.com",
+   "why": "the page is protected by a CAPTCHA"
+  },
+  {
+   "name": "Sodexo",
+   "type": "Catering and events",
+   "check_yourself": "https://sodexo.epreselec.com",
+   "why": "the page is protected by a CAPTCHA"
+  },
+  {
+   "name": "Nobu Hotel Barcelona",
+   "type": "Hotel",
+   "check_yourself": "https://barcelona.nobuhotels.com/careers/",
+   "why": "a fixed page the bot has not been set up for; it may be out of date"
   }
  ],
  "known": [
@@ -216,10 +243,10 @@
  "new": 71,
  "closed_today": 0,
  "groups": {
-  "Best match": 12,
-  "F&B management": 17,
+  "Best match": 13,
+  "F&B management": 14,
   "Front office and operations": 7,
-  "Supervisor jobs": 22,
+  "Supervisor jobs": 24,
   "To review": 13
  },
  "adzuna_hour": null,

@@ -1,10 +1,10 @@
 # Hospitality management jobs: Madrid and Barcelona
 
-Last run: 2027-01-01 16:46 (Madrid time). **71 open jobs**, 71 new today. Employers connected: 51. Failed today: 4. Check yourself: 12.
+Last run: 2027-01-01 16:48 (Madrid time). **71 open jobs**, 71 new today. Employers connected: 51. Failed today: 1. Check yourself: 20.
 
 Tap a title to open the page where you apply. Stars and Michelin: not confirmed unless shown.
 
-## Best match (12)
+## Best match (13)
 
 - [SUBGERENTE DE RESTAURANTE - MADRID](https://empleo.fiveguys.es/jobs/8303805-subgerente-de-restaurante-madrid)  
   Five Guys España · Madrid · Manager · F&B and restaurants · **NEW**
@@ -12,6 +12,8 @@ Tap a title to open the page where you apply. Stars and Michelin: not confirmed 
   Five Guys España · Barcelona · Manager · F&B and restaurants · **NEW**
 - [2º Maître de Banquetes y Eventos - Hyatt Regency Hesperia Madrid](https://hesperiaworld.teamtailor.com/jobs/8907149-2-maitre-de-banquetes-y-eventos-hyatt-regency-hesperia-madrid)  
   Hesperia World · Madrid · Assistant manager · Events and banqueting · **NEW**
+- [SEGUNDO/A ENCARGADO/A DE SALA - MADRID CENTRO](https://unete-al-equipo.lateral.com/segundo-a-encargado-a-de-sala-madrid-centro-4_D2a1qK6l1k/)  
+  Lateral · Madrid · Assistant manager · F&B and restaurants · **NEW**
 - [Assistant Food & Beverage Director - Torre Melina A Gran Melia](https://careers.melia.com/job/Barcelona-Assistant-Food-&-Beverage-Director-Torre-Melina-A-Gran-Melia/1444297633/)  
   Meliá (Gran Meliá, ME, Meliá, INNSiDE) · Barcelona · Assistant manager · F&B and restaurants · **NEW**
 - [MR PORTER - Assistant Manager](https://careers.the-entouragegroup.com/o/mr-porter-assistant-manager-2)  
@@ -31,7 +33,7 @@ Tap a title to open the page where you apply. Stars and Michelin: not confirmed 
 - [Assistant Front Office Manager - Barcelona](https://www.careers-page.com/yurbbanhospitalitygroup/job/5W78X4W3)  
   Yurbban Hospitality · Barcelona · Assistant manager · Front office and guest relations · **NEW**
 
-## F&B management (17)
+## F&B management (14)
 
 - [Jefe/a de Bares](https://cataloniahotels.teamtailor.com/jobs/8948118-jefe-a-de-bares)  
   Catalonia Hotels & Resorts · Barcelona · Head of department · Bars · **NEW**
@@ -41,13 +43,7 @@ Tap a title to open the page where you apply. Stars and Michelin: not confirmed 
   Grupo Sagardi · Barcelona · Head of department · F&B and restaurants · **NEW**
 - [Encargado/a de restaurante Ribs Alcalá Magna](https://eatout.viterbit.site/encargado-a-de-restaurante-ribs-alcala-magna-kriSD4rnyzBB/)  
   Ibersol (Ribs, Pans & Company) · Madrid · Manager · F&B and restaurants · **NEW**
-- [3º Encargado/a sala - Lateral Fuencarral](https://unete-al-equipo.lateral.com/3o-encargado-a-sala-lateral-fuencarral-5hcrMLhyXic2/)  
-  Lateral · Madrid · Manager · F&B and restaurants · **NEW**
 - [Gerente de Restaurante - Lateral Madrid](https://unete-al-equipo.lateral.com/gerente-de-restaurante-lateral-madrid-CEfYAkSH5dfv/)  
-  Lateral · Madrid · Manager · F&B and restaurants · **NEW**
-- [SEGUNDO/A ENCARGADO/A DE SALA - MADRID CENTRO](https://unete-al-equipo.lateral.com/segundo-a-encargado-a-de-sala-madrid-centro-4_D2a1qK6l1k/)  
-  Lateral · Madrid · Manager · F&B and restaurants · **NEW**
-- [Tercer/a Encargado/a Sala - Lateral Fleming](https://unete-al-equipo.lateral.com/tercer-a-encargado-a-sala-lateral-fleming-qgfnpL4VpuGs/)  
   Lateral · Madrid · Manager · F&B and restaurants · **NEW**
 - [Food and Beverage Manager (Restaurants and Bar)- W Barcelona](https://careers.marriott.com/food-and-beverage-manager-restaurants-and-bar-w-barcelona/job/P1-7674797-0)  
   Marriott (W, EDITION, Hotel Arts, Palace, AC...) · Barcelona · Manager · Bars · **NEW**
@@ -85,7 +81,7 @@ Tap a title to open the page where you apply. Stars and Michelin: not confirmed 
 - [General Manager - Hotel Sir Victor](https://careers.sirclecollection.com/o/general-manager-hotel-sir-victor)  
   Sir Hotels (Sir Victor) · Barcelona · General manager · Operations and general management · **NEW**
 
-## Supervisor jobs (22)
+## Supervisor jobs (24)
 
 - [Encargado/a de Turno - BARCELONA](https://empleo.fiveguys.es/jobs/8883588-encargado-a-de-turno-barcelona)  
   Five Guys España · Barcelona · Supervisor · F&B and restaurants · **NEW**
@@ -95,6 +91,10 @@ Tap a title to open the page where you apply. Stars and Michelin: not confirmed 
   Five Guys España · Madrid · Supervisor · F&B and restaurants · **NEW**
 - [Encargado de Turno Pans&Company Sitges, Barcelona](https://eatout.viterbit.site/encargado-de-turno-pans-company-sitges-barcelona-f6G5pnl1ckpc/)  
   Ibersol (Ribs, Pans & Company) · Barcelona · Supervisor · F&B and restaurants · **NEW**
+- [3º Encargado/a sala - Lateral Fuencarral](https://unete-al-equipo.lateral.com/3o-encargado-a-sala-lateral-fuencarral-5hcrMLhyXic2/)  
+  Lateral · Madrid · Supervisor · F&B and restaurants · **NEW**
+- [Tercer/a Encargado/a Sala - Lateral Fleming](https://unete-al-equipo.lateral.com/tercer-a-encargado-a-sala-lateral-fleming-qgfnpL4VpuGs/)  
+  Lateral · Madrid · Supervisor · F&B and restaurants · **NEW**
 - [Restaurant Supervisor -Palacio de los Duques Gran Meliá](https://careers.melia.com/job/Madrid-Restaurant-Supervisor-Palacio-de-los-Duques-Gran-Meli%C3%A1/1459805133/)  
   Meliá (Gran Meliá, ME, Meliá, INNSiDE) · Madrid · Supervisor · F&B and restaurants · **NEW**
 - [Jefe/a de sector (desayunos) - NH Collection Barcelona Gran Hotel Calderón](https://euamcareers.minorhotels.com/job/Barcelona-Jefea-de-sector-%28desayunos%29-NH-Collection-Barcelona-Gran-Hotel-Calder%C3%B3n/1381126257/)  
@@ -164,9 +164,6 @@ Tap a title to open the page where you apply. Stars and Michelin: not confirmed 
 ## Failed today (their jobs are not closed)
 
 - Barceló Hotel Group: barcelo.wd3.myworkdayjobs.com refused the bot (429)
-- SSP Spain: ValueError: site map lists no Madrid or Barcelona job pages the bot can recognise
-- citizenM: the site's rules (robots.txt) do not allow bots here
-- Aspasios: site answered with error 404
 
 ## Check yourself
 
@@ -182,3 +179,11 @@ Tap a title to open the page where you apply. Stars and Michelin: not confirmed 
 - [RIU Hotels & Resorts](https://jobs.riu.com): the bot cannot see which jobs are in Madrid or Barcelona
 - [Hyatt](https://careers.hyatt.com): the site refuses bots
 - [IHG (InterContinental, Kimpton)](https://careers.ihg.com): the site refuses bots
+- [citizenM](https://citizenm.pinpointhq.com): the site's rules do not allow bots
+- [Zuma Madrid](https://harri.com/Zuma-Madrid): its jobs are on Harri, which forbids bots
+- [Generator](https://harri.com/Generator-All-Brands): its jobs are on Harri, which forbids bots
+- [Iberostar](https://www.grupoiberostar.com/es/portal-de-empleo/): the page is protected by a CAPTCHA
+- [VP Hoteles (VP Plaza España Design)](https://www.vphoteles.com/empleo-hoteles/): the page is protected by a CAPTCHA
+- [Azotea Grupo](https://azoteagrupo.epreselec.com): the page is protected by a CAPTCHA
+- [Sodexo](https://sodexo.epreselec.com): the page is protected by a CAPTCHA
+- [Nobu Hotel Barcelona](https://barcelona.nobuhotels.com/careers/): a fixed page the bot has not been set up for; it may be out of date

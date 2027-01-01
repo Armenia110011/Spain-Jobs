@@ -75,6 +75,31 @@
   "status": "New"
  },
  {
+  "title": "SEGUNDO/A ENCARGADO/A DE SALA - MADRID CENTRO",
+  "company": "Lateral",
+  "group_name": "Lateral",
+  "city": "Madrid",
+  "level": "Assistant manager",
+  "department": "F&B and restaurants",
+  "employer_type": "Restaurant group",
+  "stars": "not confirmed",
+  "michelin": "not confirmed",
+  "luxury": false,
+  "group": 1,
+  "posted": "2026-12-23",
+  "place": "LATERAL FOOD&DRINKS CLUB",
+  "url": "https://unete-al-equipo.lateral.com/segundo-a-encargado-a-de-sala-madrid-centro-4_D2a1qK6l1k/",
+  "sources": [
+   "viterbit:unete-al-equipo.lateral.com"
+  ],
+  "links": [
+   "https://unete-al-equipo.lateral.com/segundo-a-encargado-a-de-sala-madrid-centro-4_D2a1qK6l1k/"
+  ],
+  "first_seen": "2027-01-01",
+  "last_seen": "2027-01-01",
+  "status": "New"
+ },
+ {
   "title": "Assistant Food & Beverage Director - Torre Melina A Gran Melia",
   "company": "Meliá (Gran Meliá, ME, Meliá, INNSiDE)",
   "group_name": "Meliá (Gran Meliá, ME, Meliá, INNSiDE)",
@@ -400,31 +425,6 @@
   "status": "New"
  },
  {
-  "title": "3º Encargado/a sala - Lateral Fuencarral",
-  "company": "Lateral",
-  "group_name": "Lateral",
-  "city": "Madrid",
-  "level": "Manager",
-  "department": "F&B and restaurants",
-  "employer_type": "Restaurant group",
-  "stars": "not confirmed",
-  "michelin": "not confirmed",
-  "luxury": false,
-  "group": 2,
-  "posted": "2026-09-01",
-  "place": "LATERAL FOOD&DRINKS CLUB",
-  "url": "https://unete-al-equipo.lateral.com/3o-encargado-a-sala-lateral-fuencarral-5hcrMLhyXic2/",
-  "sources": [
-   "viterbit:unete-al-equipo.lateral.com"
-  ],
-  "links": [
-   "https://unete-al-equipo.lateral.com/3o-encargado-a-sala-lateral-fuencarral-5hcrMLhyXic2/"
-  ],
-  "first_seen": "2027-01-01",
-  "last_seen": "2027-01-01",
-  "status": "New"
- },
- {
   "title": "Gerente de Restaurante - Lateral Madrid",
   "company": "Lateral",
   "group_name": "Lateral",
@@ -444,56 +444,6 @@
   ],
   "links": [
    "https://unete-al-equipo.lateral.com/gerente-de-restaurante-lateral-madrid-CEfYAkSH5dfv/"
-  ],
-  "first_seen": "2027-01-01",
-  "last_seen": "2027-01-01",
-  "status": "New"
- },
- {
-  "title": "SEGUNDO/A ENCARGADO/A DE SALA - MADRID CENTRO",
-  "company": "Lateral",
-  "group_name": "Lateral",
-  "city": "Madrid",
-  "level": "Manager",
-  "department": "F&B and restaurants",
-  "employer_type": "Restaurant group",
-  "stars": "not confirmed",
-  "michelin": "not confirmed",
-  "luxury": false,
-  "group": 2,
-  "posted": "2026-12-23",
-  "place": "LATERAL FOOD&DRINKS CLUB",
-  "url": "https://unete-al-equipo.lateral.com/segundo-a-encargado-a-de-sala-madrid-centro-4_D2a1qK6l1k/",
-  "sources": [
-   "viterbit:unete-al-equipo.lateral.com"
-  ],
-  "links": [
-   "https://unete-al-equipo.lateral.com/segundo-a-encargado-a-de-sala-madrid-centro-4_D2a1qK6l1k/"
-  ],
-  "first_seen": "2027-01-01",
-  "last_seen": "2027-01-01",
-  "status": "New"
- },
- {
-  "title": "Tercer/a Encargado/a Sala - Lateral Fleming",
-  "company": "Lateral",
-  "group_name": "Lateral",
-  "city": "Madrid",
-  "level": "Manager",
-  "department": "F&B and restaurants",
-  "employer_type": "Restaurant group",
-  "stars": "not confirmed",
-  "michelin": "not confirmed",
-  "luxury": false,
-  "group": 2,
-  "posted": "2026-12-14",
-  "place": "LATERAL FOOD&DRINKS CLUB",
-  "url": "https://unete-al-equipo.lateral.com/tercer-a-encargado-a-sala-lateral-fleming-qgfnpL4VpuGs/",
-  "sources": [
-   "viterbit:unete-al-equipo.lateral.com"
-  ],
-  "links": [
-   "https://unete-al-equipo.lateral.com/tercer-a-encargado-a-sala-lateral-fleming-qgfnpL4VpuGs/"
   ],
   "first_seen": "2027-01-01",
   "last_seen": "2027-01-01",
@@ -1320,6 +1270,56 @@
   ],
   "links": [
    "https://eatout.viterbit.site/encargado-de-turno-pans-company-sitges-barcelona-f6G5pnl1ckpc/"
+  ],
+  "first_seen": "2027-01-01",
+  "last_seen": "2027-01-01",
+  "status": "New"
+ },
+ {
+  "title": "3º Encargado/a sala - Lateral Fuencarral",
+  "company": "Lateral",
+  "group_name": "Lateral",
+  "city": "Madrid",
+  "level": "Supervisor",
+  "department": "F&B and restaurants",
+  "employer_type": "Restaurant group",
+  "stars": "not confirmed",
+  "michelin": "not confirmed",
+  "luxury": false,
+  "group": 5,
+  "posted": "2026-09-01",
+  "place": "LATERAL FOOD&DRINKS CLUB",
+  "url": "https://unete-al-equipo.lateral.com/3o-encargado-a-sala-lateral-fuencarral-5hcrMLhyXic2/",
+  "sources": [
+   "viterbit:unete-al-equipo.lateral.com"
+  ],
+  "links": [
+   "https://unete-al-equipo.lateral.com/3o-encargado-a-sala-lateral-fuencarral-5hcrMLhyXic2/"
+  ],
+  "first_seen": "2027-01-01",
+  "last_seen": "2027-01-01",
+  "status": "New"
+ },
+ {
+  "title": "Tercer/a Encargado/a Sala - Lateral Fleming",
+  "company": "Lateral",
+  "group_name": "Lateral",
+  "city": "Madrid",
+  "level": "Supervisor",
+  "department": "F&B and restaurants",
+  "employer_type": "Restaurant group",
+  "stars": "not confirmed",
+  "michelin": "not confirmed",
+  "luxury": false,
+  "group": 5,
+  "posted": "2026-12-14",
+  "place": "LATERAL FOOD&DRINKS CLUB",
+  "url": "https://unete-al-equipo.lateral.com/tercer-a-encargado-a-sala-lateral-fleming-qgfnpL4VpuGs/",
+  "sources": [
+   "viterbit:unete-al-equipo.lateral.com"
+  ],
+  "links": [
+   "https://unete-al-equipo.lateral.com/tercer-a-encargado-a-sala-lateral-fleming-qgfnpL4VpuGs/"
   ],
   "first_seen": "2027-01-01",
   "last_seen": "2027-01-01",
