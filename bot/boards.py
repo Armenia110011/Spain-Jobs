@@ -1,51 +1,23 @@
-"""One-off check: what do job boards' own rules say about bots? Reads robots.txt and the terms page only."""
-import html, json, re
-from concurrent.futures import ThreadPoolExecutor
-from urllib.parse import urljoin
-from urllib.robotparser import RobotFileParser
-import requests
+"""One-off look at how two allowed sites are built."""
+import json, re
 from . import net
-
-BOARDS = {
-    "Hosteleo": ("https://hosteleo.com/es/trabajo-madrid", ""), "Hosteleo legal": ("https://hosteleo.com/", ""), "Necesito Camarero": ("https://www.necesitocamarero.com/legal/aviso-legal", ""),
-    "Necesito Camarero terms": ("https://www.necesitocamarero.com/legal/terminos", ""), "Feina Activa": ("https://feinaactiva.gencat.cat/web/guest/avis-legal", ""), "Gencat legal": ("https://web.gencat.cat/ca/menu-ajuda/ajuda/avis_legal/", ""),
-    "EURES legal": ("https://europa.eu/eures/portal/legal-notice", ""), "EU legal": ("https://commission.europa.eu/legal-notice_en", ""), "Job Today terms": ("https://jobtoday.com/es/terms", ""),
-    "Arbeitnow": ("https://www.arbeitnow.com/terms", ""), "Europe Language Jobs": ("https://www.europelanguagejobs.com/eulangjobs/legal-conditions", ""), "Caterer Global": ("https://www.catererglobal.com/terms-and-conditions", ""),
-}
-WORDS = r"robot|scrap|crawl|spider|automat|extracci|data mining|minería|reproducc|uso personal|personal use|reutili|re-use|reuse"
-
-
-def check(item):
-    name, (url, _) = item
-    out = dict(name=name, url=url)
+out = {}
+def look(u, n=1500):
     try:
-        r = requests.get(urljoin(url, "/robots.txt"), headers={"User-Agent": net.UA}, timeout=15)
-        out["robots_answer"] = r.status_code
-        if r.status_code != 200:
-            return out
-        rp = RobotFileParser(); rp.parse(r.text.splitlines())
-        out["allowed"] = rp.can_fetch(net.UA, url)
-        out["sitemaps"] = re.findall(r"(?i)^sitemap:\s*(\S+)", r.text, re.M)[:4]
-        if not out["allowed"]:
-            return out
-        p = requests.get(url, headers={"User-Agent": net.UA}, timeout=20)
-        out["page_answer"] = p.status_code
-        own = re.sub(r"\s+", " ", re.sub(r"<.*?>", " ", re.sub(r"<(script|style).*?</\1>", " ", p.text, flags=re.S)))
-        out["size"] = len(own)
-        out.setdefault("terms", {})["this page"] = [own[max(0, m.start() - 130):m.end() + 200] for m in list(re.finditer(WORDS, own, re.I))[:5]]
-        out["ld"] = p.text.count("JobPosting")
-        links = [urljoin(p.url, html.unescape(h)) for h, t in re.findall(r'<a[^>]+href="([^"]+)"[^>]*>(.*?)</a>', p.text, re.S)
-                 if re.search(r"terms|condicion|aviso.?legal|legal|términos|terminos", h, re.I) and not re.search(r"trabajo/|jefe|director", h)]
-        for l in list(dict.fromkeys(links))[-3:]:
-            if not rp.can_fetch(net.UA, l):
-                continue
-            t = re.sub(r"\s+", " ", re.sub(r"<.*?>", " ", re.sub(r"<(script|style).*?</\1>", " ", requests.get(l, headers={"User-Agent": net.UA}, timeout=20).text, flags=re.S)))
-            out.setdefault("terms", {})[l] = [t[max(0, m.start() - 130):m.end() + 170] for m in list(re.finditer(WORDS, t, re.I))[:5]]
-    except requests.RequestException as x:
-        out["error"] = type(x).__name__
-    return out
-
-
-with ThreadPoolExecutor(14) as ex:
-    res = list(ex.map(check, BOARDS.items()))
-json.dump(res, open("data/boards.json", "w"), ensure_ascii=False, indent=1)
+        r = net.get(u); t = r.text
+        out[u] = dict(final=r.url, size=len(t), links=sorted(set(re.findall(r'href="([^"]+)"', t)))[:45], scripts=re.findall(r'<script[^>]+src="([^"]+)"', t)[:15], ld=t.count("JobPosting"), start=re.sub(r"\s+", " ", t)[:n])
+        return t
+    except Exception as x:
+        out[u] = str(x)[:200]; return ""
+m = look("https://feinaactiva.gencat.cat/sitemap.xml", 2500)
+look("https://feinaactiva.gencat.cat/robots.txt")
+h = look("https://feinaactiva.gencat.cat/", 2500)
+look("https://feinaactiva.gencat.cat/search/offers/list", 2500)
+for s in re.findall(r'src="([^"]*main[^"]*\.js)"', h)[:1]:
+    from urllib.parse import urljoin
+    js = net.get(urljoin("https://feinaactiva.gencat.cat/", s)).text
+    out["api"] = sorted(set(re.findall(r'["\'`](/?[\w/.-]*(?:api|offer|ofert|search)[\w/.?=&${}-]*)["\'`]', js)))[:150]
+    out["hosts"] = sorted(set(re.findall(r'https?://[\w.-]+[\w/.-]*', js)))[:60]
+look("https://ofertas.gruposagardi.com/")
+look("https://ofertas.gruposagardi.com/jobs")
+json.dump(out, open("data/boards.json", "w"), ensure_ascii=False, indent=1)
