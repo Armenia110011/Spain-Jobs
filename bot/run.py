@@ -4,7 +4,7 @@ from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime
 from zoneinfo import ZoneInfo
 import yaml
-from . import notify, sources
+from . import notify, sources, watch
 from .net import Blocked
 from .rules import norm, city, level, department, group
 
@@ -48,7 +48,7 @@ def merge(old, results, cfg, today, known=None, clock=""):
             continue
         ok.add(sid)
         for r in raw:
-            c = city(r["location"], cfg)
+            c = r["location"] if e["read"] == "page" else city(r["location"], cfg)
             lvl = level(r["title"], cfg) if c else None
             if not lvl:
                 continue
@@ -125,9 +125,10 @@ def listing(jobs, run):
 def page(jobs, run, market):
     """The phone page. Everything it needs is inside one file."""
     keep = ("title", "place", "company", "city", "level", "department", "group", "url", "status", "first_seen", "found_at")
-    data = dict(jobs=[{k: j.get(k, "") for k in keep} for j in sorted(jobs, key=order) if j["status"] != "Closed"], finished=run["finished"],
+    off = run.get("watched", {})
+    data = dict(jobs=[{**{k: j.get(k, "") for k in keep}, **({"seen": 1} if all(s.startswith("page:") for s in j["sources"]) else {})} for j in sorted(jobs, key=order) if j["status"] != "Closed"], finished=run["finished"],
                 check=[dict(name=e["name"], url=e["check_yourself"], why=e["why"]) for e in run["check_yourself"]]
-                + [dict(name=f["name"], url="https://" + f["source"].split(":", 1)[1], why="could not be read today: " + f["error"]) for f in run["failed"] if f["blocked"]], missing=market, groups=GROUPS)
+                + [dict(name=f["name"], url="https://" + f["source"].split(":", 1)[1], why="could not be read today: " + f["error"]) for f in run["failed"] if f["blocked"]], missing=market, groups=GROUPS, read=run["connected"], pages=[dict(n=s["name"], c=s["city"], u=s["url"]) for s in watch.sites() if f"page:{s['url']}" not in off.get("blocked", {}) and s["url"] not in off.get("unreachable", [])])
     return open("bot/page.html").read().replace("__DATA__", json.dumps(data, ensure_ascii=False).replace("<", "\\u003c"))
 
 
@@ -156,14 +157,26 @@ def main():
         return (e, [], f["error"], True) if f else read(e, cfg)
     with ThreadPoolExecutor(12) as ex:
         results = list(ex.map(one, employers))
+    # company pages without a job system: every two hours
+    stamp = now.strftime("%Y-%m-%dT%H:%M")
+    pages, watched = [], before.get("watched", {})
+    if (now.replace(tzinfo=None) - datetime.fromisoformat(before.get("watched_at", "2000-01-01T00:00"))).total_seconds() > 110 * 60:
+        no = {u for u, f in watched.get("blocked", {}).items() if f == today}
+        pages = watch.run(cfg, no)
+        watched = dict(read=sum(not x for _, _, x, _ in pages), titles=sum(bool(r) for _, r, _, _ in pages),
+                       blocked={**dict.fromkeys(no, today), **{f"page:{e['id']}": today for e, _, _, b in pages if b}},
+                       unreachable=sorted(e["id"] for e, _, x, b in pages if x and not b))
+        before["watched_at"] = stamp
+        print(f"Company pages read: {watched['read']}, with matching job titles: {watched['titles']}, closed to bots: {len(watched['blocked'])}, not reachable: {len(watched['unreachable'])}")
     for e, raw, err, _ in results:
         print(f"{e['name']:<36}{err or str(len(raw)) + ' jobs read'}")
     known = set(before.get("known", [])) | set(before.get("read", {}))
-    merged, failed = merge(old, results, cfg, today, known, now.strftime("%H:%M"))
+    merged, failed = merge(old, results + pages, cfg, today, known, now.strftime("%H:%M"))
+    failed = [f for f in failed if not f["source"].startswith("page:")]
     notify.deliver(merged.values())
     jobs = sorted(merged.values(), key=order)
     run = dict(finished=datetime.now(ZoneInfo("Europe/Madrid")).strftime("%Y-%m-%d %H:%M"), started_by=os.environ.get("GITHUB_EVENT_NAME", "manual"),
-               connected=len(employers) - len(failed), failed=failed, check_yourself=manual, known=sorted(known | {f"{e['read']}:{e['id']}" for e, _, x, _ in results if not x}), read={f"{e['read']}:{e['id']}": len(r) for e, r, x, _ in results if not x},
+               connected=len(employers) - len(failed), failed=failed, check_yourself=manual, known=sorted(known | {f"{e['read']}:{e['id']}" for e, _, x, _ in results + pages if not x}), watched=watched, watched_at=before.get("watched_at", "2000-01-01T00:00"), read={f"{e['read']}:{e['id']}": len(r) for e, r, x, _ in results if not x},
                open=sum(j["status"] != "Closed" for j in jobs), new=sum(j["status"] == "New" for j in jobs),
                closed_today=sum(j.get("closed_on") == today and j["status"] == "Closed" for j in jobs),
                groups={GROUPS[g]: sum(j["group"] == g and j["status"] != "Closed" for j in jobs) for g in GROUPS})

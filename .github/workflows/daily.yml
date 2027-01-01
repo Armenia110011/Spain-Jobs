@@ -8,7 +8,7 @@ on:
   workflow_dispatch:
   push:
     branches: ["claude/**"]
-    paths: ["bot/**", "employers.yml", "settings.yml", ".github/workflows/daily.yml"]
+    paths: ["bot/**", "employers.yml", "watch.csv", "settings.yml", ".github/workflows/daily.yml"]
 permissions:
   contents: write
 concurrency:

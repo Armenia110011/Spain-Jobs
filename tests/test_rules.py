@@ -72,3 +72,12 @@ def test_alerts_only_for_really_new_jobs(monkeypatch):
     monkeypatch.setattr(notify, "send", lambda topic, jobs: sent.extend(jobs) or True)
     notify.deliver(c.values()); notify.deliver(c.values())
     assert [j["title"] for j in sent] == ["Bar Manager"] and next(iter(sent))["found_at"] == "2027-01-02 10:07"
+
+
+def test_titles_on_company_pages():
+    from bot.watch import titles
+    page = """<h3>Jefe/a de Sala</h3><p>Madrid</p><a href="/o/1">Segundo Encargado/a</a><h3>Encargado de turno</h3><p>Valencia</p>
+    <p>Encargados de hacerte feliz en tu casa</p><h3>Camarero</h3><p>Responsable del tratamiento</p><form><b>Director de restaurante</b></form><p>Jefe de cocina</p>"""
+    found = titles("https://x.es/t/", page, dict(type="Restaurant", city="Barcelona"), C)
+    assert [(t, c) for t, _, c in found] == [("Jefe/a de Sala", "Madrid"), ("Segundo Encargado/a", "Barcelona")]
+    assert found[1][1] == "https://x.es/o/1"
