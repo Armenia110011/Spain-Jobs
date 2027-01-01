@@ -1,5 +1,5 @@
 {
- "finished": "2027-01-01 23:52",
+ "finished": "2027-01-02 00:08",
  "started_by": "workflow_dispatch",
  "connected": 92,
  "failed": [],
@@ -601,7 +601,7 @@
   "recruitee:odysseyhotelgroup": 39,
   "sitemap:careers.marriott.com": 12,
   "sitemap:careers.accor.com": 14,
-  "sitemap:careers.melia.com": 24,
+  "sitemap:careers.melia.com": 23,
   "sitemap:jobs.grupohotusa.com": 34,
   "teamtailor:careers.unicohotels.com": 6,
   "teamtailor:jobs.bigmammagroup.com": 78,
@@ -658,11 +658,11 @@
   "join:hotelreginamadrid": 0,
   "sitemap:careers.newrest.eu": 8
  },
- "open": 105,
- "new": 105,
- "closed_today": 0,
+ "open": 104,
+ "new": 0,
+ "closed_today": 1,
  "groups": {
-  "Best match": 14,
+  "Best match": 13,
   "F&B management": 29,
   "Front office and operations": 10,
   "Supervisor jobs": 35,
