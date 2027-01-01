@@ -72,3 +72,13 @@
 - {name: "Azotea Grupo", type: "Restaurant group", check_yourself: "https://azoteagrupo.epreselec.com", why: "the page is protected by a CAPTCHA"}
 - {name: "Sodexo", type: "Catering and events", check_yourself: "https://sodexo.epreselec.com", why: "the page is protected by a CAPTCHA"}
 - {name: "Nobu Hotel Barcelona", type: "Hotel", check_yourself: "https://barcelona.nobuhotels.com/careers/", why: "a fixed page the bot has not been set up for; it may be out of date"}
+- {name: "Grupo El Paraguas (Amazónico, Ten Con Ten)", type: "Restaurant group", read: sitemap, id: elparaguas.wd103.myworkdayjobs.com}
+- {name: "Meininger Hotels", type: "Hotel chain", read: sitemap, id: meiningerhotels.wd103.myworkdayjobs.com}
+- {name: "Evok (Brach Madrid)", type: "Hotel", read: teamtailor, id: recrutement.evokcollection.com}
+- {name: "Bob W", type: "Serviced apartments", read: teamtailor, id: careers.bobw.co}
+- {name: "Taberna del Volapié", type: "Restaurant chain", read: viterbit, id: unete-al-equipo.tabernadelvolapie.com}
+- {name: "DiverXO", type: "Restaurant", read: links, id: diverxo, page: "https://diverxo.jobsxo.com/jobs", pages: 3, pattern: "/jobs/[a-z0-9-]+$", simple: true}
+- {name: "StreetXO", type: "Restaurant", read: links, id: streetxo, page: "https://streetxo.jobsxo.com/jobs", pages: 3, pattern: "/jobs/[a-z0-9-]+$", simple: true}
+- {name: "Hotel Ópera and Hotel Meninas", type: "Hotel", read: factorial, id: hotelopera}
+- {name: "LetsGo Company (Medias Puri)", type: "Nightlife and entertainment", read: factorial, id: letsgo-company}
+- {name: "Caterina", type: "Restaurant", read: join, id: caterina}

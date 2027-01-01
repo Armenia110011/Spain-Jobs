@@ -23,6 +23,7 @@ jobs:
         with: {python-version: "3.12"}
       - run: pip install -q requests pyyaml pytest
       - run: python -m pytest -q tests
+      - run: test ! -f bot/probe.py || python -m bot.probe
       - name: Search for jobs
         env:
           ADZUNA_APP_ID: ${{ secrets.ADZUNA_APP_ID }}
