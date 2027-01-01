@@ -61,7 +61,6 @@
 - {name: "Artiem Hotels", type: "Hotel chain", read: viterbit, id: jobs.artiemhotels.com}
 - {name: "Sir Hotels (Sir Victor)", type: "Hotel chain", read: links, id: sirhotels, page: "https://careers.sirclecollection.com/sir-hotels", pattern: "/(jobs?|o|vacanc[a-z]*)/[a-z0-9-]+", simple: true}
 - {name: "Evenia Hotels", type: "Hotel chain", read: links, id: evenia, page: "https://trabajaconnosotros.eveniahotels.com/jobs", pattern: "/jobs/[a-z0-9-]+$"}
-- {name: "RIU Hotels & Resorts", type: "Hotel chain", check_yourself: "https://jobs.riu.com", why: "the bot cannot see which jobs are in Madrid or Barcelona"}
 - {name: "Hyatt", type: "Hotel chain", check_yourself: "https://careers.hyatt.com", why: "the site refuses bots"}
 - {name: "IHG (InterContinental, Kimpton)", type: "Hotel chain", check_yourself: "https://careers.ihg.com", why: "the site refuses bots"}
 - {name: "citizenM", type: "Hotel chain", check_yourself: "https://citizenm.pinpointhq.com", why: "the site's rules do not allow bots"}
@@ -98,3 +97,23 @@
 - {name: "Sofitel Barcelona Skipper", type: "Hotel", read: factorial, id: sofitel}
 - {name: "Museo del Jamón", type: "Restaurant chain", read: factorial, id: museodeljamon}
 - {name: "Cømpanium Hospitality (headhunter)", type: "Recruiter", read: links, id: companium, page: "https://www.careers-page.com/companium-hospitality", pattern: "/companium-hospitality/job/", simple: true}
+- {name: "H10 Hotels", type: "Hotel chain", read: links, id: h10, page: "https://jobs.h10hotels.com/jobs", pages: 10, pattern: "/jobs/[a-z0-9-]+$", simple: true}
+- {name: "Princess Hotels", type: "Hotel chain", read: links, id: princess, page: "https://jobs.princess-hotels.com/jobs", pages: 10, pattern: "/jobs/[a-z0-9-]+$", simple: true}
+- {name: "Abba Hoteles", type: "Hotel chain", read: links, id: abba, page: "https://empleo.abbahoteles.com/jobs", pages: 10, pattern: "/jobs/[a-z0-9-]+$", simple: true}
+- {name: "URSO Hotel & Spa", type: "Hotel", read: links, id: urso, page: "https://careers.hotelurso.com/jobs", pages: 3, pattern: "/jobs/[a-z0-9-]+$", simple: true}
+- {name: "Areas", type: "Catering and events", read: links, id: areas, page: "https://trabaja.areas.com/jobs", pages: 40, pattern: "/jobs/[a-z0-9-]+$", simple: true}
+- {name: "Sushita", type: "Restaurant group", read: links, id: sushita, page: "https://empleo.sushita.com/jobs", pages: 5, pattern: "/jobs/[a-z0-9-]+$", simple: true}
+- {name: "Blue Sea Hotels", type: "Hotel chain", read: links, id: bluesea, page: "https://empleo.blueseahotels.com/jobs", pages: 10, pattern: "/jobs/[a-z0-9-]+$", simple: true}
+- {name: "Hotel Tótem", type: "Hotel", read: links, id: totem, page: "https://careers.totem-madrid.com/jobs", pages: 3, pattern: "/jobs/[a-z0-9-]+$", simple: true}
+- {name: "Resa (student residences)", type: "Serviced apartments", read: links, id: resa, page: "https://empleo.resa.es/jobs", pages: 5, pattern: "/jobs/[a-z0-9-]+$", simple: true}
+- {name: "RIU Hotels", type: "Hotel chain", read: teamtailor, id: jobs.riu.com}
+- {name: "Aire Ancient Baths", type: "Spa and wellness", read: teamtailor, id: careers.beaire.com}
+- {name: "SmartRental", type: "Serviced apartments", read: teamtailor, id: careers.smartrental.com}
+- {name: "Palladium Hotel Group", type: "Hotel chain", read: sitemap, id: jobs.palladiumhotelgroup.com}
+- {name: "Lopesan", type: "Hotel chain", read: sitemap, id: jobs.lopesan.com}
+- {name: "AmRest (La Tagliatella)", type: "Restaurant chain", read: sitemap, id: careers.amrest.eu}
+- {name: "Pestana", type: "Hotel chain", read: sitemap, id: careers.pestanagroup.com}
+- {name: "Tse Yang", type: "Restaurant", read: join, id: tseyang}
+- {name: "Grupo La Fábrica", type: "Restaurant group", read: join, id: grupolafabrica}
+- {name: "Boa-Bao", type: "Restaurant", read: join, id: boabao}
+- {name: "Regina Hotel Madrid", type: "Hotel", read: join, id: hotelreginamadrid}
