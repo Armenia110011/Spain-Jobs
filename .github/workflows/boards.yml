@@ -1,0 +1,24 @@
+name: Check job board rules
+on:
+  push:
+    branches: ["claude/**"]
+    paths: ["bot/boards.py"]
+permissions:
+  contents: write
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install -q requests pyyaml
+      - run: python -m bot.boards
+      - name: Save results
+        run: |
+          git config user.name "job-bot"
+          git config user.email "job-bot@users.noreply.github.com"
+          git add data
+          git commit -m "Job board rules" || exit 0
+          git pull --rebase && git push
