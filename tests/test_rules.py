@@ -10,7 +10,7 @@ def test_levels():
         "Assistant Food & Beverage Manager": "Assistant manager", "Night Manager": "Assistant manager", "Jefe/a de Bares": "Head of department",
         "Director of Food and Beverage": "Director", "Restaurant Manager - Florentine Madrid (Opening)": "Manager", "Encargado/a de sala": "Manager",
         "General Manager": "General manager", "Maître / Jefe de sala": "Head of department", "Director/a de Hotel": "General manager",
-        "Sous Chef": "Assistant manager", "Restaurant Supervisor": "Supervisor", "Supervisor/a de Recepción": "Supervisor", "Jefe/a de Sector": "Supervisor", "Assistant Front Office Manager": "Assistant manager", "Jefe/a de Rango": None, "F&B Intern": None, "Camarero/a": None, "Jefe/a de Partida": None,
+        "Sous Chef": "Assistant manager", "Restaurant Supervisor": "Supervisor", "SEGUNDO/A ENCARGADO/A DE SALA": "Assistant manager", "Tercer/a Encargado/a Sala": "Supervisor", "3º Encargado/a sala": "Supervisor", "Supervisor/a de Recepción": "Supervisor", "Jefe/a de Sector": "Supervisor", "Assistant Front Office Manager": "Assistant manager", "Jefe/a de Rango": None, "F&B Intern": None, "Camarero/a": None, "Jefe/a de Partida": None,
         "Chef de Partie": None, "Prácticas Recepción": None, "Recepcionista": None, "Management Trainee Programme": None,
         "Recepcionista turno noche": None, "Técnico/a de Sistemas": None, "Encargados/as de Cocina": "Manager", "Segundos/as de cocina": "Assistant manager", "Junior Development Manager Support": "To review", "Encargado de turno": "Supervisor", "Sommelier": "To review", "Comercial Eventos hotel": "To review", "Management Assistant": "To review"}.items():
         assert level(t, C) == want, (t, level(t, C))

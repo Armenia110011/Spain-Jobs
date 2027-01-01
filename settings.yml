@@ -24,8 +24,8 @@ best_match:            # shown first
   - assistant maitre
 
 levels:                # first level that matches wins
-  Assistant manager: [assistant manager, assistant general manager, assistant director, "assistant [a-z& ]{1,40} manager", "assistant [a-z& ]{1,40} director", deputy, subdirector, subdireccion, subjefe, "segundos? (maitre|jefe|de cocina)", "2o (maitre|jefe|de cocina)", sous chef, subgobernanta, assistant executive housekeeper, assistant head, "adjunto a? ?(la |al )?(direccion|director|jefe|responsable)", duty manager, night manager, jefe de noche]
-  Supervisor: [supervisor, supervisora, supervisores, team leader, captain, "jefe de sector", "(encargado|encargada|encargados|responsable|jefe) de turno", "shift (leader|manager|supervisor)"]
+  Assistant manager: [assistant manager, assistant general manager, assistant director, "assistant [a-z& ]{1,40} manager", "assistant [a-z& ]{1,40} director", deputy, subdirector, subdireccion, subjefe, "segundos? (maitre|jefe|encargado|encargada|de cocina)", "2o (maitre|jefe|de cocina)", sous chef, subgobernanta, assistant executive housekeeper, assistant head, "adjunto a? ?(la |al )?(direccion|director|jefe|responsable)", duty manager, night manager, jefe de noche]
+  Supervisor: ["(tercer|tercero|tercera|3[oa]?) encargad[oa]", supervisor, supervisora, supervisores, team leader, captain, "jefe de sector", "(encargado|encargada|encargados|responsable|jefe) de turno", "shift (leader|manager|supervisor)"]
   General manager: [general manager, director general, hotel manager, "director (de|del) hotel", "hotel director", managing director, cluster general manager]
   Director: [director, directora, direccion de, vice president, vp, chief]
   Head of department: [head, jefe, jefa, executive chef, chef ejecutivo, head chef, executive housekeeper, gobernanta, gobernante, maitre, "chef de cocina"]
