@@ -1,0 +1,197 @@
+"""One small reader per type of careers page. Each returns a list of raw jobs:
+{title, location, url, posted, employer?}. Any problem raises, so jobs are never wrongly closed."""
+import gzip, html, json, os, re
+import xml.etree.ElementTree as ET
+from urllib.parse import urljoin, urlsplit, unquote
+from . import net
+from .rules import norm
+
+MAX_PAGES = 120     # most job pages opened for one employer in one run
+
+
+def job(title, location, url, posted="", employer=None):
+    return dict(title=html.unescape(re.sub(r"\s+", " ", title or "")).strip(), location=(location or "").strip(),
+                url=url, posted=(posted or "")[:25], employer=employer)
+
+
+def greenhouse(i, _):
+    d = net.get(f"https://boards-api.greenhouse.io/v1/boards/{i}/jobs").json()
+    return [job(j["title"], j["location"]["name"], j["absolute_url"], j.get("first_published") or "") for j in d["jobs"]]
+
+
+def smartrecruiters(i, _):
+    out, off = [], 0
+    while True:
+        d = net.get(f"https://api.smartrecruiters.com/v1/companies/{i}/postings?country=es&limit=100&offset={off}").json()
+        for j in d["content"]:
+            l = j.get("location") or {}
+            out.append(job(j["name"], ", ".join(filter(None, [l.get("city"), l.get("region"), l.get("country")])),
+                           f"https://jobs.smartrecruiters.com/{i}/{j['id']}", j.get("releasedDate")))
+        off += 100
+        if off >= d["totalFound"]:
+            return out
+
+
+def teamtailor(i, _):
+    out, seen, off = [], set(), 0
+    while True:
+        text = net.get(f"https://{i}.teamtailor.com/jobs.rss?per_page=100&offset={off}").text
+        if "<!ENTITY" in text:
+            raise ValueError("unexpected feed")
+        new = 0
+        for it in ET.fromstring(text).iter("item"):
+            link = it.findtext("link")
+            if link in seen:
+                continue
+            seen.add(link); new += 1
+            loc = [e.text.strip() for e in it.iter() if e.tag.split("}")[-1] in ("city", "country") and e.text and e.text.strip()]
+            out.append(job(it.findtext("title"), ", ".join(loc), link, it.findtext("pubDate")))
+        off += 100
+        if new < 100:
+            return out
+
+
+def recruitee(i, _):
+    d = net.get(f"https://{i}.recruitee.com/api/offers/").json()
+    return [job(j["title"], j.get("location") or f"{j.get('city')}, {j.get('country')}", j["careers_url"], j.get("published_at") or j.get("created_at")) for j in d["offers"]]
+
+
+def workable(i, _):
+    d = net.get(f"https://apply.workable.com/api/v1/widget/accounts/{i}").json()
+    return [job(j["title"], f"{j.get('city')}, {j.get('country')}", j.get("url") or j["shortlink"], j.get("published_on")) for j in d["jobs"]]
+
+
+def personio(i, _):
+    base = f"https://{i}.jobs.personio.com"
+    root = ET.fromstring(net.get(base + "/xml").content)
+    return [job(p.findtext("name"), ", ".join(o.text or "" for o in p.iter("office")), f"{base}/job/{p.findtext('id')}", p.findtext("createdAt")) for p in root.iter("position")]
+
+
+def lever(i, _):
+    d = net.get(f"https://api.lever.co/v0/postings/{i}?mode=json").json()
+    return [job(j["text"], (j.get("categories") or {}).get("location"), j["hostedUrl"]) for j in d]
+
+
+# ---- pages that describe each job with the standard "JobPosting" label ----
+def postings(text):
+    for m in re.finditer(r'<script[^>]*application/ld\+json[^>]*>(.*?)</script>', text, re.S | re.I):
+        try:
+            d = json.loads(m.group(1).strip(), strict=False)
+        except ValueError:
+            continue
+        stack = [d]
+        while stack:
+            x = stack.pop()
+            if isinstance(x, list):
+                stack += x
+            elif isinstance(x, dict):
+                t = x.get("@type")
+                if t == "JobPosting" or (isinstance(t, list) and "JobPosting" in t):
+                    yield x
+                elif "@graph" in x:
+                    stack.append(x["@graph"])
+
+
+def where(p):
+    ls = p.get("jobLocation") or []
+    out = []
+    for l in ls if isinstance(ls, list) else [ls]:
+        a = l.get("address") if isinstance(l, dict) else l
+        if isinstance(a, dict):
+            c = a.get("addressCountry")
+            out += [a.get("addressLocality"), a.get("addressRegion"), c.get("name") if isinstance(c, dict) else c]
+        elif a:
+            out.append(str(a))
+    return ", ".join(str(x) for x in out if x)
+
+
+def details(urls):
+    """Open each job page and read its JobPosting label."""
+    if len(urls) > MAX_PAGES:
+        raise ValueError(f"{len(urls)} job pages, more than the safety limit")
+    out, missing = [], 0
+    for u in urls:
+        try:
+            text = net.get(u).text
+        except net.requests.HTTPError as e:
+            if e.response.status_code in (404, 410):
+                continue
+            raise
+        p = next(postings(text), None)
+        if not p:
+            missing += 1
+            continue
+        org = p.get("hiringOrganization")
+        out.append(job(p.get("title"), where(p), u, str(p.get("datePosted") or ""), org.get("name") if isinstance(org, dict) else None))
+    if missing:
+        raise ValueError(f"{missing} of {len(urls)} job pages could not be understood")
+    return out
+
+
+def linked(page, pattern):
+    text = net.get(page).text
+    urls = {urljoin(page, html.unescape(h)).split("#")[0].split("?")[0] for h in re.findall(r'href=["\']([^"\']+)', text)}
+    urls = sorted(u for u in urls if re.search(pattern, u))
+    if not urls and not re.search(r"no (hay|tenemos|open|current)|sin ofertas|0 (jobs|ofertas)|no jobs|próximamente|actualmente no", text, re.I):
+        raise ValueError("no job links found on the careers page")
+    jobs = details(urls)
+    for j in jobs:
+        j["employer"] = None
+    return jobs
+
+
+def factorial(i, _):
+    return linked(f"https://{i}.factorial.es/", r"/job_posting/")
+
+
+def join(i, _):
+    return linked(f"https://join.com/companies/{i}", rf"/companies/{i}/\d+-")
+
+
+def sitemap(i, cfg):
+    """Big careers sites: read the site's own map, open only Madrid/Barcelona job pages."""
+    rp = net.robots(f"https://{i}/")
+    todo, urls, read = list(rp.site_maps() or [f"https://{i}/sitemap.xml"]), set(), 0
+    todo = [t for t in todo if urlsplit(t).netloc == i]
+    cities = [c for c in ("madrid", "barcelona")]
+    while todo:
+        read += 1
+        if read > 60:
+            raise ValueError("site map too large")
+        r = net.get(todo.pop(0))
+        raw = gzip.decompress(r.content) if r.content[:2] == b"\x1f\x8b" else r.content
+        root = ET.fromstring(raw)
+        locs = [e.text.strip() for e in root.iter() if e.tag.split("}")[-1] == "loc" and e.text]
+        if root.tag.endswith("sitemapindex"):
+            todo += locs
+        else:
+            urls |= {u for u in locs if re.search(r"/jobs?/", u) and any(c in norm(unquote(u)) for c in cities)}
+    if not urls:
+        raise ValueError("site map lists no Madrid or Barcelona job pages the bot can recognise")
+    return details(sorted(urls))
+
+
+def adzuna(_, cfg):
+    app, key = os.environ.get("ADZUNA_APP_ID"), os.environ.get("ADZUNA_APP_KEY")
+    out, c = {}, cfg["adzuna"]
+    for city in ("Madrid", "Barcelona"):
+        for q in c["searches"]:
+            for page in range(1, c["pages_per_search"] + 1):
+                try:
+                    r = net.requests.get(f"https://api.adzuna.com/v1/api/jobs/es/search/{page}", timeout=30, params=dict(
+                        app_id=app, app_key=key, where=city, distance=10, what=q, max_days_old=c["days_old"], results_per_page=50))
+                    status = r.status_code
+                except net.requests.RequestException as e:
+                    raise ValueError(f"Adzuna: {type(e).__name__}") from None   # never print the address: it holds the key
+                if status != 200:
+                    raise ValueError(f"Adzuna answered {status}")
+                net.time.sleep(2.5)
+                res = r.json()["results"]
+                for j in res:
+                    out[j["id"]] = job(re.sub("<.*?>", "", j["title"]), ", ".join(j["location"]["area"][::-1]), j["redirect_url"], j["created"], j["company"].get("display_name"))
+                if len(res) < 50:
+                    break
+    return list(out.values())
+
+
+READERS = {f.__name__: f for f in (greenhouse, smartrecruiters, teamtailor, recruitee, workable, personio, lever, factorial, join, sitemap, adzuna)}

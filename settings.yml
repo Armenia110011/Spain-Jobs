@@ -1,0 +1,57 @@
+# ---- SETTINGS: everything you may want to change is in this file ----
+# The run time lives in .github/workflows/daily.yml (GitHub only reads it there).
+
+cities:
+  Madrid: [madrid, alcobendas, pozuelo de alarcon, las rozas, majadahonda, barajas, san sebastian de los reyes]
+  Barcelona: [barcelona, hospitalet de llobregat, "l'hospitalet", badalona, el prat de llobregat, sant cugat, esplugues]
+
+best_match:            # shown first
+  - assistant restaurant manager
+  - restaurant assistant manager
+  - assistant manager restaurant
+  - assistant f&b manager
+  - f&b assistant manager
+  - assistant director of f&b
+  - assistant f&b director
+  - subdirector de restaurante
+  - subdirector restaurante
+  - subdirector de f&b
+  - subdirector f&b
+  - segundo maitre
+  - 2o maitre
+  - assistant maitre
+
+levels:                # first level that matches wins
+  Assistant manager: [assistant manager, assistant general manager, assistant director, "assistant [a-z& ]{1,40} manager", "assistant [a-z& ]{1,40} director", deputy, subdirector, subdireccion, subjefe, "segundo (maitre|jefe|de cocina)", "2o (maitre|jefe|de cocina)", sous chef, subgobernanta, assistant executive housekeeper, assistant head, "adjunto a? ?(la |al )?(direccion|director|jefe)", duty manager, night manager, jefe de noche]
+  General manager: [general manager, director general, hotel manager, "director (de|del) hotel", "hotel director", managing director, cluster general manager]
+  Director: [director, directora, direccion de, vice president, vp, chief]
+  Head of department: [head, jefe, jefa, executive chef, chef ejecutivo, head chef, executive housekeeper, gobernanta, gobernante, maitre, "chef de cocina"]
+  Manager: [manager, gerente, encargado, encargada, responsable]
+
+always_exclude: [intern, interns, internship, internships, practicas, trainee, trainees, trainee programme, becario, beca, apprentice, aprendiz, working student, estudiante, supervisor, supervisora, supervisores]
+never_manager: [jefe de partida, jefe de rango, jefe de sector, chef de partie, chef de rang, demi chef, night auditor]
+exclude_if_no_manager_word: [waiter, waitress, waiters, server, camarero, camarera, camareros, runner, commis, ayudante, auxiliar, receptionist, recepcionista, recepcionistas, botones, bellboy, bellman, host, hostess, cocinero, cocinera, cocineros, cook, barista, barman, bartender, barback, mozo, limpieza, cleaner, room attendant, housekeeping attendant, attendant, valet, agent, agente, clerk, friegaplatos, dishwasher, steward, kitchen porter, porter, doorman, tecnico de mantenimiento, maintenance technician, repartidor, rider, dependiente, team member, crew, socorrista, lifeguard, therapist, terapeuta, pastelero, oficial]
+send_to_review: [turno, shift, assistant to, management assistant, asistente de direccion, community manager, account manager, team leader, project manager, product manager]
+
+departments:           # first match wins
+  Kitchen: [chef, kitchen, cocina, culinary, pastry, pasteleria]
+  Events and banqueting: [event, events, eventos, banquet, banquets, banqueting, banquetes, catering, mice, groups]
+  Bars: [bar, bars, bares, beverage manager, mixology, cocteleria]
+  F&B and restaurants: ["f&b", food, restaurant, restaurants, restaurante, restaurantes, maitre, sala, outlet, outlets, room service, rooftop, sommelier, breakfast, desayunos]
+  Spa and wellness: [spa, wellness, wellbeing, fitness, gym]
+  Front office and guest relations: [front office, front desk, recepcion, reception, guest, concierge, conserjeria, duty manager, night manager, jefe de noche, welcome]
+  Housekeeping: [housekeeping, housekeeper, gobernanta, gobernante, subgobernanta, pisos, laundry, lavanderia]
+  Revenue and reservations: [revenue, reservations, reservation, reservas, distribution]
+  Sales and marketing: [sales, ventas, comercial, marketing, membership, communications, comunicacion, pr, brand, digital, ecommerce]
+  HR and training: [hr, human resources, people, rrhh, recursos humanos, training, formacion, talent, talento, learning]
+  Finance: [finance, finanzas, financial, financiero, accounting, contable, controller, administracion, compras, purchasing, procurement]
+  Engineering and quality: [engineering, mantenimiento, maintenance, quality, calidad, sustainability, it, sistemas, security, seguridad]
+  Rooms: [rooms, room division, alojamiento]
+  Operations and general management: [general manager, operations, operaciones, hotel manager, hotel, pre-opening, preopening, opening, club, gerente, encargado, director general, area manager]
+
+fnb_departments: [F&B and restaurants, Bars, Events and banqueting]
+
+adzuna:
+  days_old: 30
+  pages_per_search: 2
+  searches: [subdirector restaurante, maitre, jefe sala, encargado restaurante, gerente restaurante, director hotel, subdirector hotel, jefe recepcion, gobernanta, jefe cocina, restaurant manager, hotel manager, "food beverage manager", jefe eventos hotel, revenue manager hotel]

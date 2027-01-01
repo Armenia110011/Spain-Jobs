@@ -1,0 +1,41 @@
+# One line per employer. "read" = how the bot reads it, "id" = its name there.
+# stars / michelin / ownership stay "not confirmed" until an official source confirms them.
+- {name: "Soho House", type: "Members' club", read: greenhouse, id: sohohouseco}
+- {name: "The Social Hub", type: "Lifestyle", read: greenhouse, id: thesocialhub}
+- {name: "Nômade", type: "Lifestyle", read: teamtailor, id: nomade}
+- {name: "Catalonia Hotels & Resorts", type: "Hotel chain", read: teamtailor, id: cataloniahotels}
+- {name: "Hesperia World", type: "Hotel chain", read: teamtailor, id: hesperiaworld}
+- {name: "Florentine", type: "Restaurant", read: teamtailor, id: florentine}
+- {name: "Wingstop España", type: "Restaurant chain", read: teamtailor, id: wingspain}
+- {name: "Accor", type: "Hotel chain", read: smartrecruiters, id: AccorHotel}
+- {name: "Radisson Hotel Group", type: "Hotel chain", read: smartrecruiters, id: RHG}
+- {name: "Motel One", type: "Hotel chain", read: smartrecruiters, id: MotelOne}
+- {name: "DO & CO", type: "Catering and events", read: smartrecruiters, id: DOCO1}
+- {name: "Relais & Châteaux", type: "Hotel chain", read: smartrecruiters, id: RelaisChateaux}
+- {name: "The Entourage Group", type: "Restaurant group", read: recruitee, id: theentouragegroup}
+- {name: "Urban Input Group", type: "Restaurant group", read: personio, id: urban-input-group-sl}
+- {name: "Omicron Hotels", type: "Hotel", read: workable, id: omicron-hotels}
+- {name: "Grupo Goyare", type: "Restaurant group", read: factorial, id: grupogoyare}
+- {name: "Restaurante BarcelonaMilano", type: "Restaurant", read: factorial, id: restaurante-barcelonamilano}
+- {name: "Restaurante Feroz", type: "Restaurant", read: factorial, id: restaurante-feroz}
+- {name: "Wecamp", type: "Lifestyle", read: factorial, id: wecamp}
+- {name: "Ehogroup", type: "Hotel", read: factorial, id: ehogroup}
+- {name: "Grupo Equo", type: "Hotel", read: factorial, id: grupoequo}
+- {name: "Grup RV", type: "Hotel chain", read: factorial, id: gruprv}
+- {name: "Pulitzer Hotels", type: "Hotel", read: factorial, id: pulitzer-hoteles}
+- {name: "Roc Hotels", type: "Hotel chain", read: factorial, id: roc-hotels}
+- {name: "Feelathome", type: "Serviced apartments", read: factorial, id: feelathome}
+- {name: "Seaside Collection", type: "Hotel chain", read: factorial, id: seaside-collection}
+- {name: "Le Room Service", type: "Hotel", read: factorial, id: leroomservice}
+- {name: "Teresa Carles Flax & Kale", type: "Restaurant group", read: factorial, id: teresacarlesflaxandkale}
+- {name: "Grupo Restalia", type: "Restaurant chain", read: factorial, id: gruporestalia}
+- {name: "Grupo Nomo", type: "Restaurant group", read: factorial, id: gruponomo}
+- {name: "Grupo Gastroadictos", type: "Restaurant group", read: factorial, id: grupo-gastroadictos}
+- {name: "Gastroportal", type: "Restaurant group", read: factorial, id: gastroportal}
+- {name: "My Space Barcelona", type: "Serviced apartments", read: join, id: myspacebarcelona}
+- {name: "Atico", type: "Serviced apartments", read: join, id: atico}
+- {name: "GMA Corporate", type: "Hotel", read: join, id: gmacorporate}
+- {name: "Mandarin Oriental", type: "Hotel chain", read: sitemap, id: careers.mandarinoriental.com}
+- {name: "Minor Hotels (NH, Anantara, Tivoli)", type: "Hotel chain", read: sitemap, id: euamcareers.minorhotels.com}
+- {name: "Marriott", type: "Hotel chain", read: sitemap, id: careers.marriott.com}
+- {name: "RIU Hotels & Resorts", type: "Hotel chain", read: sitemap, id: jobs.riu.com}
