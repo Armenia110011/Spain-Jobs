@@ -85,13 +85,20 @@ def messages(host, user, password, days):
     box = imaplib.IMAP4_SSL(host, timeout=30)
     try:
         box.login(user, password)
-        box.select("INBOX", readonly=True)
+        folders = [f.decode(errors="replace") for f in box.list()[1] if f]
+        find = lambda flag: next((re.search(r'("[^"]*"|\S+)$', f).group(1) for f in folders if flag in f.split(")")[0]), None)
         since = (datetime.now() - timedelta(days=days)).strftime("%d-%b-%Y")
+        look = lambda domain: box.search(None, "SINCE", since, "FROM", f'"{"@" if domain == "google.com" else ""}{domain}"')[1][0].split()      # "@google.com": job alerts, never account messages
+        if find("\\Junk") and box.select(find("\\Junk"), readonly=True)[0] == "OK":
+            spam = {name: len(look(d)) for d, name in SENDERS.items()}
+            print("Alert emails in spam:", sum(spam.values()), {k: v for k, v in spam.items() if v} or "")
+        if not (find("\\All") and box.select(find("\\All"), readonly=True)[0] == "OK"):      # also finds archived alerts
+            box.select("INBOX", readonly=True)
         for domain, name in SENDERS.items():
-            for num in box.search(None, "SINCE", since, "FROM", f'"{domain}"')[1][0].split()[-60:]:
+            for num in look(domain)[-60:]:
                 msg = email.message_from_bytes(box.fetch(num, "(BODY.PEEK[])")[1][0][1], policy=email.policy.default)
                 sender = re.search(r"@([\w.-]+)", str(msg["from"]) or "")
-                if sender and (sender.group(1).lower() == domain or sender.group(1).lower().endswith("." + domain)):
+                if sender and (sender.group(1).lower() == domain or domain != "google.com" and sender.group(1).lower().endswith("." + domain)):
                     yield name, msg
     finally:
         try:
