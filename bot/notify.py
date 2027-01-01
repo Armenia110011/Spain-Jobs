@@ -21,7 +21,16 @@ def send(topic, jobs):
 
 def deliver(jobs):
     waiting = [j for j in jobs if j.get("alert")]
-    topic = os.environ.get("NTFY_TOPIC")
+    topic = os.environ.get("NTFY_TOPIC", "").strip()
     if waiting and (not topic or send(topic, [j for j in waiting if j["status"] != "Closed"])):
         for j in waiting:
             del j["alert"]
+
+
+if __name__ == "__main__":      # test alert, started by hand
+    t = os.environ.get("NTFY_TOPIC", "").strip()
+    if not t:
+        raise SystemExit("NTFY_TOPIC is not saved in GitHub Secrets yet")
+    r = requests.post("https://ntfy.sh/", json=dict(topic=t, title="Your job alerts work", message="You will get a message like this when a new job is posted.", click="https://armenia110011.github.io/Spain-Jobs/"), timeout=20)
+    print("ntfy answered", r.status_code)
+    raise SystemExit(0 if r.ok else 1)
