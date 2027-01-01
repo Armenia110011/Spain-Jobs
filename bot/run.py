@@ -34,6 +34,13 @@ def place(r, e):
     return "" if not p or len(p) > 60 or norm(p) in norm(r["title"] + " " + e["name"]) else p
 
 
+def agency_ok(r, lvl, dep):
+    """Agencies fill every kind of job and leave old ads online: keep clear hospitality jobs from the last four months."""
+    hospitality = dep in ("F&B and restaurants", "Bars", "Events and banqueting", "Front office and guest relations", "Rooms") or re.search(r"\bhotel|restaura|catering|hosteler", norm(r["title"]))
+    recent = not re.match(r"\d{4}-\d\d-\d\d", r["posted"]) or (datetime.now() - datetime.fromisoformat(r["posted"][:10])).days <= 120
+    return bool(hospitality and recent and lvl != "To review" and not re.search(r"sector public|logistic|industrial|carnic", norm(r["title"])))
+
+
 def merge(old, results, cfg, today, known=None, clock=""):
     """old: {key: job}. Returns the new {key: job} and the list of sources that failed.
     known: sources read before. A newly connected employer does not set off alerts for all its old jobs."""
@@ -57,6 +64,8 @@ def merge(old, results, cfg, today, known=None, clock=""):
             kind = e.get("type", "")
             dep = department(r["title"], cfg, kind)
             if dep in cfg["hide_departments"]:
+                continue
+            if kind in ("Staffing agency", "Recruiter") and not agency_ok(r, lvl, dep):
                 continue
             j = found.setdefault(k, dict(title=r["title"], company=emp, group_name=e["name"], city=c, level=lvl, department=dep,
                  employer_type=e.get("type", "not confirmed"), stars=e.get("stars", "not confirmed"), michelin=e.get("michelin", "not confirmed"),
@@ -124,7 +133,7 @@ def listing(jobs, run):
 
 def page(jobs, run, market):
     """The phone page. Everything it needs is inside one file."""
-    keep = ("title", "place", "company", "city", "level", "department", "group", "url", "status", "first_seen", "found_at")
+    keep = ("title", "place", "company", "city", "level", "department", "group", "url", "status", "first_seen", "found_at", "posted")
     off = run.get("watched", {})
     data = dict(jobs=[{**{k: j.get(k, "") for k in keep}, **({"seen": 1} if all(s.startswith("page:") for s in j["sources"]) else {})} for j in sorted(jobs, key=order) if j["status"] != "Closed"], finished=run["finished"],
                 check=[dict(name=e["name"], url=e["check_yourself"], why=e["why"]) for e in run["check_yourself"]]

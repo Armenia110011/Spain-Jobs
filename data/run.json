@@ -2,29 +2,7 @@
  "finished": "2027-01-01 19:13",
  "started_by": "push",
  "connected": 72,
- "failed": [
-  {
-   "name": "Grupo Constant",
-   "source": "viterbit:grupoconstant",
-   "error": "ValueError: 2101 job pages, more than the safety limit",
-   "blocked": false,
-   "tried": "2027-01-01"
-  },
-  {
-   "name": "Grupo 360 ETT",
-   "source": "viterbit:grupo-360-recursos-humanos-ett",
-   "error": "ValueError: 235 job pages, more than the safety limit",
-   "blocked": false,
-   "tried": "2027-01-01"
-  },
-  {
-   "name": "Cømpanium Hospitality (headhunter)",
-   "source": "links:companium",
-   "error": "ValueError: 25 of 28 job pages could not be understood",
-   "blocked": false,
-   "tried": "2027-01-01"
-  }
- ],
+ "failed": [],
  "check_yourself": [
   {
    "name": "Radisson Hotel Group",
@@ -517,7 +495,6 @@
   "viterbit:casinogranmadrid",
   "viterbit:company",
   "viterbit:eatout",
-  "viterbit:empleabilidad-ett",
   "viterbit:foodbox",
   "viterbit:goiko",
   "viterbit:grupobarbillon",
@@ -526,7 +503,6 @@
   "viterbit:lamartinuca",
   "viterbit:leonardo-hotels",
   "viterbit:lifegourmetcatering",
-  "viterbit:montaner",
   "viterbit:pierre-vacances",
   "viterbit:sercotel",
   "viterbit:sodexo",
@@ -625,12 +601,8 @@
   "viterbit:foodbox": 1,
   "viterbit:lifegourmetcatering": 3,
   "viterbit:lamartinuca": 6,
-  "viterbit:sodexo": 2,
-  "viterbit:company": 2,
   "viterbit:casinogranmadrid": 3,
-  "viterbit:montaner": 113,
   "viterbit:pierre-vacances": 7,
-  "viterbit:empleabilidad-ett": 82,
   "viterbit:vinccihoteles": 0,
   "factorial:sofitel": 0,
   "factorial:museodeljamon": 0

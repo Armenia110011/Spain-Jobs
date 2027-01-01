@@ -243,6 +243,8 @@ def sitemap(i, cfg):
 def viterbit(i, cfg):
     base = f"https://{i}/" if "." in i else f"https://{i}.viterbit.site/"
     urls = {u for u in read_maps([base + "sitemap.xml"]) if re.search(r"-[\w-]{12}/$", u)}
+    if "agency" in cfg["employer"].get("type", ""):         # agencies fill every kind of job: open only the hospitality ones
+        urls = {u for u in urls if re.search(r"maitre|sala\b|sala-|restaura|hotel|f-?b-|food|\bbar-|evento|banquet|recepci|catering|hostel|sumiller", u)}
     return details(not_junior(urls, cfg))
 
 

@@ -87,8 +87,7 @@
 - {name: "Foodbox", type: "Restaurant group", read: viterbit, id: foodbox}
 - {name: "Life Gourmet Catering", type: "Catering and events", read: viterbit, id: lifegourmetcatering}
 - {name: "La Martinuca", type: "Restaurant", read: viterbit, id: lamartinuca}
-- {name: "Sodexo", type: "Catering and events", read: viterbit, id: sodexo}
-- {name: "Landy Company", type: "not confirmed", read: viterbit, id: company}
+- {name: "Sodexo", type: "Catering and events", check_yourself: "https://sodexo.epreselec.com", why: "the page is protected by a CAPTCHA"}
 - {name: "Casino Gran Madrid", type: "Nightlife and entertainment", read: viterbit, id: casinogranmadrid}
 - {name: "Grupo Constant", type: "Staffing agency", read: viterbit, id: grupoconstant}
 - {name: "Grup Montaner", type: "Staffing agency", read: viterbit, id: montaner}
@@ -98,4 +97,4 @@
 - {name: "Vincci Hoteles", type: "Hotel chain", read: viterbit, id: vinccihoteles}
 - {name: "Sofitel Barcelona Skipper", type: "Hotel", read: factorial, id: sofitel}
 - {name: "Museo del Jamón", type: "Restaurant chain", read: factorial, id: museodeljamon}
-- {name: "Cømpanium Hospitality (headhunter)", type: "Recruiter", read: links, id: companium, page: "https://www.careers-page.com/companium-hospitality", pattern: "/companium-hospitality/job/"}
+- {name: "Cømpanium Hospitality (headhunter)", type: "Recruiter", read: links, id: companium, page: "https://www.careers-page.com/companium-hospitality", pattern: "/companium-hospitality/job/", simple: true}
