@@ -1,125 +1,540 @@
 [
  {
-  "name": "Four Seasons",
-  "type": "5-star or luxury (to confirm)",
-  "site": "https://careers.fourseasons.com",
-  "systems": {
-   "workday": "fourseasons.wd3.myworkdayjobs.com/search/job/Four-Seasons-New-Cairo-Capital-at-Madinaty/On-Site-Lead--Project-Manager----Four-Seasons-Hotel-and-Private-Residences-New-Cairo-Capital-at-Madinaty--Egypt_REQ10401202/apply"
-  },
+  "name": "Museo del Jamón",
+  "type": "Restaurant",
+  "city": "Madrid",
+  "places": 2,
+  "site": "https://www.museodeljamon.com/",
   "careers": [
-   "https://careers.fourseasons.com/us/en/jointalentcommunity",
-   "https://careers.fourseasons.com/us/en/c/early-in-career-programs-jobs",
-   "https://careers.fourseasons.com/us/en/c/corporate-jobs"
-  ]
- },
- {
-  "name": "Hotel Arts Barcelona",
-  "type": "5-star or luxury (to confirm)",
-  "site": "https://www.hotelartsbarcelona.com",
-  "systems": {
-   "oracle": "ejwl.fa.us2.oraclecloud.com"
-  },
-  "careers": [
-   "https://careers.marriott.com/the-ritz-carlton-careers/"
-  ]
- },
- {
-  "name": "Sir Hotels",
-  "type": "5-star or luxury (to confirm)",
-  "site": "https://www.sirhotels.com",
-  "careers": [
-   "https://careers.sirclecollection.com/sir-hotels",
-   "https://www.sirhotels.com/en/sircle-club/?utm_source=sir-header&utm_medium=referral&utm_campaign=sircle-club-button"
+   "https://www.museodeljamon.com/contacto/"
   ],
   "titles": [
-   "General Manager - Hotel Sir Victor"
+   "Responsable"
   ]
  },
  {
-  "name": "Único Hotels",
-  "type": "5-star or luxury (to confirm)",
-  "site": "https://www.unicohotels.com",
+  "name": "Leonardo Boutique Hotel Madrid",
+  "type": "Hotel",
+  "city": "Barcelona + Madrid",
+  "places": 3,
+  "stars": "3",
+  "site": "https://www.leonardo-hotels.com/",
+  "systems": {
+   "viterbit": "leonardo-hotels",
+   "workday": "leonardohotels.wd103.myworkdayjobs.com/recruiting_LeonardoHotelsExternalCareers"
+  },
+  "careers": [
+   "https://jobs.leonardo-hotels.com/jobs",
+   "https://sunflowermanagement.wd502.myworkdayjobs.com/Leonardo_Hotels_Career",
+   "https://careers.leonardohotels.com/"
+  ]
+ },
+ {
+  "name": "Exe Pozuelo",
+  "type": "Hotel",
+  "city": "Barcelona + Madrid",
+  "places": 36,
+  "stars": "3",
+  "site": "https://www.eurostarshotels.com/",
+  "careers": [
+   "https://www.eurostarshotels.com/empleo"
+  ],
+  "titles": [
+   "gestión empresarial responsable"
+  ]
+ },
+ {
+  "name": "NYX Hotel",
+  "type": "Hotel",
+  "city": "Madrid",
+  "places": 2,
+  "site": "https://www.nyx-hotels.com/",
+  "systems": {
+   "viterbit": "leonardo-hotels"
+  },
+  "careers": [
+   "https://jobs.leonardo-hotels.com/jobs?_gl=1*1xo78dj*_ga*NzQ5Njk5MDMwLjE2NTUyOTMyODI.*_ga_8N87CEP19S*MTcxNzU4NTg4Ny43MjguMS4xNzE3NTg2Mjk2LjAuMC4w",
+   "https://careersatleonardohotels.com/"
+  ]
+ },
+ {
+  "name": "Hard Rock Cafe",
+  "type": "Restaurant",
+  "city": "Barcelona",
+  "places": 1,
+  "site": "https://www.hardrockcafe.com/",
+  "systems": {
+   "workday": "seminolehardrock.wd503.myworkdayjobs.com/en-US/seminolehardrockcareers/userHome"
+  },
+  "careers": [
+   "https://www.gotoworkhappy.com/"
+  ]
+ },
+ {
+  "name": "Gloria Osteria Barcelona",
+  "type": "Restaurant",
+  "city": "Barcelona",
+  "places": 1,
+  "site": "https://gloria-osteria.com/",
+  "careers": [
+   "https://www.bigmammagroup.com/joinus"
+  ],
+  "titles": [
+   "Filippo Executive Chef (coming soon)",
+   "Simone Sous Chef (coming soon)",
+   "Virginia Executive Chef (coming soon)"
+  ]
+ },
+ {
+  "name": "Museo del Jamón",
+  "type": "Restaurant",
+  "city": "Madrid",
+  "places": 1,
+  "site": "https://www.museodeljamon.es/",
+  "careers": [
+   "https://www.museodeljamon.com/contacto/"
+  ],
+  "titles": [
+   "Responsable"
+  ]
+ },
+ {
+  "name": "Pez Vela Chiringuito",
+  "type": "Restaurant",
+  "city": "Barcelona",
+  "places": 2,
+  "site": "https://grupotragaluz.com/",
+  "systems": {
+   "bizneo": "grupo-tragaluz.careers.ats.bizneo.cloud",
+   "bizneo-own-domain": "yes"
+  },
+  "careers": [
+   "https://grupo-tragaluz.careers.ats.bizneo.cloud/jobs"
+  ]
+ },
+ {
+  "name": "HOT Frankfurt",
+  "type": "Restaurant",
+  "city": "Barcelona",
+  "places": 1,
+  "site": "https://hotfrankfurt.com/",
+  "careers": [
+   "https://hotfrankfurt.com/es/trabaja"
+  ],
+  "jsonld": "https://hotfrankfurt.com/es/trabaja",
+  "titles": [
+   "HOT MANAGER"
+  ]
+ },
+ {
+  "name": "Bob W Madrid Arte",
+  "type": "Hotel",
+  "city": "Madrid",
+  "places": 1,
+  "site": "https://bobw.co/",
+  "systems": {
+   "teamtailor-own-domain": "yes"
+  },
+  "careers": [
+   "https://careers.bobw.co/",
+   "https://careers.bobw.co/jobs",
+   "https://bobw.co/bobs-rewards"
+  ],
+  "titles": [
+   "Business Development Manager - Munich (m/f/d)"
+  ]
+ },
+ {
+  "name": "Ramón Freixa",
+  "type": "Restaurant",
+  "city": "Madrid",
+  "places": 2,
+  "stars": "5",
+  "site": "https://www.unicohotelmadrid.com/",
   "systems": {
    "teamtailor-own-domain": "yes"
   },
   "careers": [
    "https://careers.unicohotels.com/"
+  ],
+  "titles": [
+   "Project Manager | Jefe/a de Proyectos"
   ]
  },
  {
-  "name": "URSO Hotel",
-  "type": "5-star or luxury (to confirm)",
-  "site": "https://www.hotelurso.com",
+  "name": "Goiko Grill",
+  "type": "Restaurant",
+  "city": "Madrid",
+  "places": 6,
+  "site": "https://www.goikogrill.com/",
   "systems": {
-   "sesame": "app.sesametime.com/complaint/ursohotel/company"
+   "viterbit": "goiko",
+   "viterbit-own-domain": "yes"
+  },
+  "careers": [
+   "https://goiko.viterbit.site/?utm_source=organic&utm_medium=webgoiko"
+  ],
+  "titles": [
+   "- Lucía Piedrabuena (Gerente de Operaciones) -",
+   "- Reinaldo Vargas (Goiko Manager) -",
+   "Jefe/a de Cocina - C.C Bahia Plaza",
+   "Jefe/a de cocina - Calle de la Paz",
+   "Jefe/a de cocina - Plaza Alonso Martinez"
+  ]
+ },
+ {
+  "name": "Líbere Hospitality",
+  "type": "Hotel",
+  "site": "https://www.liberehospitality.com",
+  "systems": {
+   "teamtailor": "alliron",
+   "teamtailor-own-domain": "yes"
+  },
+  "careers": [
+   "https://alliron.teamtailor.com"
+  ]
+ },
+ {
+  "name": "Sodexo",
+  "type": "Catering and events",
+  "site": "https://www.sodexo.es",
+  "systems": {
+   "epreselec": "sodexo"
+  },
+  "careers": [
+   "https://www.sodexo.es/trabajar-en-sodexo"
+  ]
+ },
+ {
+  "name": "Globales Acis y Galatea",
+  "type": "Hotel",
+  "city": "Madrid",
+  "places": 2,
+  "stars": "3",
+  "site": "https://www.globales.com/",
+  "systems": {
+   "epreselec": "globales"
+  },
+  "careers": [
+   "https://www.globales.com/es/trabaja-con-nosotros/"
+  ]
+ },
+ {
+  "name": "Avani Alonso Martinez Madrid",
+  "type": "Hotel",
+  "city": "Madrid",
+  "places": 2,
+  "site": "https://www.avanihotels.com/",
+  "systems": {
+   "workday": "minor.wd102.myworkdayjobs.com/Careers"
+  },
+  "careers": [
+   "https://www.avanihotels.com/en/careers"
+  ]
+ },
+ {
+  "name": "Caterina 22@",
+  "type": "Hotel",
+  "city": "Barcelona",
+  "places": 1,
+  "site": "https://caterina.house/",
+  "systems": {
+   "join": "caterina"
+  },
+  "careers": [
+   "https://join.com/companies/caterina"
+  ]
+ },
+ {
+  "name": "Hotel Meninas",
+  "type": "Hotel",
+  "city": "Madrid",
+  "places": 1,
+  "site": "https://www.hotelmeninas.es/",
+  "systems": {
+   "factorial": "hotelopera"
   }
  },
  {
-  "name": "Gran Hotel Inglés",
-  "type": "5-star or luxury (to confirm)",
-  "site": "https://www.granhotelingles.com",
+  "name": "Sound hostel",
+  "type": "Hotel",
+  "city": "Barcelona",
+  "places": 1,
+  "site": "https://behostels.com/",
   "careers": [
-   "https://hiddenhotels.com/trabaja-con-nosotros/"
+   "https://behostels.com/work-with-us-at-be-hostels-barcelona-and-zaragoza/"
   ],
   "titles": [
-   "Jefe/a de cocina"
+   "manager@behostels.com"
   ]
  },
  {
-  "name": "VP Hoteles",
-  "type": "5-star or luxury (to confirm)",
-  "site": "https://www.vphoteles.com",
+  "name": "Evenia Rocafort",
+  "type": "Hotel",
+  "city": "Barcelona",
+  "places": 1,
+  "stars": "3",
+  "site": "https://www.eveniahotels.com/",
   "systems": {
-   "epreselec": "grupovp"
+   "bizneo-own-domain": "yes"
   },
   "careers": [
-   "https://www.vphoteles.com/empleo-hoteles/"
-  ],
-  "titles": [
-   "VP DESIGN",
-   "VP HOTELES",
-   "VP Hoteles",
-   "VP Jardín de Recoletos",
-   "VP Jardín de Tres Cantos",
-   "VP Plaza España Design 5*",
-   "VP SOGNIO",
-   "VP SOGNIO Madroño",
-   "VP SOGNIO Metropolitano"
+   "https://trabajaconnosotros.eveniahotels.com/jobs_preview"
   ]
  },
  {
-  "name": "Barceló",
-  "type": "5-star or luxury (to confirm)",
-  "site": "https://www.barcelo.com",
+  "name": "Tótem Hotel Madrid",
+  "type": "Hotel",
+  "city": "Madrid",
+  "places": 1,
+  "stars": "3",
+  "site": "https://www.totem-madrid.com/",
   "systems": {
-   "workday": "barcelo.wd3.myworkdayjobs.com/es/Barcelo_Careers/introduceYourself"
+   "sesame": "app.sesametime.com/complaint/totem"
+  }
+ },
+ {
+  "name": "Hotel Bagués",
+  "type": "Hotel",
+  "city": "Barcelona",
+  "places": 2,
+  "stars": "5",
+  "site": "https://www.hotelbagues.com/",
+  "systems": {
+   "epreselec": "derbyhotels"
   },
   "careers": [
-   "https://www.barcelogrupo.com/trabaja-con-nosotros/carrera-profesional/"
-  ],
-  "titles": [
-   "Un turismo responsable"
+   "https://derbyhotels.epreselec.com/Ofertas/Ofertas.aspx"
   ]
  },
  {
-  "name": "Iberostar",
-  "type": "5-star or luxury (to confirm)",
-  "site": "https://www.grupoiberostar.com",
+  "name": "Relais & Châteaux Hotel Heritage Madrid",
+  "type": "Hotel",
+  "city": "Madrid",
+  "places": 1,
+  "site": "https://heritagemadridhotel.com/",
   "systems": {
-   "epreselec": "iberostarempleo"
+   "smartrecruiters": "RelaisChateaux"
   },
   "careers": [
-   "https://www.grupoiberostar.com/es/portal-de-empleo/",
-   "https://www.grupoiberostar.com/es/equipo/"
+   "https://careers.smartrecruiters.com/RelaisChateaux/heritage-madrid-hotel"
+  ]
+ },
+ {
+  "name": "Ohla Barcelona",
+  "type": "Hotel",
+  "city": "Barcelona",
+  "places": 2,
+  "stars": "5",
+  "site": "https://www.ohlabarcelona.com/",
+  "systems": {
+   "teamtailor-own-domain": "yes"
+  },
+  "careers": [
+   "https://www.ohlaboutiquehotels.com/es/trabaja-con-nosotros/"
+  ]
+ },
+ {
+  "name": "Meininger Barcelona Fira Gran Vía",
+  "type": "Hotel",
+  "city": "Barcelona",
+  "places": 2,
+  "site": "https://www.meininger-hotels.com/",
+  "systems": {
+   "workday": "meiningerhotels.wd103.myworkdayjobs.com/MeiningerHotelsCareers/job/MEININGER-Hotel-Berlin-Alexanderplatz/Ausbildung-zur-Hotelfachfrau--mann--w-m-d-_JR-100769/apply"
+  },
+  "careers": [
+   "https://www.meininger-hotels.com/en/career/future-talents-programs/",
+   "https://www.meininger-hotels.com/en/career/jobs/",
+   "https://www.meininger-hotels.com/en/career/"
   ],
   "titles": [
-   "Consumo responsable",
-   "Crecimiento responsable",
-   "Deliciosamente responsable",
-   "Nuestro compromiso con el turismo responsable",
-   "Te invitamos a formar parte de una compañía internacional, líder en turismo responsable.",
-   "Trabajamos cada día para seguir impulsando un modelo de turismo responsable.",
-   "Turismo Responsable"
+   "Assistant Hotel Manager (f/m/d)",
+   "Assistant Hotel Manager (w/m/d)",
+   "Director of Accounting Operations (f/m/d)",
+   "Hotel Manager (m/w/d)",
+   "Reception Supervisor (f/m/d)",
+   "Supervisor (Front Office / F&B) (f/m/d)",
+   "Supervisor Rezeption (m/w/d)",
+   "Supervisor Service (w/m/d)"
+  ]
+ },
+ {
+  "name": "Cervantes",
+  "type": "Restaurant",
+  "city": "Madrid",
+  "places": 1,
+  "site": "http://pizzeriacervantes.com/",
+  "careers": [
+   "https://careers.feverup.com"
+  ],
+  "titles": [
+   "Copenhagen Senior Strategic Partner Manager Partner Management",
+   "Madrid B2B Growth Marketing Manager (Inbound & Automation) Marketing",
+   "Stockholm Senior Strategic Partner Manager Partner Management"
+  ]
+ },
+ {
+  "name": "AC Hotel Recoletos",
+  "type": "Hotel",
+  "city": "Madrid",
+  "places": 8,
+  "stars": "5",
+  "site": "http://www.espanol.marriott.com/",
+  "systems": {
+   "oracle": "ejwl.fa.us2.oraclecloud.com"
+  },
+  "careers": [
+   "https://careers.marriott.com/es-XM/"
+  ]
+ },
+ {
+  "name": "Zuma",
+  "type": "Restaurant",
+  "city": "Madrid",
+  "places": 1,
+  "site": "https://zumarestaurant.com/",
+  "systems": {
+   "harri": "harri.com/9b941146-f5f8-4dab-abb5-934b97c3f683"
+  },
+  "careers": [
+   "https://zumarestaurant.com/en",
+   "https://harri.com/Zuma-186",
+   "https://www.zumarestaurant.com/en/the-list"
+  ]
+ },
+ {
+  "name": "4 Latas",
+  "type": "Restaurant",
+  "city": "Barcelona",
+  "places": 1,
+  "site": "https://4latas.bar/",
+  "careers": [
+   "https://galeragroup.com/trabaja-con-nosotros/",
+   "https://galeragroup.com/trabaja-con-nosotros/%20"
+  ],
+  "titles": [
+   "Responsable:"
+  ]
+ },
+ {
+  "name": "Flax&Kale",
+  "type": "Restaurant",
+  "city": "Barcelona",
+  "places": 2,
+  "site": "https://www.flaxandkale.com/",
+  "systems": {
+   "factorial": "teresacarlesflaxandkale"
+  },
+  "careers": [
+   "https://teresacarlesflaxandkale.factorial.es/"
+  ]
+ },
+ {
+  "name": "Sibuya",
+  "type": "Restaurant",
+  "city": "Madrid",
+  "places": 1,
+  "site": "https://sibuyaurbansushibar.com/",
+  "systems": {
+   "viterbit": "gruposibuya"
+  }
+ },
+ {
+  "name": "Aparthotel Allada",
+  "type": "Hotel",
+  "city": "Barcelona",
+  "places": 3,
+  "site": "https://www.barcelona-apartment.com/",
+  "systems": {
+   "epreselec": "derbyhotels"
+  },
+  "careers": [
+   "https://derbyhotels.epreselec.com/Ofertas/Ofertas.aspx"
+  ]
+ },
+ {
+  "name": "Arpillera",
+  "type": "Bar or club",
+  "city": "Madrid",
+  "places": 2,
+  "site": "https://arpilleraybomarea.com/",
+  "systems": {
+   "epreselec": "azoteagrupo"
+  },
+  "careers": [
+   "https://azoteagrupo.com/empleo"
+  ]
+ },
+ {
+  "name": "El Fogón de Lucho",
+  "type": "Restaurant",
+  "city": "Madrid",
+  "places": 2,
+  "site": "https://www.jlrcrestaurantes.es/",
+  "systems": {
+   "jobtoday": "jobtoday.com/MsIvUNDH2Vb"
+  },
+  "careers": [
+   "https://www.jlrcrestaurantes.es/blank-1"
+  ]
+ },
+ {
+  "name": "Hostel Anguita",
+  "type": "Hotel",
+  "city": "Madrid",
+  "places": 1,
+  "site": "https://www.hostelworld.com/",
+  "systems": {
+   "teamtailor-own-domain": "yes"
+  },
+  "careers": [
+   "https://people.hostelworld.com/",
+   "https://hostelworld.onelink.me/IdiK/9v6e37wq"
+  ]
+ },
+ {
+  "name": "The Principal Madrid",
+  "type": "Hotel",
+  "city": "Madrid",
+  "places": 3,
+  "stars": "5",
+  "site": "http://www.theprincipalmadridhotel.com/",
+  "systems": {
+   "teamtailor-own-domain": "yes"
+  },
+  "careers": [
+   "https://careers.unicohotels.com/"
+  ],
+  "titles": [
+   "Project Manager | Jefe/a de Proyectos"
+  ]
+ },
+ {
+  "name": "StreetXo",
+  "type": "Restaurant",
+  "city": "Madrid",
+  "places": 1,
+  "site": "https://www.streetxo.com/",
+  "systems": {
+   "bizneo-own-domain": "yes"
+  },
+  "careers": [
+   "https://streetxo.jobsxo.com/jobs"
+  ]
+ },
+ {
+  "name": "Can Lluís",
+  "type": "Restaurant",
+  "city": "Barcelona",
+  "places": 1,
+  "site": "https://canlluis.com/",
+  "careers": [
+   "https://elpais.com/quadern/gastronomia/2026-08-17/restaurants-de-barcelona-per-descobrir-a-la-tornada-de-vacances.html"
+  ],
+  "titles": [
+   "Cartas al Director",
+   "Maestría Oficial en Dirección de Marketing y Gestión Comercial"
   ]
  },
  {
@@ -145,137 +560,6 @@
   ]
  },
  {
-  "name": "Kempinski",
-  "type": "5-star or luxury (to confirm)",
-  "site": "https://careers.kempinski.com",
-  "systems": {
-   "pinpoint": "kempinski"
-  },
-  "careers": [
-   "https://kempinski.pinpointhq.com"
-  ]
- },
- {
-  "name": "Pestana",
-  "type": "5-star or luxury (to confirm)",
-  "site": "https://www.pestana.com",
-  "systems": {
-   "successfactors": "rmkcdn.successfactors.com"
-  },
-  "careers": [
-   "https://careers.pestanagroup.com/?locale=en_US"
-  ]
- },
- {
-  "name": "Eurostars Hotel Company",
-  "type": "Hotel",
-  "site": "https://www.eurostarshotelcompany.com",
-  "careers": [
-   "https://www.eurostarshotels.com/empleo"
-  ],
-  "titles": [
-   "gestión empresarial responsable"
-  ]
- },
- {
-  "name": "Grupo Hotusa",
-  "type": "Hotel",
-  "site": "https://www.grupohotusa.com",
-  "systems": {
-   "successfactors": "rmkcdn.successfactors.com"
-  },
-  "careers": [
-   "https://jobs.grupohotusa.com/"
-  ],
-  "titles": [
-   "Responsable de consentimiento de cookies"
-  ]
- },
- {
-  "name": "Sercotel",
-  "type": "Hotel",
-  "site": "https://www.sercotelhoteles.com",
-  "systems": {
-   "epreselec": "sercotel"
-  },
-  "careers": [
-   "https://www.sercotelhoteles.com/es/trabaja-con-nosotros"
-  ]
- },
- {
-  "name": "Yurbban",
-  "type": "Hotel",
-  "site": "https://www.yurbban.com",
-  "systems": {
-   "careerspage": "yurbbanhospitalitygroup"
-  },
-  "careers": [
-   "https://www.careers-page.com/yurbbanhospitalitygroup",
-   "https://www.yurbban.com"
-  ]
- },
- {
-  "name": "Leonardo Hotels",
-  "type": "Hotel",
-  "site": "https://www.leonardo-hotels.com",
-  "systems": {
-   "viterbit": "leonardo-hotels",
-   "workday": "leonardohotels.wd103.myworkdayjobs.com/recruiting_LeonardoHotelsExternalCareers"
-  },
-  "careers": [
-   "https://jobs.leonardo-hotels.com/jobs",
-   "https://sunflowermanagement.wd502.myworkdayjobs.com/Leonardo_Hotels_Career",
-   "https://careers.leonardohotels.com/"
-  ]
- },
- {
-  "name": "Generator",
-  "type": "Hotel",
-  "site": "https://staygenerator.com",
-  "systems": {
-   "harri": "harri.com/Generator-All-Brands"
-  },
-  "careers": [
-   "https://jobs.staygenerator.com/"
-  ]
- },
- {
-  "name": "CitizenM",
-  "type": "Hotel",
-  "site": "https://careers.citizenm.com",
-  "systems": {
-   "pinpoint": "citizenm"
-  },
-  "careers": [
-   "https://careers.anotherstar.com/",
-   "https://careers.anotherstar.com/?scroll_to=js-careers-jobs-block",
-   "http://careers.anotherstar.com/"
-  ]
- },
- {
-  "name": "Only YOU Hotels",
-  "type": "Hotel",
-  "site": "https://www.onlyyouhotels.com",
-  "careers": [
-   "https://www.onlyyouhotels.com/conoce-only-you-hotels/trabaja-con-nosotros/",
-   "https://www.onlyyouhotels.com/youniverse/only-you-atelier-by-eleven-people/"
-  ],
-  "titles": [
-   "Responsable del tratamiento:"
-  ]
- },
- {
-  "name": "Evenia",
-  "type": "Hotel",
-  "site": "https://www.eveniahotels.com",
-  "systems": {
-   "bizneo-own-domain": "yes"
-  },
-  "careers": [
-   "https://trabajaconnosotros.eveniahotels.com/jobs_preview"
-  ]
- },
- {
   "name": "Ibersol",
   "type": "Hotel",
   "site": "https://www.ibersol.es",
@@ -284,17 +568,6 @@
   },
   "careers": [
    "https://www.ibersol.es/es/trabaja-con-nosotros/"
-  ]
- },
- {
-  "name": "Hotusa Exe",
-  "type": "Hotel",
-  "site": "https://www.exehotels.com",
-  "careers": [
-   "https://www.eurostarshotels.com/empleo"
-  ],
-  "titles": [
-   "gestión empresarial responsable"
   ]
  },
  {
@@ -311,102 +584,23 @@
   ]
  },
  {
-  "name": "Artiem",
+  "name": "VP Plaza España Design",
   "type": "Hotel",
-  "site": "https://www.artiemhotels.com",
+  "city": "Madrid",
+  "places": 1,
+  "stars": "5",
+  "site": "https://www.plazaespana-hotel.com/",
   "systems": {
-   "viterbit-own-domain": "yes",
-   "viterbit": "artiemhotels"
+   "epreselec": "grupovp"
   },
   "careers": [
-   "https://jobs.artiemhotels.com",
-   "https://www.artiemhotels.com/empleo.html",
-   "https://artiemhotels.com/artiem-loquesomos.html"
+   "https://www.plazaespana-hotel.com/empleo-hoteles-madrid/"
   ],
   "titles": [
-   "- Maria Ángeles Andreu (Jefa Partida ARTIEM Audax) -",
-   "- Nuria Martínez Raya (Mánager F&B ARTIEM Audax) -",
-   "Jefe/a de Recepción ARTIEM Carlos"
-  ]
- },
- {
-  "name": "Port Hotels",
-  "type": "Hotel",
-  "site": "https://www.porthotels.es",
-  "careers": [
-   "https://www.porthotels.es/trabaja-con-nosotros.html",
-   "https://www.porthotels.es/port-shapers.html"
-  ],
-  "titles": [
-   "2º Jefe/a de Cocina",
-   "2º Jefe/a de cocina"
-  ]
- },
- {
-  "name": "Aspasios",
-  "type": "Hotel",
-  "site": "https://www.aspasios.com",
-  "systems": {
-   "factorial": "aspasios"
-  },
-  "careers": [
-   "https://www.aspasios.com/destination/porto"
-  ]
- },
- {
-  "name": "Líbere Hospitality",
-  "type": "Hotel",
-  "site": "https://www.liberehospitality.com",
-  "systems": {
-   "teamtailor": "alliron",
-   "teamtailor-own-domain": "yes"
-  },
-  "careers": [
-   "https://alliron.teamtailor.com"
-  ]
- },
- {
-  "name": "Big Mamma",
-  "type": "Restaurant group",
-  "site": "https://www.bigmammagroup.com",
-  "careers": [
-   "https://www.bigmammagroup.com/joinus"
-  ],
-  "titles": [
-   "Filippo Executive Chef (coming soon)",
-   "Simone Sous Chef (coming soon)",
-   "Virginia Executive Chef (coming soon)"
-  ]
- },
- {
-  "name": "Azotea Grupo",
-  "type": "Restaurant group",
-  "site": "https://azoteagrupo.com",
-  "systems": {
-   "epreselec": "azoteagrupo"
-  },
-  "careers": [
-   "https://azoteagrupo.com/empleo",
-   "https://azoteagrupo.com/empleo/"
-  ]
- },
- {
-  "name": "Goiko",
-  "type": "Restaurant group",
-  "site": "https://www.goiko.com",
-  "systems": {
-   "viterbit": "goiko",
-   "viterbit-own-domain": "yes"
-  },
-  "careers": [
-   "https://goiko.viterbit.site/?utm_source=organic&utm_medium=webgoiko"
-  ],
-  "titles": [
-   "- Lucía Piedrabuena (Gerente de Operaciones) -",
-   "- Reinaldo Vargas (Goiko Manager) -",
-   "Jefe/a de Cocina - C.C Bahia Plaza",
-   "Jefe/a de cocina - Calle de la Paz",
-   "Jefe/a de cocina - Plaza Alonso Martinez"
+   "Acceso a la zona de aguas del VP Biloba Spa",
+   "Forme parte de VP Hoteles",
+   "VP Biloba Spa",
+   "VP Plaza España Design 5*"
   ]
  },
  {
@@ -427,27 +621,176 @@
   ]
  },
  {
-  "name": "Grupo 7 Portes",
-  "type": "Restaurant group",
-  "site": "https://7portes.com",
+  "name": "Leonardo Hotel Madrid City Center",
+  "type": "Hotel",
+  "city": "Madrid",
+  "places": 2,
+  "site": "https://www.leonardo-hotels.es/",
   "systems": {
-   "infojobs": "infojobs.net/offerswidgetjs/R7pBFCbQbcthi2qFSVgPUvwwYgISYQaB"
+   "viterbit": "leonardo-hotels",
+   "workday": "leonardohotels.wd103.myworkdayjobs.com/recruiting_LeonardoHotelsExternalCareers"
   },
   "careers": [
-   "https://7portes.com/es/restaurante-7-portes-trabaja-con-nosotros/"
+   "https://jobs.leonardo-hotels.com/jobs",
+   "https://sunflowermanagement.wd502.myworkdayjobs.com/Leonardo_Hotels_Career",
+   "https://careers.leonardohotels.com/"
   ]
  },
  {
-  "name": "Zuma",
-  "type": "Restaurant group",
-  "site": "https://zumarestaurant.com",
+  "name": "Pizzart",
+  "type": "Restaurant",
+  "city": "Madrid",
+  "places": 1,
+  "site": "https://www.pizzartpizza.com/",
+  "careers": [
+   "https://empleo.confuego.es/",
+   "https://portal.cheerfy.com/?portal_id=912c4de458bd41aab1d1bcb54b07b99d",
+   "https://www.confuego.es/unete-al-club/"
+  ],
+  "titles": [
+   "Jefe de sala / encargados"
+  ]
+ },
+ {
+  "name": "Club 29",
+  "type": "Hotel",
+  "city": "Barcelona",
+  "places": 3,
+  "site": "https://hiddenhotels.com/",
+  "careers": [
+   "https://hiddenhotels.com/equipo/",
+   "https://hiddenhotels.com/trabaja-con-nosotros/"
+  ],
+  "titles": [
+   "Jefe/a de cocina"
+  ]
+ },
+ {
+  "name": "Bareto Atocha",
+  "type": "Bar or club",
+  "city": "Madrid",
+  "places": 1,
+  "site": "https://www.baretomadrid.com/",
   "systems": {
-   "harri": "harri.com/9b941146-f5f8-4dab-abb5-934b97c3f683"
+   "viterbit": "grupobarbillon",
+   "viterbit-own-domain": "yes"
   },
   "careers": [
-   "https://zumarestaurant.com/en",
-   "https://harri.com/Zuma-186",
-   "https://www.zumarestaurant.com/en/the-list"
+   "https://grupobarbillon.viterbit.site/"
+  ]
+ },
+ {
+  "name": "Pestana CR7 Gran Vía Madrid",
+  "type": "Hotel",
+  "city": "Madrid",
+  "places": 1,
+  "site": "https://www.pestanacr7.com/",
+  "systems": {
+   "successfactors": "rmkcdn.successfactors.com"
+  },
+  "careers": [
+   "https://careers.pestanagroup.com/?locale=en_US"
+  ]
+ },
+ {
+  "name": "Hotel Arts",
+  "type": "Hotel",
+  "city": "Barcelona",
+  "places": 2,
+  "site": "https://hotelartsbarcelona.com/",
+  "systems": {
+   "oracle": "ejwl.fa.us2.oraclecloud.com"
+  },
+  "careers": [
+   "https://careers.marriott.com/the-ritz-carlton-careers/"
+  ]
+ },
+ {
+  "name": "Casino Barcelona",
+  "type": "Bar or club",
+  "city": "Barcelona",
+  "places": 2,
+  "site": "https://www.casinobarcelona.com/",
+  "systems": {
+   "epreselec": "grupperalada"
+  },
+  "careers": [
+   "https://www.casinobarcelona.com/informacion/trabaja-con-nosotros"
+  ],
+  "titles": [
+   "Juego Responsable"
+  ]
+ },
+ {
+  "name": "Hotel Pulitzer",
+  "type": "Hotel",
+  "city": "Barcelona",
+  "places": 2,
+  "stars": "4",
+  "site": "https://www.hotelpulitzer.es/",
+  "systems": {
+   "sesame": "app.sesametime.com/complaint/a8b91c31-689e-45cc-9d29-9e558e5afe9d"
+  }
+ },
+ {
+  "name": "Ribs",
+  "type": "Restaurant",
+  "city": "Madrid",
+  "places": 3,
+  "site": "http://www.ribs.es/",
+  "systems": {
+   "epreselec": "eatout"
+  },
+  "careers": [
+   "https://www.ribs.es/trabaja-con-nosotros/"
+  ]
+ },
+ {
+  "name": "Sir Hotels",
+  "type": "5-star or luxury (to confirm)",
+  "site": "https://www.sirhotels.com",
+  "careers": [
+   "https://careers.sirclecollection.com/sir-hotels",
+   "https://www.sirhotels.com/en/sircle-club/?utm_source=sir-header&utm_medium=referral&utm_campaign=sircle-club-button"
+  ],
+  "titles": [
+   "General Manager - Hotel Sir Victor"
+  ]
+ },
+ {
+  "name": "Eurostars Hotel Company",
+  "type": "Hotel",
+  "site": "https://www.eurostarshotelcompany.com",
+  "careers": [
+   "https://www.eurostarshotels.com/empleo"
+  ],
+  "titles": [
+   "gestión empresarial responsable"
+  ]
+ },
+ {
+  "name": "Casa Bonay",
+  "type": "Hotel",
+  "site": "https://www.casabonay.com",
+  "systems": {
+   "infojobs": "infojobs.net/offerswidgetjs/BRaG9DeMgSpUwA1cihcKLcG5wufzQrS6"
+  },
+  "careers": [
+   "https://casabonay.com/",
+   "https://casabonay.com/jobs/"
+  ]
+ },
+ {
+  "name": "Port Hotels",
+  "type": "Hotel",
+  "site": "https://www.porthotels.es",
+  "careers": [
+   "https://www.porthotels.es/trabaja-con-nosotros.html",
+   "https://www.porthotels.es/port-shapers.html"
+  ],
+  "titles": [
+   "2º Jefe/a de Cocina",
+   "2º Jefe/a de cocina"
   ]
  },
  {
@@ -461,62 +804,6 @@
    "https://taogroup.com/careers/",
    "https://taogroup.com/rewards/"
   ]
- },
- {
-  "name": "Hard Rock Cafe",
-  "type": "Restaurant group",
-  "site": "https://www.hardrockcafe.com",
-  "systems": {
-   "workday": "seminolehardrock.wd503.myworkdayjobs.com/en-US/seminolehardrockcareers/userHome"
-  },
-  "careers": [
-   "https://www.gotoworkhappy.com/"
-  ]
- },
- {
-  "name": "Five Guys Spain",
-  "type": "Restaurant group",
-  "site": "https://www.fiveguys.es",
-  "systems": {
-   "teamtailor-own-domain": "yes",
-   "teamtailor": "fiveguys-1713953085"
-  },
-  "careers": [
-   "https://careers.fiveguys.com/us/en",
-   "https://empleo.fiveguys.es/",
-   "https://www.fiveguys.es/sobre-nuestro-equipo/"
-  ]
- },
- {
-  "name": "Lateral",
-  "type": "Restaurant group",
-  "site": "https://www.lateral.com",
-  "systems": {
-   "viterbit-own-domain": "yes"
-  },
-  "careers": [
-   "https://unete-al-equipo.lateral.com/",
-   "https://www.lateral.com/SomosLTL",
-   "https://www.lateral.com/experiencias/abiertos-al-talento-joven"
-  ],
-  "titles": [
-   "Jefe/a de Cocina - Lateral Madrid",
-   "SEGUNDO/A ENCARGADO/A DE SALA - LATERAL CÉSAR AUGUSTO",
-   "SEGUNDO/A ENCARGADO/A DE SALA - MADRID CENTRO",
-   "Segundo/a de Cocina - Lateral Madrid",
-   "Tercer/a Encargado/a Sala - Lateral Fleming",
-   "🤵 Gerente de Restaurante - Lateral Madrid",
-   "🤵3º Encargado/a sala - Lateral Fuencarral"
-  ]
- },
- {
-  "name": "Quique Dacosta",
-  "type": "Fine dining or Michelin (to confirm)",
-  "site": "https://www.quiquedacosta.es",
-  "careers": [
-   "https://quiquedacosta.es/unete/"
-  ],
-  "jsonld": "https://quiquedacosta.es/unete/"
  },
  {
   "name": "Casino Gran Via Madrid",
@@ -543,14 +830,1055 @@
   ]
  },
  {
-  "name": "Sodexo",
-  "type": "Catering and events",
-  "site": "https://www.sodexo.es",
+  "name": "Patrón",
+  "type": "Restaurant",
+  "city": "Barcelona",
+  "places": 1,
+  "site": "https://patronrestaurante.com/",
+  "careers": [
+   "https://patronrestaurante.com/bolsa-de-trabajo-restaurante/"
+  ],
+  "titles": [
+   "RESPONSABLE DEL TRATAMIENTO:"
+  ]
+ },
+ {
+  "name": "Sercotel Pozuelo",
+  "type": "Hotel",
+  "city": "Barcelona + Madrid",
+  "places": 7,
+  "stars": "4",
+  "site": "https://www.sercotelhoteles.com/",
   "systems": {
-   "epreselec": "sodexo"
+   "epreselec": "sercotel"
   },
   "careers": [
-   "https://www.sodexo.es/trabajar-en-sodexo"
+   "https://www.sercotelhoteles.com/es/trabaja-con-nosotros"
+  ]
+ },
+ {
+  "name": "Elba Madrid Alcalá",
+  "type": "Hotel",
+  "city": "Madrid",
+  "places": 2,
+  "stars": "4",
+  "site": "https://www.hoteleselba.com/",
+  "careers": [
+   "https://www.hoteleselba.com/es/portal-de-empleo"
+  ],
+  "titles": [
+   "GOBERNANTE/A (H/M) Pisos Fuerteventura Elba Corralejo Resort & Spa",
+   "SEGUNDO/A RESPONSABLE DE ANIMACIÓN Animación Fuerteventura Elba Corralejo Resort & Spa"
+  ]
+ },
+ {
+  "name": "Motel One",
+  "type": "Hotel",
+  "city": "Barcelona + Madrid",
+  "places": 3,
+  "site": "https://www.motel-one.com/",
+  "systems": {
+   "smartrecruiters": "my-applications"
+  },
+  "careers": [
+   "https://jobs.motel-one.com/de/"
+  ]
+ },
+ {
+  "name": "La Pescadería",
+  "type": "Restaurant",
+  "city": "Madrid",
+  "places": 1,
+  "site": "http://www.la-pescaderia.com/",
+  "careers": [
+   "https://www.lamuccacompany.com/trabaja-con-nosotros/"
+  ],
+  "titles": [
+   "Director/a de restaurante",
+   "Jefe/a de cocina"
+  ]
+ },
+ {
+  "name": "Younique",
+  "type": "Restaurant",
+  "city": "Madrid",
+  "places": 2,
+  "site": "http://www.onlyyouhotels.com/",
+  "careers": [
+   "https://www.onlyyouhotels.com/conoce-only-you-hotels/trabaja-con-nosotros/",
+   "https://www.onlyyouhotels.com/youniverse/only-you-atelier-by-eleven-people/"
+  ],
+  "titles": [
+   "Responsable del tratamiento:"
+  ]
+ },
+ {
+  "name": "Barceló Raval",
+  "type": "Hotel",
+  "city": "Barcelona",
+  "places": 2,
+  "site": "https://barceloraval.com/",
+  "systems": {
+   "workday": "barcelo.wd3.myworkdayjobs.com/es/Barcelo_Careers/introduceYourself"
+  },
+  "careers": [
+   "https://www.barcelo.com/es-es/barcelo-raval/aHR0cHM6Ly9pZGVudGl0eS5iYXJjZWxvLmNvbS9pZGVudGl0eWIyYy9jaWFtYjJjc2VsZnJlZz9sYW5ndWFnZT1lc0VTJmNvdW50cnk9Y291bnRyeVdpbGRjYXJkJnNob3A9ZXMtZXM=",
+   "https://www.barcelogrupo.com/trabaja-con-nosotros/carrera-profesional/"
+  ],
+  "titles": [
+   "Un turismo responsable"
+  ]
+ },
+ {
+  "name": "Hotel Hesperia Metropol",
+  "type": "Hotel",
+  "city": "Barcelona",
+  "places": 1,
+  "site": "http://www.hesperia.es/",
+  "systems": {
+   "teamtailor": "hesperiaworld",
+   "teamtailor-own-domain": "yes"
+  },
+  "careers": [
+   "https://hesperiaworld.teamtailor.com/"
+  ],
+  "titles": [
+   "Guest Relations Manager - Hyatt Regency Barcelona Tower"
+  ]
+ },
+ {
+  "name": "LabTwentytwo",
+  "type": "Hotel",
+  "city": "Barcelona",
+  "places": 2,
+  "site": "https://www.labtwentytwo.com/",
+  "systems": {
+   "recruitee": "odysseyhotelgroup"
+  },
+  "careers": [
+   "https://www.odysseyhotelgroup.com/careers"
+  ]
+ },
+ {
+  "name": "Único Hotels",
+  "type": "5-star or luxury (to confirm)",
+  "site": "https://www.unicohotels.com",
+  "systems": {
+   "teamtailor-own-domain": "yes"
+  },
+  "careers": [
+   "https://careers.unicohotels.com/"
+  ],
+  "titles": [
+   "Project Manager | Jefe/a de Proyectos"
+  ]
+ },
+ {
+  "name": "Grupo Hotusa",
+  "type": "Hotel",
+  "site": "https://www.grupohotusa.com",
+  "systems": {
+   "successfactors": "rmkcdn.successfactors.com"
+  },
+  "careers": [
+   "https://jobs.grupohotusa.com/"
+  ],
+  "titles": [
+   "Responsable de consentimiento de cookies"
+  ]
+ },
+ {
+  "name": "Almanac",
+  "type": "Hotel",
+  "city": "Barcelona",
+  "places": 1,
+  "site": "https://www.almanachotels.com/",
+  "careers": [
+   "https://www.almanachotels.com/careers/"
+  ],
+  "titles": [
+   "Cluster E-Commerce Manager",
+   "Commercial Director"
+  ]
+ },
+ {
+  "name": "Yurbban",
+  "type": "Hotel",
+  "site": "https://www.yurbban.com",
+  "systems": {
+   "careerspage": "yurbbanhospitalitygroup"
+  },
+  "careers": [
+   "https://www.careers-page.com/yurbbanhospitalitygroup",
+   "https://www.yurbban.com"
+  ]
+ },
+ {
+  "name": "Volapié Ponzano",
+  "type": "Restaurant",
+  "city": "Madrid",
+  "places": 2,
+  "site": "https://www.tabernadelvolapie.com/",
+  "systems": {
+   "viterbit-own-domain": "yes"
+  },
+  "careers": [
+   "https://unete-al-equipo.tabernadelvolapie.com/"
+  ]
+ },
+ {
+  "name": "Five Guys Spain",
+  "type": "Restaurant group",
+  "site": "https://www.fiveguys.es",
+  "systems": {
+   "teamtailor-own-domain": "yes",
+   "teamtailor": "fiveguys-1713953085"
+  },
+  "careers": [
+   "https://careers.fiveguys.com/us/en",
+   "https://empleo.fiveguys.es/",
+   "https://www.fiveguys.es/sobre-nuestro-equipo/"
+  ]
+ },
+ {
+  "name": "Ôven",
+  "type": "Restaurant",
+  "city": "Madrid",
+  "places": 2,
+  "site": "https://www.oven.es/",
+  "careers": [
+   "https://empleo.confuego.es/",
+   "https://www.confuego.es/unete-al-club/"
+  ],
+  "titles": [
+   "Jefe de sala / encargados"
+  ]
+ },
+ {
+  "name": "madridjpjuegos.es",
+  "type": "Bar or club",
+  "city": "Madrid",
+  "places": 1,
+  "site": "https://www.madridjpjuegos.es/",
+  "careers": [
+   "https://www.madridjpjuegos.es/trabaja-con-nosotros"
+  ],
+  "titles": [
+   "JUEGO RESPONSABLE"
+  ]
+ },
+ {
+  "name": "Cal Blay",
+  "type": "Catering and events",
+  "site": "https://www.calblay.com",
+  "systems": {
+   "bizneo": "calblay.bizneohr.com"
+  },
+  "careers": [
+   "https://calblay.com/treballa-amb-nosaltres/"
+  ],
+  "titles": [
+   "RESPONSABLE DE SERVEIS EXTERNS DE CÀTERING",
+   "REsponsable de sala A L'HOTEL BOUTIQUE FONT DE LA CANYA",
+   "responsable de cuina d'esdeveniments",
+   "responsable deL DEPARTAMENT DE COMPRES"
+  ]
+ },
+ {
+  "name": "Hotel Liabeny",
+  "type": "Hotel",
+  "city": "Madrid",
+  "places": 1,
+  "stars": "4",
+  "site": "https://www.liabeny.es/",
+  "systems": {
+   "sesame": "app.sesametime.com/complaint/hotelliabeny"
+  }
+ },
+ {
+  "name": "Azotea de Círculo de Bellas Artes",
+  "type": "Bar or club",
+  "city": "Madrid",
+  "places": 1,
+  "site": "https://www.azoteadelcirculo.com/",
+  "systems": {
+   "epreselec": "azoteagrupo"
+  },
+  "careers": [
+   "https://azoteagrupo.com/empleo"
+  ]
+ },
+ {
+  "name": "La Martinuca",
+  "type": "Restaurant",
+  "city": "Madrid",
+  "places": 3,
+  "site": "https://www.lamartinuca.com/",
+  "systems": {
+   "viterbit-own-domain": "yes"
+  },
+  "careers": [
+   "https://www.lamartinuca.com/en/work-with-us/",
+   "https://www.lamartinuca.com/trabaja-con-nosotros/",
+   "https://portal.cheerfy.com/?portal_id=7c35601f833d43908409375f29501577"
+  ]
+ },
+ {
+  "name": "Grosso Napoletano",
+  "type": "Restaurant",
+  "city": "Barcelona + Madrid",
+  "places": 7,
+  "site": "https://grossonapoletano.com/",
+  "systems": {
+   "epreselec": "grossonapoletano"
+  },
+  "careers": [
+   "https://www.grossonapoletano.com/trabaja-con-nosotros/",
+   "https://portal.cheerfy.com/?portal_id=06a0758f92f046b7b677951f9dbe6e3c&_gl=1*15g5966*_ga*OTQyNTY0NjQ2LjE3MzAzMDIzMzI.*_ga_CXKFQXJM4X*MTc0MTc5NTM4My4xMTUuMS4xNzQxNzk1Nzc0LjM2LjAuMTU0MDY2Njc0Mg..*_gcl_au*NDg5NDczODgyLjE3MzgxNDAzMTg.",
+   "https://www.grossonapoletano.com/fidelizacion/"
+  ],
+  "titles": [
+   "Chief Operating Officer",
+   "Chief Product R&D Officer",
+   "Chief Supply Chain Officer",
+   "Production Manager"
+  ]
+ },
+ {
+  "name": "Medias Puri",
+  "type": "Bar or club",
+  "city": "Madrid",
+  "places": 1,
+  "site": "https://mediaspuri.com/",
+  "systems": {
+   "factorial": "letsgo-company"
+  },
+  "careers": [
+   "https://www.letsgocompany.com/es/contrataciones/"
+  ]
+ },
+ {
+  "name": "Feelathome Apartments",
+  "type": "Hotel",
+  "city": "Barcelona",
+  "places": 1,
+  "site": "https://www.feelathome.com/",
+  "systems": {
+   "factorial": "feelathome"
+  },
+  "careers": [
+   "https://feelathome.factorialhr.es/"
+  ]
+ },
+ {
+  "name": "Leonardo Hotel Las Ramblas",
+  "type": "Hotel",
+  "city": "Barcelona",
+  "places": 1,
+  "stars": "3",
+  "site": "https://www.leonardo-hotels.de/",
+  "systems": {
+   "viterbit": "leonardo-hotels",
+   "workday": "leonardohotels.wd103.myworkdayjobs.com/recruiting_LeonardoHotelsExternalCareers"
+  },
+  "careers": [
+   "https://jobs.leonardo-hotels.com/jobs",
+   "https://sunflowermanagement.wd502.myworkdayjobs.com/de-DE/Leonardo_Hotels_Career",
+   "https://careers.leonardohotels.com/"
+  ]
+ },
+ {
+  "name": "Ten Con Ten",
+  "type": "Restaurant",
+  "city": "Madrid",
+  "places": 1,
+  "site": "https://restaurantetenconten.com/",
+  "systems": {
+   "workday": "elparaguas.wd103.myworkdayjobs.com/es/External_Career_Site"
+  },
+  "careers": [
+   "https://elparaguas.wd103.myworkdayjobs.com/es/External_Career_Site"
+  ]
+ },
+ {
+  "name": "Hotel Ópera",
+  "type": "Hotel",
+  "city": "Madrid",
+  "places": 1,
+  "site": "https://www.hotelopera.com/",
+  "systems": {
+   "factorial": "hotelopera"
+  }
+ },
+ {
+  "name": "The Hoxton",
+  "type": "Hotel",
+  "city": "Barcelona",
+  "places": 2,
+  "site": "https://thehoxton.com/",
+  "careers": [
+   "https://careers.ennismore.com/?brand=The%20Hoxton",
+   "https://thehoxton.com/charlottenburg/",
+   "https://thehoxton.com/offers/beat-boring-with-dis-loyalty/"
+  ],
+  "titles": [
+   "AV Manager",
+   "AV Supervisor (Vietnamese Local Only)",
+   "Accommodation Manager (Local Vietnamese only)",
+   "Admin Manager People & Culture (F/H)",
+   "Assistant Bar Manager",
+   "Assistant Chief Engineer",
+   "Assistant Director of Finance (F/M/NB)",
+   "Assistant Director of Food & Beverage",
+   "Assistant Director of People & Culture (Vietnamese Local Only)",
+   "Assistant Director of Sales (Saudi National Only)",
+   "Assistant Entertainment Manager",
+   "Assistant F&B Director (M/F/NB)"
+  ]
+ },
+ {
+  "name": "Kempinski",
+  "type": "5-star or luxury (to confirm)",
+  "site": "https://careers.kempinski.com",
+  "systems": {
+   "pinpoint": "kempinski"
+  },
+  "careers": [
+   "https://kempinski.pinpointhq.com"
+  ]
+ },
+ {
+  "name": "Azotea Grupo",
+  "type": "Restaurant group",
+  "site": "https://azoteagrupo.com",
+  "systems": {
+   "epreselec": "azoteagrupo"
+  },
+  "careers": [
+   "https://azoteagrupo.com/empleo",
+   "https://azoteagrupo.com/empleo/"
+  ]
+ },
+ {
+  "name": "Quique Dacosta",
+  "type": "Fine dining or Michelin (to confirm)",
+  "site": "https://www.quiquedacosta.es",
+  "careers": [
+   "https://quiquedacosta.es/unete/"
+  ],
+  "jsonld": "https://quiquedacosta.es/unete/"
+ },
+ {
+  "name": "Superchulo",
+  "type": "Restaurant",
+  "city": "Madrid",
+  "places": 2,
+  "site": "https://superchulorestaurante.com/",
+  "careers": [
+   "https://empleo.confuego.es/",
+   "https://www.confuego.es/unete-al-club/"
+  ],
+  "titles": [
+   "Jefe de sala / encargados"
+  ]
+ },
+ {
+  "name": "Lateral Santa Ana",
+  "type": "Restaurant",
+  "city": "Madrid",
+  "places": 5,
+  "site": "https://www.lateral.com/",
+  "systems": {
+   "viterbit-own-domain": "yes"
+  },
+  "careers": [
+   "https://unete-al-equipo.lateral.com/",
+   "https://www.lateral.com/SomosLTL",
+   "https://www.lateral.com/experiencias/abiertos-al-talento-joven"
+  ],
+  "titles": [
+   "Jefe/a de Cocina - Lateral Madrid",
+   "SEGUNDO/A ENCARGADO/A DE SALA - LATERAL CÉSAR AUGUSTO",
+   "SEGUNDO/A ENCARGADO/A DE SALA - MADRID CENTRO",
+   "Segundo/a de Cocina - Lateral Madrid",
+   "Tercer/a Encargado/a Sala - Lateral Fleming",
+   "🤵 Gerente de Restaurante - Lateral Madrid",
+   "🤵3º Encargado/a sala - Lateral Fuencarral"
+  ]
+ },
+ {
+  "name": "VP Jardín de Recoletos",
+  "type": "Hotel",
+  "city": "Madrid",
+  "places": 2,
+  "site": "https://www.vphoteles.com/",
+  "systems": {
+   "epreselec": "grupovp"
+  },
+  "careers": [
+   "https://www.vphoteles.com/empleo-hoteles/"
+  ],
+  "titles": [
+   "VP DESIGN",
+   "VP HOTELES",
+   "VP Hoteles",
+   "VP Jardín de Recoletos",
+   "VP Jardín de Tres Cantos",
+   "VP Plaza España Design 5*",
+   "VP SOGNIO",
+   "VP SOGNIO Madroño",
+   "VP SOGNIO Metropolitano"
+  ]
+ },
+ {
+  "name": "SteakBurger",
+  "type": "Restaurant",
+  "city": "Madrid",
+  "places": 4,
+  "site": "https://www.steakburger.es/",
+  "careers": [
+   "https://empleo.confuego.es/",
+   "https://www.confuego.es/unete-al-club/"
+  ],
+  "titles": [
+   "Jefe de sala / encargados"
+  ]
+ },
+ {
+  "name": "Casa Poli",
+  "type": "Restaurant",
+  "city": "Madrid",
+  "places": 1,
+  "site": "https://es.foursquare.com/",
+  "systems": {
+   "workday": "catalina.wd1.myworkdayjobs.com/Catalina/job/France/Key-Account-Manager_R0002712-1"
+  },
+  "careers": [
+   "https://foursquare.com/company/careers/",
+   "https://foursquare.com/developer/careers/",
+   "https://foursquare.com/beta"
+  ]
+ },
+ {
+  "name": "Aramunt Aparthotel",
+  "type": "Hotel",
+  "city": "Barcelona",
+  "places": 2,
+  "site": "http://www.lofts-apartments.com/",
+  "systems": {
+   "epreselec": "derbyhotels"
+  },
+  "careers": [
+   "https://derbyhotels.epreselec.com/Ofertas/Ofertas.aspx"
+  ]
+ },
+ {
+  "name": "Goiko",
+  "type": "Restaurant",
+  "city": "Barcelona + Madrid",
+  "places": 3,
+  "site": "https://www.goiko.com/",
+  "systems": {
+   "viterbit": "goiko",
+   "viterbit-own-domain": "yes"
+  },
+  "careers": [
+   "https://goiko.viterbit.site/?utm_source=organic&utm_medium=webgoiko"
+  ],
+  "titles": [
+   "- Lucía Piedrabuena (Gerente de Operaciones) -",
+   "- Reinaldo Vargas (Goiko Manager) -",
+   "Jefe/a de Cocina - C.C Bahia Plaza",
+   "Jefe/a de cocina - Calle de la Paz",
+   "Jefe/a de cocina - Plaza Alonso Martinez"
+  ]
+ },
+ {
+  "name": "Urbany Hostel Barcelona",
+  "type": "Hotel",
+  "city": "Barcelona",
+  "places": 2,
+  "site": "https://www.urbanyhostels.com/",
+  "careers": [
+   "https://urbanyhostels.com/work-with-us/",
+   "https://urbanyhostels.com/groups/"
+  ],
+  "titles": [
+   "Head Office"
+  ]
+ },
+ {
+  "name": "Generator Barcelona",
+  "type": "Hotel",
+  "city": "Barcelona",
+  "places": 1,
+  "stars": "1",
+  "site": "https://staygenerator.com/",
+  "systems": {
+   "harri": "harri.com/Generator-All-Brands"
+  },
+  "careers": [
+   "https://jobs.staygenerator.com/"
+  ]
+ },
+ {
+  "name": "SLS Hotel Barcelona",
+  "type": "Hotel",
+  "city": "Barcelona",
+  "places": 2,
+  "stars": "5",
+  "site": "https://slshotels.com/",
+  "careers": [
+   "https://careers.ennismore.com/?brand=brand--sls&team=Choose&country=Choose&city=Choose",
+   "https://dis-loyalty.com/?utm_source=referral&utm_medium=sls&utm_campaign=websitefooter"
+  ],
+  "titles": [
+   "AV Manager",
+   "AV Supervisor (Vietnamese Local Only)",
+   "Accommodation Manager (Local Vietnamese only)",
+   "Admin Manager People & Culture (F/H)",
+   "Assistant Bar Manager",
+   "Assistant Chief Engineer",
+   "Assistant Director of Finance (F/M/NB)",
+   "Assistant Director of Food & Beverage",
+   "Assistant Director of People & Culture (Vietnamese Local Only)",
+   "Assistant Director of Sales (Saudi National Only)",
+   "Assistant Entertainment Manager",
+   "Assistant F&B Director (M/F/NB)"
+  ]
+ },
+ {
+  "name": "Four Seasons",
+  "type": "5-star or luxury (to confirm)",
+  "site": "https://careers.fourseasons.com",
+  "systems": {
+   "workday": "fourseasons.wd3.myworkdayjobs.com/search/job/Four-Seasons-Corporate-Headquarters-Toronto/Analyst--Guest-Insights_REQ10402032/apply"
+  },
+  "careers": [
+   "https://careers.fourseasons.com/us/en/jointalentcommunity",
+   "https://careers.fourseasons.com/us/en/c/early-in-career-programs-jobs",
+   "https://careers.fourseasons.com/us/en/c/corporate-jobs"
+  ]
+ },
+ {
+  "name": "Hotusa Exe",
+  "type": "Hotel",
+  "site": "https://www.exehotels.com",
+  "careers": [
+   "https://www.eurostarshotels.com/empleo"
+  ],
+  "titles": [
+   "gestión empresarial responsable"
+  ]
+ },
+ {
+  "name": "Ricard Camarena",
+  "type": "Restaurant group",
+  "site": "https://www.ricardcamarena.com",
+  "systems": {
+   "epreselec": "ricardcamarena",
+   "sesame": "app.sesametime.com/jobs/RicardCamarenaGroup/all"
+  },
+  "careers": [
+   "https://app.sesametime.com/jobs/EquipoRicardCamarena/all",
+   "https://jobs.sesametime.com/EquipoRicardCamarena",
+   "https://app.sesametime.com/jobs/RicardCamarenaGroup/all"
+  ]
+ },
+ {
+  "name": "DiverXO",
+  "type": "Fine dining or Michelin (to confirm)",
+  "site": "https://diverxo.com",
+  "systems": {
+   "bizneo-own-domain": "yes"
+  },
+  "careers": [
+   "https://diverxo.jobsxo.com/jobs"
+  ]
+ },
+ {
+  "name": "Real Club de Tenis Barcelona",
+  "type": "Bar, club or members' club",
+  "site": "https://www.rctb1899.es",
+  "careers": [
+   "https://www.rctb1899.es/ca/treballa-amb-nosaltres",
+   "https://www.rctb1899.es/es/trabaja-con-nosotros"
+  ],
+  "titles": [
+   "RESPONSABLE"
+  ]
+ },
+ {
+  "name": "Lamucca de Prado",
+  "type": "Restaurant",
+  "city": "Madrid",
+  "places": 5,
+  "site": "https://lamuccacompany.com/",
+  "careers": [
+   "https://www.lamuccacompany.com/trabaja-con-nosotros/",
+   "https://www.lamuccacompany.com/noticias/nuevo-coworking-de-lamucca-de-fuencarral/"
+  ],
+  "titles": [
+   "Director/a de restaurante",
+   "Jefe/a de cocina"
+  ]
+ },
+ {
+  "name": "Ultramarinos Quintín",
+  "type": "Restaurant",
+  "city": "Madrid",
+  "places": 1,
+  "site": "https://ultramarinosquintin.es/",
+  "systems": {
+   "workday": "elparaguas.wd103.myworkdayjobs.com/es/External_Career_Site"
+  },
+  "careers": [
+   "https://elparaguas.wd103.myworkdayjobs.com/es/External_Career_Site"
+  ]
+ },
+ {
+  "name": "URSO Hotel & Spa",
+  "type": "Hotel",
+  "city": "Madrid",
+  "places": 2,
+  "site": "https://hotelurso.com/",
+  "systems": {
+   "sesame": "app.sesametime.com/complaint/ursohotel/company"
+  }
+ },
+ {
+  "name": "Tierra Burrito Bar",
+  "type": "Restaurant",
+  "city": "Barcelona + Madrid",
+  "places": 17,
+  "site": "https://www.tierraburritos.com/",
+  "systems": {
+   "viterbit": "tierra-burritos",
+   "viterbit-own-domain": "yes"
+  },
+  "careers": [
+   "https://tierra-burritos.viterbit.site/"
+  ],
+  "titles": [
+   "🧑‍💻 Encargado/a de turno - Tierra Burrito Pozuelo",
+   "🧑‍💻 Encargado/a de turno- Tierra Burrito la Moraleja",
+   "🧑‍💻 Gerente de restaurante - Tierra Burrito la Moraleja",
+   "🧑‍💻 Gerente/a de restaurante - Tierra Burrito"
+  ]
+ },
+ {
+  "name": "Hotel Pestana Plaza Mayor",
+  "type": "Hotel",
+  "city": "Madrid",
+  "places": 1,
+  "site": "https://www.pestanacollection.com/",
+  "systems": {
+   "successfactors": "rmkcdn.successfactors.com"
+  },
+  "careers": [
+   "https://careers.pestanagroup.com/?locale=en_US"
+  ]
+ },
+ {
+  "name": "Abrasador",
+  "type": "Restaurant",
+  "city": "Madrid",
+  "places": 1,
+  "site": "http://www.abrasador.es/",
+  "careers": [
+   "https://abrasador.com/politica-de-solicitudes-de-empleo/",
+   "https://abrasador.com/trabajo/",
+   "https://abrasador.zerosix.com/"
+  ],
+  "titles": [
+   "Encargada de Abrasador Toledo",
+   "Identificación del Responsable del tratamiento"
+  ]
+ },
+ {
+  "name": "Green's",
+  "type": "Restaurant",
+  "city": "Barcelona",
+  "places": 1,
+  "site": "https://www.restaurantegreens.com/",
+  "careers": [
+   "https://www.restaurantegreens.com/trabaja-con-nosotros/"
+  ],
+  "titles": [
+   "Director/a de Local"
+  ]
+ },
+ {
+  "name": "Brach",
+  "type": "Hotel",
+  "city": "Madrid",
+  "places": 1,
+  "stars": "5",
+  "site": "https://brachmadrid.com/",
+  "systems": {
+   "teamtailor-own-domain": "yes"
+  },
+  "careers": [
+   "https://recrutement.evokcollection.com/en-GB"
+  ]
+ },
+ {
+  "name": "7 Portes",
+  "type": "Restaurant",
+  "city": "Barcelona",
+  "places": 1,
+  "site": "https://7portes.com/",
+  "systems": {
+   "infojobs": "infojobs.net/offerswidgetjs/R7pBFCbQbcthi2qFSVgPUvwwYgISYQaB"
+  },
+  "careers": [
+   "https://7portes.com/es/restaurante-7-portes-trabaja-con-nosotros/"
+  ]
+ },
+ {
+  "name": "Sercotel Togumar",
+  "type": "Hotel",
+  "city": "Madrid",
+  "places": 1,
+  "site": "https://www.apartamentostogumar.com/",
+  "systems": {
+   "epreselec": "sercotel"
+  },
+  "careers": [
+   "https://www.sercotelhoteles.com/es/trabaja-con-nosotros"
+  ]
+ },
+ {
+  "name": "Barceló Torre de Madrid",
+  "type": "Hotel",
+  "city": "Barcelona + Madrid",
+  "places": 8,
+  "stars": "4",
+  "site": "https://www.barcelo.com/",
+  "systems": {
+   "workday": "barcelo.wd3.myworkdayjobs.com/es/Barcelo_Careers/introduceYourself"
+  },
+  "careers": [
+   "https://www.barcelogrupo.com/trabaja-con-nosotros/carrera-profesional/"
+  ],
+  "titles": [
+   "Un turismo responsable"
+  ]
+ },
+ {
+  "name": "The Toast Café",
+  "type": "Bar or club",
+  "city": "Madrid",
+  "places": 1,
+  "site": "http://www.thetoastcafe.es/",
+  "careers": [
+   "https://www.domainprofi.com/karriere/"
+  ],
+  "titles": [
+   "Business Development Manager (m/w/d)"
+  ]
+ },
+ {
+  "name": "LobByto Cocktail Bar",
+  "type": "Bar or club",
+  "city": "Madrid",
+  "places": 3,
+  "stars": "5",
+  "site": "https://www.granhotelingles.com/",
+  "careers": [
+   "https://hiddenhotels.com/trabaja-con-nosotros/"
+  ],
+  "titles": [
+   "Jefe/a de cocina"
+  ]
+ },
+ {
+  "name": "Luna Rossa",
+  "type": "Restaurant",
+  "city": "Madrid",
+  "places": 1,
+  "site": "http://www.restaurantelunarossa.com/",
+  "careers": [
+   "https://lunarossa.es/"
+  ],
+  "titles": [
+   "DIRECCIÓN DE CONTACTO",
+   "Responsable:"
+  ]
+ },
+ {
+  "name": "Hotel Ohla Eixample",
+  "type": "Hotel",
+  "city": "Barcelona",
+  "places": 1,
+  "stars": "5",
+  "site": "https://www.ohlaeixample.com/",
+  "systems": {
+   "teamtailor-own-domain": "yes"
+  },
+  "careers": [
+   "https://www.ohlaboutiquehotels.com/es/trabaja-con-nosotros/"
+  ]
+ },
+ {
+  "name": "Rosewood Hotels",
+  "type": "5-star or luxury (to confirm)",
+  "site": "https://www.rosewoodhotels.com/en/careers",
+  "careers": [
+   "https://careers.rosewoodhotelgroup.com/en_US/rosewoodhotels",
+   "https://subscription.rosewoodhotelgroup.com/?propertyCode=ROSEWOOD_BRAND&languageCode=en"
+  ],
+  "titles": [
+   "Turndown Supervisor"
+  ]
+ },
+ {
+  "name": "Iberostar",
+  "type": "5-star or luxury (to confirm)",
+  "site": "https://www.grupoiberostar.com",
+  "systems": {
+   "epreselec": "iberostarempleo"
+  },
+  "careers": [
+   "https://www.grupoiberostar.com/es/portal-de-empleo/",
+   "https://www.grupoiberostar.com/es/equipo/"
+  ],
+  "titles": [
+   "Consumo responsable",
+   "Crecimiento responsable",
+   "Deliciosamente responsable",
+   "Nuestro compromiso con el turismo responsable",
+   "Te invitamos a formar parte de una compañía internacional, líder en turismo responsable.",
+   "Trabajamos cada día para seguir impulsando un modelo de turismo responsable.",
+   "Turismo Responsable"
+  ]
+ },
+ {
+  "name": "Pestana",
+  "type": "5-star or luxury (to confirm)",
+  "site": "https://www.pestana.com",
+  "systems": {
+   "successfactors": "rmkcdn.successfactors.com"
+  },
+  "careers": [
+   "https://careers.pestanagroup.com/?locale=en_US"
+  ]
+ },
+ {
+  "name": "HelloBCN Hostel",
+  "type": "Hotel",
+  "city": "Barcelona",
+  "places": 1,
+  "site": "https://www.hellobcnhostel.com/",
+  "careers": [
+   "https://www.hellobcnhostel.com/lopd-solicitud-empleo.html"
+  ],
+  "titles": [
+   "Responsable"
+  ]
+ },
+ {
+  "name": "Catalonia Boquería",
+  "type": "Hotel",
+  "city": "Barcelona",
+  "places": 2,
+  "site": "https://www.hesperia.com/",
+  "systems": {
+   "teamtailor": "hesperiaworld",
+   "teamtailor-own-domain": "yes"
+  },
+  "careers": [
+   "https://hesperiaworld.teamtailor.com/"
+  ],
+  "titles": [
+   "Guest Relations Manager - Hyatt Regency Barcelona Tower"
+  ]
+ },
+ {
+  "name": "CitizenM",
+  "type": "Hotel",
+  "site": "https://careers.citizenm.com",
+  "systems": {
+   "pinpoint": "citizenm"
+  },
+  "careers": [
+   "https://careers.anotherstar.com/",
+   "https://careers.anotherstar.com/?scroll_to=js-careers-jobs-block",
+   "http://careers.anotherstar.com/"
+  ]
+ },
+ {
+  "name": "Aspasios Calle Mayor",
+  "type": "Hotel",
+  "city": "Madrid",
+  "places": 1,
+  "site": "https://www.aspasios.com/",
+  "systems": {
+   "factorial": "aspasios"
+  },
+  "careers": [
+   "https://www.aspasios.com/destination/porto"
+  ]
+ },
+ {
+  "name": "Artiem Madrid",
+  "type": "Hotel",
+  "city": "Madrid",
+  "places": 1,
+  "stars": "4",
+  "site": "https://www.artiemhotels.com/",
+  "systems": {
+   "viterbit-own-domain": "yes",
+   "viterbit": "artiemhotels"
+  },
+  "careers": [
+   "https://jobs.artiemhotels.com",
+   "https://www.artiemhotels.com/empleo.html",
+   "https://artiemhotels.com/artiem-loquesomos.html"
+  ],
+  "titles": [
+   "- Maria Ángeles Andreu (Jefa Partida ARTIEM Audax) -",
+   "- Nuria Martínez Raya (Mánager F&B ARTIEM Audax) -",
+   "Jefe/a de Recepción ARTIEM Carlos"
+  ]
+ },
+ {
+  "name": "Generator Madrid",
+  "type": "Hotel",
+  "city": "Madrid",
+  "places": 1,
+  "site": "https://generatorhostels.com/",
+  "systems": {
+   "harri": "harri.com/Generator-All-Brands"
+  },
+  "careers": [
+   "https://jobs.staygenerator.com/"
+  ]
+ },
+ {
+  "name": "Teresa Carles",
+  "type": "Restaurant",
+  "city": "Barcelona",
+  "places": 1,
+  "site": "https://teresacarles.com/",
+  "systems": {
+   "factorial": "teresacarlesflaxandkale"
+  },
+  "careers": [
+   "https://teresacarlesflaxandkale.factorial.es/"
+  ]
+ },
+ {
+  "name": "Restaurante Felicia",
+  "type": "Restaurant",
+  "city": "Madrid",
+  "places": 1,
+  "site": "http://ueniweb.com/",
+  "systems": {
+   "recruitee": "ueni"
+  },
+  "careers": [
+   "https://ueni.com/en-us/careers/"
   ]
  }
 ]
