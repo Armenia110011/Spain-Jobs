@@ -1,5 +1,5 @@
 {
- "finished": "2027-01-01 16:32",
+ "finished": "2027-01-01 16:40",
  "started_by": "push",
  "connected": 47,
  "failed": [
@@ -169,9 +169,9 @@
   "factorial:enrique-tomas": 14,
   "factorial:superchulo-hosteleria-s-l": 0,
   "recruitee:odysseyhotelgroup": 39,
-  "sitemap:careers.marriott.com": 10,
-  "sitemap:careers.accor.com": 10,
-  "sitemap:careers.melia.com": 22,
+  "sitemap:careers.marriott.com": 12,
+  "sitemap:careers.accor.com": 14,
+  "sitemap:careers.melia.com": 24,
   "sitemap:jobs.grupohotusa.com": 34,
   "teamtailor:careers.unicohotels.com": 6,
   "teamtailor:jobs.bigmammagroup.com": 78,
@@ -180,17 +180,18 @@
   "sitemap:jobs.clubmetropolitan.com": 0,
   "links:yurbban": 20,
   "links:tragaluz": 1,
-  "links:sagardi": 5,
-  "links:evenia": 4
+  "links:sagardi": 4,
+  "links:evenia": 3
  },
- "open": 115,
- "new": 115,
+ "open": 78,
+ "new": 78,
  "closed_today": 0,
  "groups": {
-  "Best match": 5,
-  "Other F&B management": 13,
-  "All other departments": 34,
-  "To review": 63
+  "Best match": 13,
+  "F&B management": 13,
+  "Front office and operations": 6,
+  "Supervisor jobs": 22,
+  "To review": 24
  },
  "adzuna_hour": null,
  "adzuna_full": null
