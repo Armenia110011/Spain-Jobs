@@ -1,8 +1,12 @@
 name: Job search
 on:
-  schedule:                         # day and night. GitHub skips some starts, so more are planned than needed (see bot/due.py)
-    - cron: "7,37 * * * *"
-    - cron: "22,52 * * * *"
+  schedule:                         # every hour 8:00 to 22:00, twice at night. GitHub skips some starts, so extra ones are planned and bot/due.py stops those not needed
+    - cron: "7,22,37,52 8-21 * * *"
+      timezone: "Europe/Madrid"
+    - cron: "7 22 * * *"
+      timezone: "Europe/Madrid"
+    - cron: "7 1,5 * * *"
+      timezone: "Europe/Madrid"
   workflow_dispatch:
   push:
     branches: ["claude/**"]

@@ -5,10 +5,10 @@ from zoneinfo import ZoneInfo
 
 
 def due(now, last, event):
-    """Searches started by hand always run. Planned ones: about every half hour by day, every hour at night."""
+    """Searches started by hand always run. Planned ones: about once an hour."""
     if event != "schedule" or not last:
         return True
-    return (now - datetime.strptime(last, "%Y-%m-%d %H:%M")).total_seconds() >= (20 if 7 <= now.hour else 50) * 60
+    return (now - datetime.strptime(last, "%Y-%m-%d %H:%M")).total_seconds() >= 50 * 60
 
 
 if __name__ == "__main__":
