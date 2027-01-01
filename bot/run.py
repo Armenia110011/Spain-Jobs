@@ -4,7 +4,7 @@ from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime
 from zoneinfo import ZoneInfo
 import yaml
-from . import notify, sources, watch
+from . import inbox, notify, sources, watch
 from .net import Blocked
 from .rules import norm, city, level, department, group
 
@@ -175,6 +175,7 @@ def main():
     failed = [f for f in failed if not f["source"].startswith("page:")]
     notify.deliver(merged.values())
     jobs = sorted(merged.values(), key=order)
+    notify.private(inbox.update(cfg, [j for j in jobs if j["status"] != "Closed"]))
     run = dict(finished=datetime.now(ZoneInfo("Europe/Madrid")).strftime("%Y-%m-%d %H:%M"), started_by=os.environ.get("GITHUB_EVENT_NAME", "manual"),
                connected=len(employers) - len(failed), failed=failed, check_yourself=manual, known=sorted(known | {f"{e['read']}:{e['id']}" for e, _, x, _ in results + pages if not x}), watched=watched, watched_at=before.get("watched_at", "2000-01-01T00:00"), read={f"{e['read']}:{e['id']}": len(r) for e, r, x, _ in results if not x},
                open=sum(j["status"] != "Closed" for j in jobs), new=sum(j["status"] == "New" for j in jobs),

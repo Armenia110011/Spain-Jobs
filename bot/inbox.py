@@ -1,0 +1,128 @@
+"""Reads job alert emails (LinkedIn, Indeed, Turijobs, InfoJobs, Hosco...) from a mailbox used for job alerts.
+Opens the mailbox read-only and looks only at messages from the job websites listed below. Never opens the websites.
+Results are private: they are saved locked with APP_PASSWORD (docs/private.json) and only counts are printed."""
+import base64, email, email.policy, html, imaplib, json, os, re
+from datetime import datetime, timedelta
+from email.utils import parsedate_to_datetime
+from zoneinfo import ZoneInfo
+from .rules import norm, has, city, level, department, group
+
+FILE = "docs/private.json"
+ROUNDS = 600_000
+SENDERS = {"linkedin.com": "LinkedIn", "indeed.com": "Indeed", "turijobs.com": "Turijobs", "infojobs.net": "InfoJobs", "hosco.com": "Hosco", "hosteleo.com": "Hosteleo", "jobtoday.com": "Job Today", "jooble.org": "Jooble", "jobleads.com": "JobLeads",
+           "infoempleo.com": "Infoempleo", "catererglobal.com": "Caterer Global", "randstad.es": "Randstad", "glassdoor.com": "Glassdoor", "talent.com": "Talent.com", "adzuna.es": "Adzuna", "adzuna.com": "Adzuna", "jobrapido.com": "Jobrapido", "google.com": "Google job alert"}
+SKIP = r"unsubscribe|darse de baja|cancelar|ver tod|see all|view all|all jobs|preferenc|settings|ajustes|privacy|privacidad|help|ayuda|premium|app store|google play|perfil|profile|alerta|job alert|similar"
+
+
+def key(password, salt):
+    from cryptography.hazmat.primitives import hashes
+    from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
+    return PBKDF2HMAC(hashes.SHA256(), 32, salt, ROUNDS).derive(password.encode())
+
+
+def lock(data, password):
+    from cryptography.hazmat.primitives.ciphers.aead import AESGCM
+    salt, iv = os.urandom(16), os.urandom(12)
+    b = lambda x: base64.b64encode(x).decode()
+    return dict(rounds=ROUNDS, salt=b(salt), iv=b(iv), data=b(AESGCM(key(password, salt)).encrypt(iv, json.dumps(data, ensure_ascii=False).encode(), None)))
+
+
+def unlock(box, password):
+    from cryptography.hazmat.primitives.ciphers.aead import AESGCM
+    d = {k: base64.b64decode(box[k]) for k in ("salt", "iv", "data")}
+    return json.loads(AESGCM(key(password, d["salt"])).decrypt(d["iv"], d["data"], None))
+
+
+def words(x):
+    return re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]*>", " ", x)).replace("\u200c", "").replace("\u034f", "")).strip(" ·-–|\u00ad")
+
+
+def jobs_in(body, subject, cfg):
+    """Every link whose text is a wanted job title, with the company and place written just after it."""
+    body = re.sub(r"(?is)<(script|style|head)\b.*?</\1>|<!--.*?-->", " ", body)
+    links = [(m.start(), m.end(), html.unescape(m.group(1)), words(m.group(2))) for m in re.finditer(r"(?is)<a\b[^>]*href=[\"']([^\"']+)[\"'][^>]*>(.*?)</a>", body)]
+    out = {}
+    for n, (start, end, url, text) in enumerate(links):
+        title = re.split(r" [·|] ", text)[0].strip()
+        if not url.startswith("http") or not 4 < len(title) < 110 or re.search(SKIP, title, re.I):
+            continue
+        lvl = level(title, cfg)
+        dep = department(title, cfg)
+        if not lvl or dep in cfg["hide_departments"]:
+            continue
+        stop = next((s for s, _, _, t in links[n + 1:] if t and level(t, cfg) and norm(t) != norm(title)), len(body))
+        after = [w for w in (words(x) for x in re.split(r"(?i)</?(?:td|tr|p|div|br|table|span|li|h\d|a)\b[^>]*>", body[end:min(stop, end + 6000)])) if w and norm(w) != norm(title)][:8]
+        bits = [b.strip() for w in after for b in re.split(r" [·•|] | - (?=Madrid|Barcelona)", w) if b.strip()]
+        near = " , ".join(bits)
+        c = city(title, cfg) or city(near, cfg) or city(subject, cfg)
+        if not c:
+            continue
+        company = next((b for b in bits if 1 < len(b) < 60 and not city(b, cfg) and not re.search(r"\d{2,}|€|hace |ago|easy apply|solicitud|new|nuevo|actively|" + SKIP, b, re.I)), "Company not shown")
+        out.setdefault((norm(title), norm(company), c), dict(title=title, company=company, city=c, level=lvl, department=dep, group=group(title, lvl, dep, cfg), url=url))
+    return list(out.values())
+
+
+def body_of(msg):
+    part = msg.get_body(preferencelist=("html",))
+    return part.get_content() if part else ""
+
+
+def messages(host, user, password, days):
+    box = imaplib.IMAP4_SSL(host, timeout=30)
+    try:
+        box.login(user, password)
+        box.select("INBOX", readonly=True)
+        since = (datetime.now() - timedelta(days=days)).strftime("%d-%b-%Y")
+        for domain, name in SENDERS.items():
+            for num in box.search(None, "SINCE", since, "FROM", f'"{domain}"')[1][0].split()[-60:]:
+                msg = email.message_from_bytes(box.fetch(num, "(BODY.PEEK[])")[1][0][1], policy=email.policy.default)
+                sender = re.search(r"@([\w.-]+)", str(msg["from"]) or "")
+                if sender and (sender.group(1).lower() == domain or sender.group(1).lower().endswith("." + domain)):
+                    yield name, msg
+    finally:
+        try:
+            box.logout()
+        except Exception:
+            pass
+
+
+def update(cfg, public):
+    """Returns new private jobs for the phone alert. public: jobs already shown from company sites."""
+    user, password, lockword = (os.environ.get(k, "").strip() for k in ("MAIL_USER", "MAIL_PASSWORD", "APP_PASSWORD"))
+    if not (user and password and lockword):
+        return print("Alert emails: not set up yet")
+    if len(lockword) < 12:
+        return print("Alert emails: APP_PASSWORD must have at least 12 characters")
+    now = datetime.now(ZoneInfo("Europe/Madrid"))
+    old, first = {}, not os.path.exists(FILE)
+    if not first:
+        try:
+            old = {k: j for k, j in unlock(json.load(open(FILE)), lockword)["jobs"].items() if (now.date() - datetime.fromisoformat(j["last_seen"]).date()).days <= 30}
+        except Exception:
+            print("Alert emails: the password was changed, starting a new list")
+            first = True
+    have, count, mails = {(norm(j["title"]), norm(j["company"])) for j in public}, 0, 0
+    try:
+        for name, msg in messages(os.environ.get("MAIL_HOST", "").strip() or "imap.gmail.com", user, password, 14 if first else 3):
+            mails += 1
+            try:
+                found, sent = jobs_in(body_of(msg), str(msg["subject"] or ""), cfg), parsedate_to_datetime(str(msg["date"])).astimezone(ZoneInfo("Europe/Madrid"))
+            except Exception:
+                continue
+            for j in found:
+                if (norm(j["title"]), norm(j["company"])) in have:
+                    continue
+                k = "|".join((norm(j["title"]), norm(j["company"]), j["city"]))
+                day = sent.strftime("%Y-%m-%d")
+                if k not in old:
+                    old[k] = dict(j, source=name, first_seen=day, last_seen=day, found_at=sent.strftime("%Y-%m-%d %H:%M"), status="New", **({} if first or j["group"] not in cfg["notify_groups"] else {"alert": True}))
+                    count += 1
+                elif day > old[k]["last_seen"]:
+                    old[k].update(last_seen=day, url=j["url"])
+    except Exception as x:
+        return print("Alert emails: the mailbox could not be read:", type(x).__name__)
+    print(f"Alert emails: {mails} read, {count} new jobs, {len(old)} in the private list")
+    fresh = sum(bool(j.pop("alert", False)) for j in old.values())
+    if count or first:
+        json.dump(lock(dict(jobs=old, updated=now.strftime("%Y-%m-%d %H:%M")), lockword), open(FILE, "w"))
+    return fresh

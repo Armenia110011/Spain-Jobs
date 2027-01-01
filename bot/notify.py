@@ -27,6 +27,13 @@ def deliver(jobs):
             del j["alert"]
 
 
+def private(count):
+    """New jobs from alert emails: only the number is sent, the details stay locked in the app."""
+    topic = os.environ.get("NTFY_TOPIC", "").strip()
+    if count and topic:
+        send(topic, [dict(title=f"{count} from your job alerts", company="Open the app to see them", city="", department="", group=2, url="https://armenia110011.github.io/Spain-Jobs/")])
+
+
 if __name__ == "__main__":      # test alert, started by hand
     t = os.environ.get("NTFY_TOPIC", "").strip()
     if not t:

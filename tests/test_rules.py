@@ -81,3 +81,15 @@ def test_titles_on_company_pages():
     found = titles("https://x.es/t/", page, dict(type="Restaurant", city="Barcelona"), C)
     assert [(t, c) for t, _, c in found] == [("Jefe/a de Sala", "Madrid"), ("Segundo Encargado/a", "Barcelona")]
     assert found[1][1] == "https://x.es/o/1"
+
+
+def test_alert_email():
+    from bot.inbox import jobs_in, lock, unlock
+    mail = """<table><tr><td><a href="https://www.linkedin.com/comm/jobs/view/1">Assistant Restaurant Manager</a></td></tr><tr><td>Hotel Uno · Madrid, Community of Madrid, Spain</td></tr>
+    <tr><td><a href="https://www.linkedin.com/comm/jobs/view/2"><b>Camarero</b></a></td></tr><tr><td>Bar Dos · Madrid</td></tr>
+    <tr><td><a href="https://www.linkedin.com/comm/jobs/view/3">Jefe/a de Sala</a></td></tr><tr><td><p>Casa Tres</p><p>Barcelona (On-site)</p></td></tr>
+    <tr><td><a href="https://www.linkedin.com/comm/jobs/view/4">Restaurant Manager</a></td></tr><tr><td><p>Casa Cuatro</p><p>Sevilla</p></td></tr></table><a href="https://x.com/u">Unsubscribe</a>"""
+    found = jobs_in(mail, "New jobs for you", C)
+    assert [(j["title"], j["company"], j["city"], j["url"][-1]) for j in found] == [("Assistant Restaurant Manager", "Hotel Uno", "Madrid", "1"), ("Jefe/a de Sala", "Casa Tres", "Barcelona", "3")]
+    box = lock(dict(jobs={"a": 1}), "a long test password")
+    assert unlock(box, "a long test password") == dict(jobs={"a": 1}) and "jobs" not in str(box)
