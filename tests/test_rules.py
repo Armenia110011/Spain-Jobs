@@ -100,3 +100,12 @@ def test_hidden_mark_in_robots(monkeypatch):
     class R: status_code, text = 200, "\ufeffUser-agent: *\nDisallow: /"
     monkeypatch.setattr(net, "_raw", lambda u: R())
     assert not net.robots("https://marked.example/").can_fetch(net.UA, "https://marked.example/jobs")
+
+
+def test_due():
+    from datetime import datetime
+    from bot.due import due
+    at = lambda h, m: datetime(2027, 1, 2, h, m)
+    assert due(at(10, 37), "2027-01-02 10:08", "schedule") and not due(at(10, 22), "2027-01-02 10:08", "schedule")
+    assert due(at(3, 7), "2027-01-02 02:08", "schedule") and not due(at(2, 37), "2027-01-02 02:08", "schedule")
+    assert due(at(10, 9), "2027-01-02 10:08", "workflow_dispatch") and due(at(10, 9), None, "schedule")

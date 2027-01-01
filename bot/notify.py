@@ -1,5 +1,7 @@
 """Instant phone alerts through the free ntfy app. Only public job details are sent."""
 import os
+from datetime import datetime
+from zoneinfo import ZoneInfo
 import requests
 
 
@@ -10,6 +12,8 @@ def send(topic, jobs):
     else:
         alerts = [dict(title=("Best match: " if j["group"] == 1 else "New job: ") + j["title"], click=j["url"], priority=5 if j["group"] == 1 else 3,
                        message=" · ".join(filter(None, [j.get("place"), j["company"], j["city"], j["department"]])) + ("\nJobs by Adzuna" if "adzuna" in j["url"] else "")) for j in jobs]
+    if datetime.now(ZoneInfo("Europe/Madrid")).hour < 7:      # at night: no sound, waiting on the screen in the morning
+        alerts = [dict(a, priority=2) for a in alerts]
     try:
         for a in alerts:
             requests.post("https://ntfy.sh/", json=dict(topic=topic, **a), timeout=20).raise_for_status()

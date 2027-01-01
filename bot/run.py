@@ -166,10 +166,10 @@ def main():
         return (e, [], f["error"], True) if f else read(e, cfg)
     with ThreadPoolExecutor(12) as ex:
         results = list(ex.map(one, employers))
-    # company pages without a job system: every two hours
+    # company pages without a job system: once an hour
     stamp = now.strftime("%Y-%m-%dT%H:%M")
     pages, watched = [], before.get("watched", {})
-    if (now.replace(tzinfo=None) - datetime.fromisoformat(before.get("watched_at", "2000-01-01T00:00"))).total_seconds() > 110 * 60:
+    if (now.replace(tzinfo=None) - datetime.fromisoformat(before.get("watched_at", "2000-01-01T00:00"))).total_seconds() > 50 * 60:
         no = {u for u, f in watched.get("blocked", {}).items() if f == today}
         pages = watch.run(cfg, no)
         watched = dict(read=sum(not x for _, _, x, _ in pages), titles=sum(bool(r) for _, r, _, _ in pages),

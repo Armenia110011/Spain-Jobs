@@ -1,10 +1,8 @@
 name: Job search
 on:
-  schedule:
-    - cron: "7,37 7-22 * * *"     # every 30 minutes, 7:07 to 22:37
-      timezone: "Europe/Madrid"
-    - cron: "7 1,4 * * *"         # twice during the night
-      timezone: "Europe/Madrid"
+  schedule:                         # day and night. GitHub skips some starts, so more are planned than needed (see bot/due.py)
+    - cron: "7,37 * * * *"
+    - cron: "22,52 * * * *"
   workflow_dispatch:
   push:
     branches: ["claude/**"]
@@ -12,13 +10,25 @@ on:
 permissions:
   contents: write
 concurrency:
-  group: daily
+  group: daily-${{ github.ref }}
 jobs:
+  due:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    outputs: {go: "${{ steps.due.outputs.go }}"}
+    steps:
+      - uses: actions/checkout@v4
+        with: {ref: "${{ github.ref_name }}"}      # always the newest results
+      - id: due
+        run: python3 -m bot.due
   search:
+    needs: due
+    if: needs.due.outputs.go == 'yes'
     runs-on: ubuntu-latest
     timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
+        with: {ref: "${{ github.ref_name }}"}      # always the newest results
       - uses: actions/setup-python@v5
         with: {python-version: "3.12"}
       - run: pip install -q requests pyyaml pytest cryptography
