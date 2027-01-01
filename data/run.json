@@ -1,6 +1,6 @@
 {
- "finished": "2027-01-01 17:13",
- "started_by": "workflow_dispatch",
+ "finished": "2027-01-01 17:15",
+ "started_by": "push",
  "connected": 51,
  "failed": [
   {
