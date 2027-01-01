@@ -3,343 +3,108 @@
   "name": "Four Seasons",
   "type": "5-star or luxury (to confirm)",
   "site": "https://careers.fourseasons.com",
-  "final": "https://careers.fourseasons.com/us/en",
-  "title": "Grow Your Career with Four Seasons Hotels Limited Today",
   "systems": {
-   "workday": "fourseasons.wd3.myworkdayjobs.com/search/job/Four-Seasons-Luxor/On-Site-Lead--Project-Manager----Four-Seasons-Hotel-Luxor_REQ10401201/apply"
+   "workday": "fourseasons.wd3.myworkdayjobs.com/search/job/Four-Seasons-New-Cairo-Capital-at-Madinaty/On-Site-Lead--Project-Manager----Four-Seasons-Hotel-and-Private-Residences-New-Cairo-Capital-at-Madinaty--Egypt_REQ10401202/apply"
   },
   "careers": [
    "https://careers.fourseasons.com/us/en/jointalentcommunity",
    "https://careers.fourseasons.com/us/en/c/early-in-career-programs-jobs",
    "https://careers.fourseasons.com/us/en/c/corporate-jobs"
-  ],
-  "job_links": {
-   "https://careers.fourseasons.com/us/en/jointalentcommunity": 0,
-   "https://careers.fourseasons.com/us/en/c/early-in-career-programs-jobs": 0,
-   "https://careers.fourseasons.com/us/en/c/corporate-jobs": 0
-  }
- },
- {
-  "name": "Rosewood Hotels",
-  "type": "5-star or luxury (to confirm)",
-  "site": "https://www.rosewoodhotels.com/en/careers",
-  "final": "https://www.rosewoodhotels.com/en/default",
-  "title": "Luxury Hotels | Luxury Resorts | Rosewood 5-Star Hotels",
-  "systems": {},
-  "careers": [
-   "https://careers.rosewoodhotelgroup.com/en_US/rosewoodhotels",
-   "https://subscription.rosewoodhotelgroup.com/?propertyCode=ROSEWOOD_BRAND&languageCode=en"
-  ],
-  "job_links": {
-   "https://careers.rosewoodhotelgroup.com/en_US/rosewoodhotels": 1,
-   "https://subscription.rosewoodhotelgroup.com/?propertyCode=ROSEWOOD_BRAND&languageCode=en": 0
-  }
- },
- {
-  "name": "Majestic Hotel Group",
-  "type": "5-star or luxury (to confirm)",
-  "site": "https://www.majestichotelgroup.com",
-  "final": "https://majestichotelgroup.com/es",
-  "title": "Majestic Hotel Management - Página Web Oficial - Hoteles Únicos de Lujo y Boutiques",
-  "systems": {},
-  "careers": [
-   "https://majestichotelgroup.com/es",
-   "https://majestichotelgroup.com/es/barcelona/mhg/trabaja-con-nosotros"
-  ],
-  "job_links": {
-   "https://majestichotelgroup.com/es": 0
-  },
-  "errors": [
-   "https://majestichotelgroup.com/es/barcelona/mhg/trabaja-con-nosotros: majestichotelgroup.com refused the bot (405)"
   ]
  },
  {
   "name": "Hotel Arts Barcelona",
   "type": "5-star or luxury (to confirm)",
   "site": "https://www.hotelartsbarcelona.com",
-  "final": "https://www.ritzcarlton.com/en/hotels/bcnrz-hotel-arts-barcelona/overview/",
-  "title": "Hotel Arts Barcelona | Beachfront Art-Focused City Hotel with Pools & Gardens",
   "systems": {
    "oracle": "ejwl.fa.us2.oraclecloud.com"
   },
   "careers": [
    "https://careers.marriott.com/the-ritz-carlton-careers/"
-  ],
-  "job_links": {
-   "https://careers.marriott.com/brands/the-ritz-carlton/": 7
-  }
- },
- {
-  "name": "El Palace Barcelona",
-  "type": "5-star or luxury (to confirm)",
-  "site": "https://www.hotelpalacebarcelona.com",
-  "final": "https://www.hotelpalacebarcelona.com/",
-  "title": "Historic 5-Star Hotel in Barcelona | El Palace Barcelona",
-  "systems": {},
-  "careers": [
-   "https://www.hotelpalacebarcelona.com/join-our-team",
-   "https://www.hotelpalacebarcelona.com/newsletter"
-  ],
-  "job_links": {
-   "https://www.hotelpalacebarcelona.com/join-our-team": 0,
-   "https://www.hotelpalacebarcelona.com/newsletter": 0
-  }
- },
- {
-  "name": "Cotton House Hotel",
-  "type": "5-star or luxury (to confirm)",
-  "site": "https://www.hotelcottonhouse.com",
-  "final": "https://hotelcottonhouse.com/",
-  "title": "Hotel Boutique de Lujo en Barcelona | Cotton House – Autograph Collection",
-  "systems": {},
-  "careers": [
-   "https://www.joinmarriottbonvoy.com/emeaqr/s/ES-ES/ch/BCNAK?/"
-  ],
-  "job_links": {
-   "https://www.joinmarriottbonvoy.com/emeaqr/s/ES-ES/ch/BCNAK?/": 0
-  }
- },
- {
-  "name": "Monument Hotel",
-  "type": "5-star or luxury (to confirm)",
-  "site": "https://www.monumenthotel.com",
-  "final": "https://www.monumenthotel.com/es/",
-  "title": "Moderno y lujoso hotel en Barcelona | Monument Hotel 5*GL",
-  "systems": {},
-  "careers": [
-   "https://www.monumenthotel.com/es/job-board/"
-  ],
-  "job_links": {
-   "https://www.monumenthotel.com/es/job-board/": 11
-  }
- },
- {
-  "name": "Alma Hotels",
-  "type": "5-star or luxury (to confirm)",
-  "site": "https://www.almahotels.com",
-  "final": "https://almahotels.com/",
-  "title": "Hoteles 5 estrellas en Barcelona y Pamplona – Alma Hotels",
-  "systems": {},
-  "careers": [
-   "https://almahotels.com/careers/",
-   "https://almahotels.com/historia-y-equipo-corporativo/"
-  ],
-  "job_links": {
-   "https://almahotels.com/careers/": 0,
-   "https://almahotels.com/historia-y-equipo-corporativo/": 0
-  }
- },
- {
-  "name": "Mercer Hoteles",
-  "type": "5-star or luxury (to confirm)",
-  "site": "https://www.mercerhoteles.com",
-  "final": "https://www.mercerhoteles.com/es",
-  "title": "Home | Mercer Hoteles",
-  "systems": {},
-  "careers": []
- },
- {
-  "name": "Serras Barcelona",
-  "type": "5-star or luxury (to confirm)",
-  "site": "https://www.hoteltheserrasbarcelona.com",
-  "error": "SSLError: HTTPSConnectionPool(host='www.hoteltheserrasbarcelona.com', port=443): Max retries exceeded with url: /robots.txt (Caused by SSLError(SSLCer"
+  ]
  },
  {
   "name": "Sir Hotels",
   "type": "5-star or luxury (to confirm)",
   "site": "https://www.sirhotels.com",
-  "final": "https://www.sirhotels.com/en/",
-  "title": "Official Website | Sir Hotels, part of Sircle Collection — Sir Hotels",
-  "systems": {
-   "recruitee": "careers-analytics"
-  },
   "careers": [
    "https://careers.sirclecollection.com/sir-hotels",
    "https://www.sirhotels.com/en/sircle-club/?utm_source=sir-header&utm_medium=referral&utm_campaign=sircle-club-button"
   ],
-  "job_links": {
-   "https://careers.sirclecollection.com/sir-hotels": 1,
-   "https://www.sirhotels.com/en/sircle-club/?utm_source=sir-header&utm_medium=referral&utm_campaign=sircle-club-button": 0
-  }
- },
- {
-  "name": "Grand Hotel Central",
-  "type": "5-star or luxury (to confirm)",
-  "site": "https://www.grandhotelcentral.com",
-  "final": "https://www.grandhotelcentral.com/en/",
-  "title": "Grand Hotel Central 5* in Barcelona | Official Website",
-  "systems": {},
-  "careers": [
-   "https://www.grandhotelcentral.com/en/work-with-us/"
-  ],
-  "job_links": {
-   "https://www.grandhotelcentral.com/en/work-with-us/": 0
-  }
- },
- {
-  "name": "Ohla Hotels",
-  "type": "5-star or luxury (to confirm)",
-  "site": "https://www.ohlabarcelona.com",
-  "final": "https://www.ohlaboutiquehotels.com/es/ohla-barcelona/",
-  "title": "Ohla Barcelona | Hotel boutique 5* en el Barrio Gótico",
-  "systems": {},
-  "careers": [
-   "https://www.ohlaboutiquehotels.com/es/trabaja-con-nosotros/"
-  ],
-  "job_links": {
-   "https://www.ohlaboutiquehotels.com/es/trabaja-con-nosotros/": 3
-  }
- },
- {
-  "name": "Almanac Hotels",
-  "type": "5-star or luxury (to confirm)",
-  "site": "https://almanachotels.com",
-  "final": "https://www.almanachotels.com/",
-  "title": "Almanac Hotels | Luxury Boutique Hotel Chain in Europe",
-  "systems": {},
-  "careers": [
-   "https://www.almanachotels.com/careers/"
-  ],
-  "job_links": {
-   "https://www.almanachotels.com/careers/": 4
-  }
- },
- {
-  "name": "Nobu Hotels",
-  "type": "5-star or luxury (to confirm)",
-  "site": "https://www.nobuhotels.com",
-  "error": "Blocked: the site would not show its rules for bots today (answer 403)"
- },
- {
-  "name": "Hotel Claris Derby Hotels",
-  "type": "5-star or luxury (to confirm)",
-  "site": "https://www.derbyhotels.com",
-  "final": "https://www.derbyhotels.com/es",
-  "title": "Hoteles Urbanos en Barcelona, Madrid y Londres - Derby Hotels Collection",
-  "systems": {},
-  "careers": []
+  "titles": [
+   "General Manager - Hotel Sir Victor"
+  ]
  },
  {
   "name": "Único Hotels",
   "type": "5-star or luxury (to confirm)",
   "site": "https://www.unicohotels.com",
-  "final": "https://www.unicohotels.com/en/",
-  "title": "Único Hotels | Luxury hotels in Spain",
-  "systems": {},
+  "systems": {
+   "teamtailor-own-domain": "yes"
+  },
   "careers": [
    "https://careers.unicohotels.com/"
-  ],
-  "job_links": {
-   "https://careers.unicohotels.com/": 8
-  }
- },
- {
-  "name": "BLESS Collection",
-  "type": "5-star or luxury (to confirm)",
-  "site": "https://www.blesscollectionhotels.com",
-  "final": "https://www.blesscollectionhotels.com/es/",
-  "title": "BLESS Collection Hotels | The best of living",
-  "systems": {},
-  "careers": [
-   "https://www.blesscollectionhotels.com/es/bless-ibiza-the-site/experiencias-y-happenings/people-of-ibiza/",
-   "https://www.blesscollectionhotels.com/es/work-with-us/"
-  ],
-  "job_links": {
-   "https://www.blesscollectionhotels.com/es/bless-ibiza-the-site/experiencias-y-happenings/people-of-ibiza/": 1,
-   "https://www.blesscollectionhotels.com/es/work-with-us/": 2
-  }
- },
- {
-  "name": "Hotel Wellington Madrid",
-  "type": "5-star or luxury (to confirm)",
-  "site": "https://www.hotel-wellington.com",
-  "final": "https://www.hotel-wellington.com/es/",
-  "title": "Hotel de lujo 5★ en Madrid | Wellington Hotel & Spa Madrid",
-  "systems": {},
-  "careers": []
+  ]
  },
  {
   "name": "URSO Hotel",
   "type": "5-star or luxury (to confirm)",
   "site": "https://www.hotelurso.com",
-  "final": "https://hotelurso.com",
-  "title": "URSO Hotel & Spa | Hotel boutique 5 estrellas | Madrid centro",
-  "systems": {},
-  "careers": []
- },
- {
-  "name": "Santo Mauro",
-  "type": "5-star or luxury (to confirm)",
-  "site": "https://www.marriott.com",
-  "error": "Blocked: www.marriott.com refused the bot (403)"
+  "systems": {
+   "sesame": "app.sesametime.com/complaint/ursohotel/company"
+  }
  },
  {
   "name": "Gran Hotel Inglés",
   "type": "5-star or luxury (to confirm)",
   "site": "https://www.granhotelingles.com",
-  "final": "https://hiddenhotels.com/gran-hotel-ingles/",
-  "title": "Gran Hotel Inglés | Hotel boutique de lujo en Madrid centro",
-  "systems": {},
   "careers": [
    "https://hiddenhotels.com/trabaja-con-nosotros/"
   ],
-  "job_links": {
-   "https://hiddenhotels.com/trabaja-con-nosotros/": 2
-  }
- },
- {
-  "name": "Relais & Châteaux Orfila",
-  "type": "5-star or luxury (to confirm)",
-  "site": "https://www.hotelorfila.com",
-  "final": "https://hotelorfila.com/",
-  "title": "Hotel Orfila Madrid - Relais & Châteaux Madrid",
-  "systems": {},
-  "careers": []
+  "titles": [
+   "Jefe/a de cocina"
+  ]
  },
  {
   "name": "VP Hoteles",
   "type": "5-star or luxury (to confirm)",
   "site": "https://www.vphoteles.com",
-  "final": "https://www.vphoteles.com/",
-  "title": "VP Hoteles - Web oficial",
   "systems": {
    "epreselec": "grupovp"
   },
   "careers": [
    "https://www.vphoteles.com/empleo-hoteles/"
   ],
-  "job_links": {
-   "https://www.vphoteles.com/empleo-hoteles/": 4
-  }
- },
- {
-  "name": "Gran Meliá / Meliá",
-  "type": "5-star or luxury (to confirm)",
-  "site": "https://www.meliacareers.com",
-  "error": "ConnectionError: HTTPSConnectionPool(host='www.meliacareers.com', port=443): Max retries exceeded with url: /robots.txt (Caused by NameResolutionError(\"HTTPS"
+  "titles": [
+   "VP DESIGN",
+   "VP HOTELES",
+   "VP Hoteles",
+   "VP Jardín de Recoletos",
+   "VP Jardín de Tres Cantos",
+   "VP Plaza España Design 5*",
+   "VP SOGNIO",
+   "VP SOGNIO Madroño",
+   "VP SOGNIO Metropolitano"
+  ]
  },
  {
   "name": "Barceló",
   "type": "5-star or luxury (to confirm)",
   "site": "https://www.barcelo.com",
-  "final": "https://www.barcelo.com/en-us/",
-  "title": "Barceló® Hotel Group - United States - Hotels and Resorts",
   "systems": {
    "workday": "barcelo.wd3.myworkdayjobs.com/es/Barcelo_Careers/introduceYourself"
   },
   "careers": [
    "https://www.barcelogrupo.com/trabaja-con-nosotros/carrera-profesional/"
   ],
-  "job_links": {
-   "https://www.barcelogrupo.com/trabaja-con-nosotros/carrera-profesional/": 0
-  }
+  "titles": [
+   "Un turismo responsable"
+  ]
  },
  {
   "name": "Iberostar",
   "type": "5-star or luxury (to confirm)",
   "site": "https://www.grupoiberostar.com",
-  "final": "https://www.grupoiberostar.com/es/",
-  "title": "Home - Grupo IBEROSTAR",
   "systems": {
    "epreselec": "iberostarempleo"
   },
@@ -347,37 +112,20 @@
    "https://www.grupoiberostar.com/es/portal-de-empleo/",
    "https://www.grupoiberostar.com/es/equipo/"
   ],
-  "job_links": {
-   "https://www.grupoiberostar.com/es/portal-de-empleo/": 0,
-   "https://www.grupoiberostar.com/es/equipo/": 0
-  }
- },
- {
-  "name": "Palladium Hotel Group",
-  "type": "5-star or luxury (to confirm)",
-  "site": "https://www.palladiumhotelgroup.com",
-  "final": "https://www.palladiumhotelgroup.com/en",
-  "title": "4 and 5 Star Luxury Hotels | Palladium Hotel Group",
-  "systems": {},
-  "careers": [
-   "https://www.palladiumhotelgroup.com/en/about-us/palladium-talent"
-  ],
-  "job_links": {
-   "https://www.palladiumhotelgroup.com/en/about-us/palladium-talent": 2
-  }
- },
- {
-  "name": "Hyatt",
-  "type": "5-star or luxury (to confirm)",
-  "site": "https://careers.hyatt.com",
-  "error": "Blocked: the site would not show its rules for bots today (answer 403)"
+  "titles": [
+   "Consumo responsable",
+   "Crecimiento responsable",
+   "Deliciosamente responsable",
+   "Nuestro compromiso con el turismo responsable",
+   "Te invitamos a formar parte de una compañía internacional, líder en turismo responsable.",
+   "Trabajamos cada día para seguir impulsando un modelo de turismo responsable.",
+   "Turismo Responsable"
+  ]
  },
  {
   "name": "Hilton",
   "type": "5-star or luxury (to confirm)",
   "site": "https://jobs.hilton.com",
-  "final": "https://jobs.hilton.com/",
-  "title": "",
   "systems": {
    "oracle": "efet.fa.us2.oraclecloud.com"
   },
@@ -386,778 +134,173 @@
    "https://jobs.hilton.com/corporate-career-paths/",
    "https://jobs.hilton.com/early-career-paths/"
   ],
-  "job_links": {
-   "https://efet.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1009/join-talent-community": 20,
-   "https://jobs.hilton.com/corporate-career-paths": 39,
-   "https://jobs.hilton.com/early-career-paths": 41
-  }
- },
- {
-  "name": "IHG",
-  "type": "5-star or luxury (to confirm)",
-  "site": "https://careers.ihg.com",
-  "error": "Blocked: the site would not show its rules for bots today (answer 403)"
- },
- {
-  "name": "Belmond",
-  "type": "5-star or luxury (to confirm)",
-  "site": "https://careers.belmond.com",
-  "final": "https://careers.belmond.com/",
-  "title": "Belmond Careers",
-  "systems": {},
-  "careers": [
-   "https://careers.belmond.com/jobs",
-   "https://careers.belmond.com/jobs?country=Italy",
-   "https://careers.belmond.com/jobs?country=Peru"
-  ],
-  "job_links": {
-   "https://careers.belmond.com/jobs": 1,
-   "https://careers.belmond.com/jobs?country=Italy": 1,
-   "https://careers.belmond.com/jobs?country=Peru": 1
-  }
+  "titles": [
+   "Assistant Room Service & Minibar Manager",
+   "Complex Sales Manager",
+   "Director, Performance Analytics",
+   "Front Office Manager",
+   "Sales Manager",
+   "Senior Director, Workforce Performance",
+   "Senior Manager, Workforce Performance"
+  ]
  },
  {
   "name": "Kempinski",
   "type": "5-star or luxury (to confirm)",
   "site": "https://careers.kempinski.com",
-  "final": "https://careers.kempinski.com/",
-  "title": "Kempinski Careers",
-  "systems": {},
+  "systems": {
+   "pinpoint": "kempinski"
+  },
   "careers": [
    "https://kempinski.pinpointhq.com"
-  ],
-  "job_links": {
-   "https://kempinski.pinpointhq.com/": 1
-  }
- },
- {
-  "name": "Six Senses",
-  "type": "5-star or luxury (to confirm)",
-  "site": "https://careers.sixsenses.com",
-  "error": "Blocked: the site would not show its rules for bots today (answer 403)"
+  ]
  },
  {
   "name": "Pestana",
   "type": "5-star or luxury (to confirm)",
   "site": "https://www.pestana.com",
-  "final": "https://www.pestana.com/",
-  "title": "Pestana Hotel Group | Book Your Hotel At The Best Price",
   "systems": {
    "successfactors": "rmkcdn.successfactors.com"
   },
   "careers": [
    "https://careers.pestanagroup.com/?locale=en_US"
-  ],
-  "job_links": {
-   "https://careers.pestanagroup.com/?locale=en_US": 1
-  }
- },
- {
-  "name": "Axel Hotels",
-  "type": "5-star or luxury (to confirm)",
-  "site": "https://www.axelhotels.com",
-  "final": "https://www.axelhotels.com/es/home",
-  "title": "Axel Hotels, Web Oficial | Hoteles LGBTQIA+ friendly",
-  "systems": {},
-  "careers": [
-   "https://www.axelhotels.com/es/unete-al-equipo"
-  ],
-  "job_links": {
-   "https://www.axelhotels.com/es/unete-al-equipo": 1
-  }
- },
- {
-  "name": "Sofia Hotel",
-  "type": "5-star or luxury (to confirm)",
-  "site": "https://www.sofiabarcelona.com",
-  "error": "Blocked: the site would not show its rules for bots today (answer 403)"
- },
- {
-  "name": "Torre Melina",
-  "type": "5-star or luxury (to confirm)",
-  "site": "https://www.torremelina.com",
-  "error": "ConnectionError: HTTPSConnectionPool(host='www.torremelina.com', port=443): Max retries exceeded with url: /robots.txt (Caused by NameResolutionError(\"HTTPSC"
- },
- {
-  "name": "ABaC",
-  "type": "5-star or luxury (to confirm)",
-  "site": "https://www.abacbarcelona.com",
-  "final": "https://www.abacbarcelona.com/",
-  "title": "ABaC Hotel Barcelona",
-  "systems": {},
-  "careers": []
- },
- {
-  "name": "Hotel Neri",
-  "type": "5-star or luxury (to confirm)",
-  "site": "https://www.hotelneri.com",
-  "final": "https://www.hotelneri.com/",
-  "title": "Hotel con historia en pleno barrio Gótico | Hotel Neri",
-  "systems": {},
-  "careers": []
- },
- {
-  "name": "Antiga Casa Buenavista",
-  "type": "5-star or luxury (to confirm)",
-  "site": "https://www.casabuenavista.com",
-  "final": "https://casabuenavista.com",
-  "title": "CasaBuenaVista.com is for sale - Premium  Domain",
-  "systems": {},
-  "careers": []
- },
- {
-  "name": "H10 Hotels",
-  "type": "Hotel",
-  "site": "https://www.h10hotels.com",
-  "final": "https://www.h10hotels.com/",
-  "title": "H10 Hotels | Book with the best Offers | Official Web",
-  "systems": {},
-  "careers": [
-   "https://www.h10hotels.com/en/work-with-us"
-  ],
-  "job_links": {
-   "https://www.h10hotels.com/en/work-with-us": 3
-  }
+  ]
  },
  {
   "name": "Eurostars Hotel Company",
   "type": "Hotel",
   "site": "https://www.eurostarshotelcompany.com",
-  "final": "https://www.eurostarshotels.com/",
-  "title": "Eurostars Hotel Company – Hoteles diseñados para ti",
-  "systems": {},
   "careers": [
    "https://www.eurostarshotels.com/empleo"
   ],
-  "job_links": {
-   "https://www.eurostarshotels.com/empleo": 3
-  }
+  "titles": [
+   "gestión empresarial responsable"
+  ]
  },
  {
   "name": "Grupo Hotusa",
   "type": "Hotel",
   "site": "https://www.grupohotusa.com",
-  "final": "https://www.grupohotusa.com/",
-  "title": "Grupo Hotusa - Holding turístico internacional hotelero",
   "systems": {
    "successfactors": "rmkcdn.successfactors.com"
   },
   "careers": [
    "https://jobs.grupohotusa.com/"
   ],
-  "job_links": {
-   "https://jobs.grupohotusa.com/": 5
-  }
- },
- {
-  "name": "Room Mate",
-  "type": "Hotel",
-  "site": "https://room-matehotels.com",
-  "final": "https://room-matehotels.com/es/",
-  "title": "Descubre los mejores hoteles boutique | Reserva en Room Mate Hotels",
-  "systems": {},
-  "careers": [
-   "https://room-matehotels.com/es/trabaja-con-nosotros/"
-  ],
-  "job_links": {
-   "https://room-matehotels.com/es/trabaja-con-nosotros/": 0
-  }
- },
- {
-  "name": "Petit Palace",
-  "type": "Hotel",
-  "site": "https://www.petitpalace.com",
-  "final": "https://www.petitpalace.com/es/",
-  "title": "Petit Palace Hotels · Hoteles Modernos & Boutique",
-  "systems": {},
-  "careers": [
-   "https://www.petitpalace.com/es/trabaja-con-nosotros/"
-  ],
-  "job_links": {
-   "https://www.petitpalace.com/es/trabaja-con-nosotros/": 2
-  }
- },
- {
-  "name": "Vincci",
-  "type": "Hotel",
-  "site": "https://www.vinccihoteles.com",
-  "final": "https://www.vinccihoteles.com/es/",
-  "title": "Vincci Hoteles | Reserva Online con Mejor Precio Garantizado",
-  "systems": {},
-  "careers": [
-   "https://www.vinccihoteles.com/es/empleo/"
-  ],
-  "job_links": {
-   "https://www.vinccihoteles.com/es/empleo/": 3
-  }
- },
- {
-  "name": "Ilunion Hotels",
-  "type": "Hotel",
-  "site": "https://www.ilunionhotels.com",
-  "final": "https://www.ilunionhotels.com/",
-  "title": "ILUNION Hotels: hoteles accesibles y pet friendly en España",
-  "systems": {},
-  "careers": []
- },
- {
-  "name": "Silken",
-  "type": "Hotel",
-  "site": "https://www.hoteles-silken.com",
-  "final": "https://www.hoteles-silken.com/es/",
-  "title": "Silken Hoteles en España y Portugal | Web Oficial",
-  "systems": {},
-  "careers": [
-   "https://www.hoteles-silken.com/es/trabaja-con-nosotros/"
-  ],
-  "job_links": {
-   "https://www.hoteles-silken.com/es/trabaja-con-nosotros/": 4
-  }
+  "titles": [
+   "Responsable de consentimiento de cookies"
+  ]
  },
  {
   "name": "Sercotel",
   "type": "Hotel",
   "site": "https://www.sercotelhoteles.com",
-  "final": "https://www.sercotelhoteles.com/es",
-  "title": "Sercotel Web Oficial | Hoteles centro ciudad de 3 y 4 estrellas",
   "systems": {
    "epreselec": "sercotel"
   },
   "careers": [
    "https://www.sercotelhoteles.com/es/trabaja-con-nosotros"
-  ],
-  "job_links": {
-   "https://www.sercotelhoteles.com/es/trabaja-con-nosotros": 1
-  }
- },
- {
-  "name": "Hoteles Santos",
-  "type": "Hotel",
-  "site": "https://www.h-santos.es",
-  "final": "https://www.hsantos.es/",
-  "title": "Hoteles Santos: Los hoteles de lujo más emblemáticos de España",
-  "systems": {},
-  "careers": [
-   "https://www.hsantos.es/rrhh/"
-  ],
-  "job_links": {
-   "https://www.hsantos.es/rrhh/": 0
-  }
- },
- {
-  "name": "Hoteles Center",
-  "type": "Hotel",
-  "site": "https://www.hotelescenter.es",
-  "final": "https://www.hotelescenter.es/",
-  "title": "Hoteles Center | Calidad y Exclusividad - Web oficial",
-  "systems": {},
-  "careers": [
-   "https://www.hotelescenter.es/empleo/"
-  ],
-  "job_links": {
-   "https://www.hotelescenter.es/empleo/": 14
-  }
- },
- {
-  "name": "Abba Hoteles",
-  "type": "Hotel",
-  "site": "https://www.abbahoteles.com",
-  "final": "https://www.abbahoteles.com/es/home",
-  "title": "abba Hotels | España, Andorra, Chile y México | Web Oficial",
-  "systems": {},
-  "careers": [
-   "https://www.abbahoteles.com/es/abba-jobs"
-  ],
-  "job_links": {
-   "https://www.abbahoteles.com/es/abba-jobs": 3
-  }
- },
- {
-  "name": "Zenit Hoteles",
-  "type": "Hotel",
-  "site": "https://www.zenithoteles.com",
-  "final": "https://zenithoteles.com/es/",
-  "title": "Hoteles en España y Europa | Zenit Hoteles",
-  "systems": {},
-  "careers": [
-   "https://zenithoteles.com/es/trabaja-con-nosotros/"
-  ],
-  "job_links": {
-   "https://zenithoteles.com/es/trabaja-con-nosotros/": 1
-  }
- },
- {
-  "name": "Paradores",
-  "type": "Hotel",
-  "site": "https://www.parador.es",
-  "error": "SSLError: HTTPSConnectionPool(host='paradores.es', port=443): Max retries exceeded with url: /robots.txt (Caused by SSLError(SSLCertVerificationError("
- },
- {
-  "name": "Princess Hotels",
-  "type": "Hotel",
-  "site": "https://www.princess-hotels.com",
-  "final": "https://www.princess-hotels.com/",
-  "title": "Princess Hotels & Resorts | Web Oficial",
-  "systems": {},
-  "careers": [
-   "https://www.princess-hotels.com/empleo/"
-  ],
-  "job_links": {
-   "https://www.princess-hotels.com/empleo/": 7
-  }
- },
- {
-  "name": "Gargallo Hotels",
-  "type": "Hotel",
-  "site": "https://www.gargallohotels.com",
-  "final": "https://gargallohotels.com/",
-  "title": "gargam",
-  "systems": {},
-  "careers": []
- },
- {
-  "name": "Hotel Condes de Barcelona",
-  "type": "Hotel",
-  "site": "https://www.condesdebarcelona.com",
-  "final": "https://www.condesdebarcelona.com/es/",
-  "title": "Hotel Condes de Barcelona 4* | Web Oficial",
-  "systems": {},
-  "careers": [
-   "https://www.condesdebarcelona.com/es/job-board/"
-  ],
-  "job_links": {
-   "https://www.condesdebarcelona.com/es/job-board/": 11
-  }
- },
- {
-  "name": "Hotel Casa Fuster",
-  "type": "Hotel",
-  "site": "https://www.hotelcasafuster.com",
-  "final": "https://www.hotelcasafuster.com/",
-  "title": "Web oficial | Hotel Casa Fuster 5*GL | Barcelona",
-  "systems": {},
-  "careers": [
-   "https://www.hotelescenter.es/en/work-with-us/"
-  ],
-  "job_links": {
-   "https://www.hotelescenter.es/en/work-with-us/": 2
-  }
- },
- {
-  "name": "Praktik Hotels",
-  "type": "Hotel",
-  "site": "https://www.praktikhotels.com",
-  "final": "https://www.praktikhotels.com/es/",
-  "title": "Hoteles Praktik | Hoteles boutique con mucha historia",
-  "systems": {},
-  "careers": [
-   "https://www.praktikhotels.com/es/trabaja-con-nosotros/"
-  ],
-  "job_links": {
-   "https://www.praktikhotels.com/es/trabaja-con-nosotros/": 0
-  }
- },
- {
-  "name": "Casa Bonay",
-  "type": "Hotel",
-  "site": "https://www.casabonay.com",
-  "final": "https://casabonay.com/",
-  "title": "Casa Bonay – Boutique hotel in Barcelona | Official Website",
-  "systems": {
-   "infojobs": "infojobs.net/offerswidgetjs/BRaG9DeMgSpUwA1cihcKLcG5wufzQrS6"
-  },
-  "careers": [
-   "https://casabonay.com/",
-   "https://casabonay.com/jobs/"
-  ],
-  "job_links": {
-   "https://casabonay.com/": 1,
-   "https://casabonay.com/jobs/": 6
-  }
+  ]
  },
  {
   "name": "Yurbban",
   "type": "Hotel",
   "site": "https://www.yurbban.com",
-  "final": "https://www.yurbban.com/",
-  "title": "Gestión de alojamientos turísticos | Yurbban Hospitality Group",
-  "systems": {},
+  "systems": {
+   "careerspage": "yurbbanhospitalitygroup"
+  },
   "careers": [
    "https://www.careers-page.com/yurbbanhospitalitygroup",
    "https://www.yurbban.com"
-  ],
-  "job_links": {
-   "https://www.careers-page.com/yurbbanhospitalitygroup": 20,
-   "https://www.yurbban.com/": 0
-  }
- },
- {
-  "name": "Hotel Brummell",
-  "type": "Hotel",
-  "site": "https://www.hotelbrummell.com",
-  "final": "https://hotelbrummell.brummellprojects.com/",
-  "title": "Hotel Brummell · Official Web: best prices and extra love",
-  "systems": {},
-  "careers": []
- },
- {
-  "name": "Casa Camper",
-  "type": "Hotel",
-  "site": "https://www.casacamper.com",
-  "final": "https://www.casacamper.com/en/",
-  "title": "Design Boutique Hotel | 4 Star | Casa Camper Berlin & Barcelona",
-  "systems": {},
-  "careers": []
- },
- {
-  "name": "Chic & Basic",
-  "type": "Hotel",
-  "site": "https://www.chicandbasic.com",
-  "final": "https://www.chicandbasic.com/es/",
-  "title": "Hoteles boutique en el centro de Barcelona, Madrid, Oporto y Lisboa",
-  "systems": {},
-  "careers": [
-   "https://www.chicandbasic.com/es/chicbasic/trabaja-con-nosotros/"
-  ],
-  "job_links": {
-   "https://www.chicandbasic.com/es/chicbasic/trabaja-con-nosotros/": 1
-  }
+  ]
  },
  {
   "name": "Leonardo Hotels",
   "type": "Hotel",
   "site": "https://www.leonardo-hotels.com",
-  "final": "https://www.leonardo-hotels.com/",
-  "title": "Leonardo Hotels | 330+ Hotels in Europe, UK & Israel",
   "systems": {
+   "viterbit": "leonardo-hotels",
    "workday": "leonardohotels.wd103.myworkdayjobs.com/recruiting_LeonardoHotelsExternalCareers"
   },
   "careers": [
    "https://jobs.leonardo-hotels.com/jobs",
    "https://sunflowermanagement.wd502.myworkdayjobs.com/Leonardo_Hotels_Career",
    "https://careers.leonardohotels.com/"
-  ],
-  "job_links": {
-   "https://jobs.leonardo-hotels.com/jobs": 12,
-   "https://sunflowermanagement.wd502.myworkdayjobs.com/Leonardo_Hotels_Career": 0,
-   "https://careers.leonardohotels.com/careers-new": 0
-  }
+  ]
  },
  {
   "name": "Generator",
   "type": "Hotel",
   "site": "https://staygenerator.com",
-  "final": "https://staygenerator.com/",
-  "title": "Boutique Hotels and International Budget Hostels - Stay Generator",
-  "systems": {},
+  "systems": {
+   "harri": "harri.com/Generator-All-Brands"
+  },
   "careers": [
    "https://jobs.staygenerator.com/"
-  ],
-  "job_links": {
-   "https://jobs.staygenerator.com/": 3
-  }
+  ]
  },
  {
   "name": "CitizenM",
   "type": "Hotel",
   "site": "https://careers.citizenm.com",
-  "final": "https://careers.anotherstar.com/",
-  "title": "Jobs at Another Star | Another Star Careers",
-  "systems": {},
+  "systems": {
+   "pinpoint": "citizenm"
+  },
   "careers": [
    "https://careers.anotherstar.com/",
    "https://careers.anotherstar.com/?scroll_to=js-careers-jobs-block",
    "http://careers.anotherstar.com/"
-  ],
-  "job_links": {
-   "https://careers.anotherstar.com/": 1,
-   "https://careers.anotherstar.com/?scroll_to=js-careers-jobs-block": 1
-  }
- },
- {
-  "name": "Travelodge Spain",
-  "type": "Hotel",
-  "site": "https://www.travelodge.es",
-  "final": "https://www.travelodge.es/",
-  "title": "Hoteles Travelodge en España | Web Oficial",
-  "systems": {},
-  "careers": [
-   "https://www.travelodge.es/blog/travelodge-estrena-nueva-bolsa-de-empleo",
-   "https://www.travelodge.es/trabaja-con-nosotros"
-  ],
-  "job_links": {
-   "https://www.travelodge.es/blog/travelodge-estrena-nueva-bolsa-de-empleo": 1,
-   "https://www.travelodge.es/trabaja-con-nosotros": 1
-  }
- },
- {
-  "name": "B&B Hotels",
-  "type": "Hotel",
-  "site": "https://www.hotel-bb.com",
-  "error": "Blocked: the site would not show its rules for bots today (answer 403)"
+  ]
  },
  {
   "name": "Only YOU Hotels",
   "type": "Hotel",
   "site": "https://www.onlyyouhotels.com",
-  "final": "https://www.onlyyouhotels.com/",
-  "title": "Only YOU Hotels | Hoteles lifestyle en Madrid, Valencia, Málaga, Sevilla e Ibiza",
-  "systems": {},
   "careers": [
    "https://www.onlyyouhotels.com/conoce-only-you-hotels/trabaja-con-nosotros/",
    "https://www.onlyyouhotels.com/youniverse/only-you-atelier-by-eleven-people/"
   ],
-  "job_links": {
-   "https://www.onlyyouhotels.com/conoce-only-you-hotels/trabaja-con-nosotros/": 1,
-   "https://www.onlyyouhotels.com/youniverse/only-you-atelier-by-eleven-people/": 0
-  }
- },
- {
-  "name": "Dear Hotel",
-  "type": "Hotel",
-  "site": "https://www.dearhotelmadrid.com",
-  "final": "https://www.dearhotelmadrid.com/en/",
-  "title": "Dear Hotel Madrid Boutique Hotel | Official Website",
-  "systems": {},
-  "careers": []
- },
- {
-  "name": "Emperador",
-  "type": "Hotel",
-  "site": "https://www.emperadorhotel.com",
-  "final": "https://www.emperadorhotel.com/",
-  "title": "Hotel Emperador Madrid | 4* en Gran Vía con Piscina",
-  "systems": {},
-  "careers": []
- },
- {
-  "name": "Hotel Miguel Ángel",
-  "type": "Hotel",
-  "site": "https://www.hotelmiguelangel.com",
-  "final": "https://www.lopesan.com/es/",
-  "title": "Hoteles Lopesan tus vacaciones soñadas | Web Oficial",
-  "systems": {},
-  "careers": [
-   "https://www.lopesan.com/es/corporativa/empleo",
-   "https://www.lopesan.com/es/inicio"
-  ],
-  "job_links": {
-   "https://www.lopesan.com/es/corporativa/empleo": 12,
-   "https://www.lopesan.com/es/inicio": 4
-  }
- },
- {
-  "name": "Ona Hotels",
-  "type": "Hotel",
-  "site": "https://www.onahotels.com",
-  "final": "https://www.onahotels.com/es/",
-  "title": "Ona Hotels & Apartments | Hoteles y aparthoteles vacacionales",
-  "systems": {},
-  "careers": [
-   "https://www.onahotels.com/es/trabaja-con-nosotros/",
-   "https://traveler.onahotels.com/auth/realms/onahotels_agr/protocol/openid-connect/auth?response_type=code&client_id=engine&scope=openid&redirect_uri=https://reservations.onahotels.com/api/loyalty/onahotels_agr/onahotels_agr/session&property_ticker=onahotels_agr&brandTicker=onahotels_agr>mCodes=GTM-T3SQT2T7,GTM-MJSHSPZD&utm_source=web&utm_medium=loyalty&utm_campaign=WebOnatraveler",
-   "https://www.onahotels.com/es/ona-traveler/"
-  ],
-  "job_links": {
-   "https://www.onahotels.com/es/trabaja-con-nosotros/": 1,
-   "https://www.onahotels.com/es/ona-traveler/": 1
-  },
-  "errors": [
-   "https://traveler.onahotels.com/auth/realms/onahotels_agr/protocol/openid-connect/auth?response_type=code&client_id=engine&scope=openid&redirect_uri=https://reservations.onahotels.com/api/loyalty/onahotels_agr/onahotels_agr/session&property_ticker=onahotels_agr&brandTicker=onahotels_agr>mCodes=GTM-T3SQT2T7,GTM-MJSHSPZD&utm_source=web&utm_medium=loyalty&utm_campaign=WebOnatraveler: the site's rules (robots.txt) do not allow bots here"
+  "titles": [
+   "Responsable del tratamiento:"
   ]
  },
  {
   "name": "Evenia",
   "type": "Hotel",
   "site": "https://www.eveniahotels.com",
-  "final": "https://eveniahotels.com/",
-  "title": "Evenia Hotels ®  ❤️【Official WebSite】",
   "systems": {
-   "bizneo": "assets.bizneo.com"
+   "bizneo-own-domain": "yes"
   },
   "careers": [
    "https://trabajaconnosotros.eveniahotels.com/jobs_preview"
-  ],
-  "job_links": {
-   "https://trabajaconnosotros.eveniahotels.com/jobs_preview": 6
-  }
- },
- {
-  "name": "Sunotel",
-  "type": "Hotel",
-  "site": "https://www.sunotel.es",
-  "final": "https://sunotel.es/",
-  "title": "Mejores Hoteles de Playa en España 2027 | sunotel.es",
-  "systems": {},
-  "careers": [
-   "https://palmbeachbenidorm.sunotel.es/"
-  ],
-  "job_links": {
-   "https://palmbeachbenidorm.sunotel.es/": 0
-  }
- },
- {
-  "name": "Hotel Jazz NNHotels",
-  "type": "Hotel",
-  "site": "https://www.nnhotels.com",
-  "final": "https://www.nnhotels.com/es",
-  "title": "Hoteles en Barcelona - NN Hotels",
-  "systems": {},
-  "careers": [
-   "https://www.nnhotels.com/es/trabaja-con-nosotos"
-  ],
-  "job_links": {
-   "https://www.nnhotels.com/es/trabaja-con-nosotos": 0
-  }
- },
- {
-  "name": "Guitart Hotels",
-  "type": "Hotel",
-  "site": "https://www.guitarthotels.com",
-  "error": "TooManyRedirects: Exceeded 30 redirects."
+  ]
  },
  {
   "name": "Ibersol",
   "type": "Hotel",
   "site": "https://www.ibersol.es",
-  "final": "https://www.ibersol.es/es/",
-  "title": "Sitio oficial de Ibersol Group.",
   "systems": {
    "factorial": "ibersol"
   },
   "careers": [
    "https://www.ibersol.es/es/trabaja-con-nosotros/"
-  ],
-  "job_links": {
-   "https://www.ibersol.es/es/trabaja-con-nosotros/": 1
-  }
- },
- {
-  "name": "Acta Hotels",
-  "type": "Hotel",
-  "site": "https://www.actahotels.com",
-  "final": "https://www.actahotels.com/",
-  "title": "Acta Hotels | Hoteles en Barcelona, Madrid, Lisboa, Andorra y Oporto",
-  "systems": {},
-  "careers": [
-   "https://www.actahotels.com/magazine/1-matadero-madrid",
-   "https://www.actahotels.com/trabaja-con-nosotros"
-  ],
-  "job_links": {
-   "https://www.actahotels.com/magazine/1-matadero-madrid": 1,
-   "https://www.actahotels.com/trabaja-con-nosotros": 1
-  }
- },
- {
-  "name": "BCN Hotel Group Regencia Colon",
-  "type": "Hotel",
-  "site": "https://www.hotelregenciacolon.com",
-  "error": "ConnectionError: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
- },
- {
-  "name": "Hotel Granvia",
-  "type": "Hotel",
-  "site": "https://www.hotelgranvia.com",
-  "error": "ConnectTimeout: HTTPSConnectionPool(host='www.hotelgranvia.com', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPS"
- },
- {
-  "name": "Hotel Omm Grupo Tragaluz",
-  "type": "Hotel",
-  "site": "https://grupotragaluz.com",
-  "final": "https://grupotragaluz.com/",
-  "title": "Grupo Tragaluz - Restaurantes | Grupo Tragaluz",
-  "systems": {
-   "bizneo": "assets.bizneo.com"
-  },
-  "careers": [
-   "https://grupo-tragaluz.careers.ats.bizneo.cloud/jobs"
-  ],
-  "job_links": {
-   "https://grupo-tragaluz.careers.ats.bizneo.cloud/jobs": 13
-  }
- },
- {
-  "name": "Kimpton Vividora",
-  "type": "Hotel",
-  "site": "https://www.kimptonvividorahotel.com",
-  "final": "https://kimptonvividorahotel.com/es/",
-  "title": "Kimpton Vividora | Hotel de lujo en Barcelona",
-  "systems": {},
-  "careers": [
-   "https://kimptonvividorahotel.com/es/trabaja-con-nosotros/"
-  ],
-  "job_links": {
-   "https://kimptonvividorahotel.com/es/trabaja-con-nosotros/": 1
-  }
+  ]
  },
  {
   "name": "Hotusa Exe",
   "type": "Hotel",
   "site": "https://www.exehotels.com",
-  "final": "https://www.eurostarshotels.com/marcas/exe-hotels",
-  "title": "Exe Hotels – Comodidad y confianza para tu mejor estancia",
-  "systems": {},
   "careers": [
    "https://www.eurostarshotels.com/empleo"
   ],
-  "job_links": {
-   "https://www.eurostarshotels.com/empleo": 3
-  }
- },
- {
-  "name": "Mercure Selenta Group",
-  "type": "Hotel",
-  "site": "https://www.selentagroup.com",
-  "final": "https://selentagroup.com/es/",
-  "title": "Home | Selenta Group",
-  "systems": {},
-  "careers": []
- },
- {
-  "name": "Lopesan",
-  "type": "Hotel",
-  "site": "https://www.lopesan.com",
-  "final": "https://www.lopesan.com/es/",
-  "title": "Hoteles Lopesan tus vacaciones soñadas | Web Oficial",
-  "systems": {},
-  "careers": [
-   "https://www.lopesan.com/es/corporativa/empleo",
-   "https://www.lopesan.com/es/inicio"
-  ],
-  "job_links": {
-   "https://www.lopesan.com/es/corporativa/empleo": 12,
-   "https://www.lopesan.com/es/inicio": 4
-  }
- },
- {
-  "name": "RIU",
-  "type": "Hotel",
-  "site": "https://www.riu.com",
-  "final": "https://www.riu.com/en",
-  "title": "RIU Hotels & Resorts · Official Website · RIU.com",
-  "systems": {},
-  "careers": [
-   "https://www.riu.com/en/proudly-committed"
-  ],
-  "job_links": {
-   "https://www.riu.com/en/proudly-committed": 0
-  }
- },
- {
-  "name": "Hotel Montera",
-  "type": "Hotel",
-  "site": "https://www.hotelmontera.com",
-  "final": "https://www.hotelmontera.com/",
-  "title": "Hotel Montera Plaza en Los Barrios. Web Oficial.",
-  "systems": {},
-  "careers": []
+  "titles": [
+   "gestión empresarial responsable"
+  ]
  },
  {
   "name": "Hard Rock Hotels",
   "type": "Hotel",
   "site": "https://careers.hardrock.com",
-  "final": "https://careers.hardrock.com/",
-  "title": "Seminole Hard Rock Careers",
   "systems": {
    "workday": "seminolehardrock.wd503.myworkdayjobs.com/en-US/seminolehardrockcareers/userHome"
   },
@@ -1165,495 +308,111 @@
    "https://careers.hardrock.com/hot-jobs",
    "https://careers.hardrock.com/jobs",
    "https://careers.hardrock.com/serving-people-and-our-planet"
-  ],
-  "job_links": {
-   "https://careers.hardrock.com/hot-jobs": 5,
-   "https://careers.hardrock.com/jobs": 2,
-   "https://careers.hardrock.com/serving-people-and-our-planet": 1
-  }
+  ]
  },
  {
   "name": "Artiem",
   "type": "Hotel",
   "site": "https://www.artiemhotels.com",
-  "final": "https://www.artiemhotels.com/",
-  "title": "ARTIEM Hotels© Menorca-Madrid-Asturias | Freshpeople Make The Difference",
-  "systems": {},
+  "systems": {
+   "viterbit-own-domain": "yes",
+   "viterbit": "artiemhotels"
+  },
   "careers": [
    "https://jobs.artiemhotels.com",
    "https://www.artiemhotels.com/empleo.html",
    "https://artiemhotels.com/artiem-loquesomos.html"
   ],
-  "job_links": {
-   "https://jobs.artiemhotels.com/": 4,
-   "https://www.artiemhotels.com/empleo.html": 5,
-   "https://www.artiemhotels.com/artiem-loquesomos.html": 4
-  }
+  "titles": [
+   "- Maria Ángeles Andreu (Jefa Partida ARTIEM Audax) -",
+   "- Nuria Martínez Raya (Mánager F&B ARTIEM Audax) -",
+   "Jefe/a de Recepción ARTIEM Carlos"
+  ]
  },
  {
   "name": "Port Hotels",
   "type": "Hotel",
   "site": "https://www.porthotels.es",
-  "final": "https://www.porthotels.es/",
-  "title": "Port Hotels | Hoteles en Benidorm, Alicante, Dénia y Valencia",
-  "systems": {},
   "careers": [
    "https://www.porthotels.es/trabaja-con-nosotros.html",
    "https://www.porthotels.es/port-shapers.html"
   ],
-  "job_links": {
-   "https://www.porthotels.es/trabaja-con-nosotros.html": 8,
-   "https://www.porthotels.es/port-shapers.html": 8
-  }
- },
- {
-  "name": "Numa",
-  "type": "Hotel",
-  "site": "https://numastays.com",
-  "final": "https://numastays.com/",
-  "title": "Numa - Official Site | Always Best Rates",
-  "systems": {},
-  "careers": [
-   "https://numastays.com/careers",
-   "https://trip.numastays.com/auth"
-  ],
-  "errors": [
-   "https://numastays.com/careers: numastays.com refused the bot (429)",
-   "https://trip.numastays.com/auth: trip.numastays.com refused the bot (429)"
+  "titles": [
+   "2º Jefe/a de Cocina",
+   "2º Jefe/a de cocina"
   ]
- },
- {
-  "name": "Sonder",
-  "type": "Hotel",
-  "site": "https://www.sonder.com",
-  "final": "https://sonder.com/",
-  "title": "",
-  "systems": {},
-  "careers": []
- },
- {
-  "name": "limehome",
-  "type": "Hotel",
-  "site": "https://www.limehome.com",
-  "final": "https://www.limehome.com/en/",
-  "title": "Limehome | designed to stay",
-  "systems": {
-   "recruitee": "careers-analytics"
-  },
-  "careers": [
-   "https://career.limehome.de/",
-   "https://www.limehome.com/en/nl-signup/"
-  ],
-  "job_links": {
-   "https://career.limehome.de/": 0,
-   "https://www.limehome.com/en/nl-signup": 0
-  }
  },
  {
   "name": "Aspasios",
   "type": "Hotel",
   "site": "https://www.aspasios.com",
-  "final": "https://www.aspasios.com/",
-  "title": "Aspasios Official Site | Best Price Guaranteed",
   "systems": {
    "factorial": "aspasios"
   },
   "careers": [
    "https://www.aspasios.com/destination/porto"
-  ],
-  "job_links": {
-   "https://www.aspasios.com/destination/porto": 0
-  }
- },
- {
-  "name": "Be Mate",
-  "type": "Hotel",
-  "site": "https://www.bemate.com",
-  "final": "https://www.bemate.com/",
-  "title": "Apartamentos estancias medias y largas | España e Italia | Be Mate",
-  "systems": {},
-  "careers": [
-   "https://www.bemate.com/trabaja-con-nosotros/"
-  ],
-  "job_links": {
-   "https://www.bemate.com/trabaja-con-nosotros/": 1
-  }
- },
- {
-  "name": "Edyn Locke",
-  "type": "Hotel",
-  "site": "https://www.edyn.com",
-  "error": "ConnectionError: HTTPSConnectionPool(host='www.edyn.com', port=443): Max retries exceeded with url: /robots.txt (Caused by NameResolutionError(\"HTTPSConnecti"
- },
- {
-  "name": "Cosmos Hotels",
-  "type": "Hotel",
-  "site": "https://www.hotelciutatdebarcelona.com",
-  "error": "ConnectionError: HTTPSConnectionPool(host='www.hotelciutatdebarcelona.com', port=443): Max retries exceeded with url: /robots.txt (Caused by NameResolutionEr"
- },
- {
-  "name": "Smartrental",
-  "type": "Hotel",
-  "site": "https://www.smartrental.com",
-  "final": "https://www.smartrental.com/en/",
-  "title": "SmartRental, tourist apartments and hotels in Spain and Europe.",
-  "systems": {},
-  "careers": [
-   "https://www.smartrental.com/en/work-with-us/"
-  ],
-  "job_links": {
-   "https://www.smartrental.com/en/work-with-us/": 1
-  }
+  ]
  },
  {
   "name": "Líbere Hospitality",
   "type": "Hotel",
   "site": "https://www.liberehospitality.com",
-  "final": "https://www.liberehospitality.com/es",
-  "title": "LHG | Líbere Hospitality Group",
   "systems": {
-   "teamtailor": "alliron"
+   "teamtailor": "alliron",
+   "teamtailor-own-domain": "yes"
   },
   "careers": [
    "https://alliron.teamtailor.com"
-  ],
-  "job_links": {
-   "https://alliron.teamtailor.com/": 8
-  }
- },
- {
-  "name": "Sweet Inn",
-  "type": "Hotel",
-  "site": "https://www.sweetinn.com",
-  "final": "https://www.sweett.com/en",
-  "title": "Sweett - Travel that feels like home",
-  "systems": {},
-  "careers": []
- },
- {
-  "name": "Ukio",
-  "type": "Hotel",
-  "site": "https://www.stayukio.com",
-  "error": "Blocked: www.stayukio.com refused the bot (429)"
- },
- {
-  "name": "Latroupe",
-  "type": "Hotel",
-  "site": "https://latroupe.com",
-  "final": "https://www.latroupe.com/es/",
-  "title": "Hostels boutique en Europa | Latroupe",
-  "systems": {},
-  "careers": [
-   "https://www.latroupe.com/es/trabaja-con-nosotros/",
-   "https://www.latroupe.com/es/creadores-de-contenido/"
-  ],
-  "job_links": {
-   "https://www.latroupe.com/es/trabaja-con-nosotros/": 0,
-   "https://www.latroupe.com/es/creadores-de-contenido/": 0
-  }
- },
- {
-  "name": "TOC Hostels",
-  "type": "Hotel",
-  "site": "https://www.tochostels.com",
-  "final": "https://tochostels.com/",
-  "title": "Best Hostels in Spain - TOC hostel & suites",
-  "systems": {},
-  "careers": [
-   "https://tochostels.com/work-with-us/"
-  ],
-  "job_links": {
-   "https://tochostels.com/work-with-us/": 10
-  }
- },
- {
-  "name": "St Christopher's Inns",
-  "type": "Hotel",
-  "site": "https://www.st-christophers.co.uk",
-  "final": "https://www.st-christophers.co.uk/",
-  "title": "Social Hostels in Europe, Bars Downstairs | St Christopher's",
-  "systems": {},
-  "careers": [
-   "https://careers.bedsandbars.com/"
-  ],
-  "job_links": {
-   "https://careers.bedsandbars.com/": 0
-  }
- },
- {
-  "name": "Safestay",
-  "type": "Hotel",
-  "site": "https://www.safestay.com",
-  "final": "https://www.safestay.com/",
-  "title": "Safestay hostels & hotels - Find and Book Your Room Online",
-  "systems": {},
-  "careers": []
+  ]
  },
  {
   "name": "Big Mamma",
   "type": "Restaurant group",
   "site": "https://www.bigmammagroup.com",
-  "final": "https://www.bigmammagroup.com/",
-  "title": "Big Mamma · Italian Restaurants con tanto amore",
-  "systems": {},
   "careers": [
    "https://www.bigmammagroup.com/joinus"
   ],
-  "job_links": {
-   "https://www.bigmammagroup.com/joinus": 17
-  }
- },
- {
-  "name": "Grupo Dani García",
-  "type": "Restaurant group",
-  "site": "https://grupodanigarcia.com",
-  "final": "https://grupodanigarcia.com/",
-  "title": "Grupo Dani García: Tradición y Vanguardia",
-  "systems": {},
-  "careers": [
-   "https://grupodanigarcia.com/empleo/"
-  ],
-  "job_links": {
-   "https://grupodanigarcia.com/empleo/": 2
-  }
- },
- {
-  "name": "El Paraguas / Ten con Ten",
-  "type": "Restaurant group",
-  "site": "https://www.grupoparaguas.com",
-  "error": "ConnectTimeout: HTTPSConnectionPool(host='www.grupoparaguas.com', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTP"
- },
- {
-  "name": "Grupo Larrumba",
-  "type": "Restaurant group",
-  "site": "https://larrumba.com",
-  "final": "https://glhrestaurants.com/l/",
-  "title": "GLH - Singular Restaurants",
-  "systems": {},
-  "careers": [
-   "https://glhrestaurants.com/l/trabaja-con-nosotros/"
-  ],
-  "job_links": {
-   "https://glhrestaurants.com/l/trabaja-con-nosotros/": 0
-  }
+  "titles": [
+   "Filippo Executive Chef (coming soon)",
+   "Simone Sous Chef (coming soon)",
+   "Virginia Executive Chef (coming soon)"
+  ]
  },
  {
   "name": "Azotea Grupo",
   "type": "Restaurant group",
   "site": "https://azoteagrupo.com",
-  "final": "https://azoteagrupo.com/",
-  "title": "Home - Azotea Grupo",
   "systems": {
    "epreselec": "azoteagrupo"
   },
   "careers": [
    "https://azoteagrupo.com/empleo",
    "https://azoteagrupo.com/empleo/"
-  ],
-  "job_links": {
-   "https://azoteagrupo.com/empleo/": 3
-  }
- },
- {
-  "name": "Grup Andilana",
-  "type": "Restaurant group",
-  "site": "https://www.andilana.com",
-  "final": "https://andilana.com/",
-  "title": "Restaurantes para eventos y celebraciones | Andilana",
-  "systems": {},
-  "careers": [
-   "https://andilana.com/trabaja-con-nosotros/"
-  ],
-  "job_links": {
-   "https://andilana.com/trabaja-con-nosotros/": 0
-  }
- },
- {
-  "name": "Sagardi",
-  "type": "Restaurant group",
-  "site": "https://www.gruposagardi.com",
-  "final": "https://sagardigroup.com/",
-  "title": "Sagardi Group | 30 años de pasión por la gastronomía",
-  "systems": {},
-  "careers": [
-   "https://sagardigroup.com/unete-al-equipo/"
-  ],
-  "job_links": {
-   "https://sagardigroup.com/unete-al-equipo/": 1
-  }
- },
- {
-  "name": "Mosaiq / Amazónico",
-  "type": "Restaurant group",
-  "site": "https://www.amazonicorestaurant.com",
-  "final": "https://www.amazonicorestaurant.com/",
-  "title": "Welcome to Amazónico - Choose Your City",
-  "systems": {},
-  "careers": []
- },
- {
-  "name": "Grupo Cañadío",
-  "type": "Restaurant group",
-  "site": "https://www.restaurantecanadio.com",
-  "error": "Blocked: the site's rules (robots.txt) do not allow bots here"
- },
- {
-  "name": "Lalala Group",
-  "type": "Restaurant group",
-  "site": "https://lalalagroup.com",
-  "final": "https://lalalagroup.com/",
-  "title": "Lalala Group",
-  "systems": {},
-  "careers": []
- },
- {
-  "name": "Grupo Lamucca",
-  "type": "Restaurant group",
-  "site": "https://www.lamucca.es",
-  "error": "SSLError: HTTPSConnectionPool(host='www.lamucca.es', port=443): Max retries exceeded with url: /robots.txt (Caused by SSLError(SSLError(1, '[SSL: TLSV"
- },
- {
-  "name": "Grupo La Máquina",
-  "type": "Restaurant group",
-  "site": "https://www.grupolamaquina.es",
-  "error": "SSLError: HTTPSConnectionPool(host='www.grupolamaquina.es', port=443): Max retries exceeded with url: /robots.txt (Caused by SSLError(SSLError(1, '[SS"
- },
- {
-  "name": "Grupo Bulbiza",
-  "type": "Restaurant group",
-  "site": "https://www.grupobulbiza.com",
-  "error": "ConnectionError: HTTPSConnectionPool(host='www.grupobulbiza.com', port=443): Max retries exceeded with url: /robots.txt (Caused by NameResolutionError(\"HTTPS"
- },
- {
-  "name": "Grupo La Ancha",
-  "type": "Restaurant group",
-  "site": "https://www.grupolaancha.com",
-  "error": "ConnectionError: HTTPSConnectionPool(host='www.grupolaancha.com', port=443): Max retries exceeded with url: /robots.txt (Caused by NameResolutionError(\"HTTPS"
- },
- {
-  "name": "Grupo Arzábal",
-  "type": "Restaurant group",
-  "site": "https://www.arzabal.com",
-  "final": "https://arzabal.com/",
-  "title": "Inicio - Arzábal",
-  "systems": {},
-  "careers": []
- },
- {
-  "name": "Grupo Kabuki",
-  "type": "Restaurant group",
-  "site": "https://www.grupokabuki.com",
-  "final": "https://www.grupokabuki.com/",
-  "title": "Restaurante Kabuki > Madrid, Lisboa – Restaurante Kabuki",
-  "systems": {},
-  "careers": [
-   "http://www.grupokabuki.com/trabaja-con-nosotros/",
-   "https://www.grupokabuki.com/"
-  ],
-  "job_links": {
-   "http://www.grupokabuki.com/trabaja-con-nosotros/": 0,
-   "https://www.grupokabuki.com/": 0
-  }
- },
- {
-  "name": "Ricard Camarena",
-  "type": "Restaurant group",
-  "site": "https://www.ricardcamarena.com",
-  "final": "https://ricardcamarena.com/",
-  "title": "Inicio - Ricard Camarena",
-  "systems": {
-   "epreselec": "ricardcamarena"
-  },
-  "careers": [
-   "https://app.sesametime.com/jobs/EquipoRicardCamarena/all",
-   "https://jobs.sesametime.com/EquipoRicardCamarena",
-   "https://app.sesametime.com/jobs/RicardCamarenaGroup/all"
-  ],
-  "job_links": {
-   "https://app.sesametime.com/jobs/EquipoRicardCamarena/all": 0,
-   "https://app.sesametime.com/jobs/RicardCamarenaGroup/all": 0
-  },
-  "errors": [
-   "https://jobs.sesametime.com/EquipoRicardCamarena: the site would not show its rules for bots today (answer 500)"
   ]
  },
  {
   "name": "Goiko",
   "type": "Restaurant group",
   "site": "https://www.goiko.com",
-  "final": "https://www.goiko.com/es/",
-  "title": "GOIKO: Hamburguesas gourmet con chorreo por siempre",
-  "systems": {},
+  "systems": {
+   "viterbit": "goiko",
+   "viterbit-own-domain": "yes"
+  },
   "careers": [
    "https://goiko.viterbit.site/?utm_source=organic&utm_medium=webgoiko"
   ],
-  "job_links": {
-   "https://empleo.goiko.com/?utm_source=organic&utm_medium=webgoiko": 3
-  }
- },
- {
-  "name": "Honest Greens",
-  "type": "Restaurant group",
-  "site": "https://honestgreens.com",
-  "final": "https://www.honestgreens.com/",
-  "title": "",
-  "systems": {},
-  "careers": []
- },
- {
-  "name": "Vicio",
-  "type": "Restaurant group",
-  "site": "https://www.wearevicio.com",
-  "error": "ConnectionError: HTTPSConnectionPool(host='www.wearevicio.com', port=443): Max retries exceeded with url: /robots.txt (Caused by NameResolutionError(\"HTTPSCo"
- },
- {
-  "name": "Saona",
-  "type": "Restaurant group",
-  "site": "https://gruposaona.com",
-  "error": "Blocked: the site would not show its rules for bots today (answer 403)"
- },
- {
-  "name": "Alsea Vips",
-  "type": "Restaurant group",
-  "site": "https://www.alsea.net",
-  "final": "https://www.alsea.net/",
-  "title": "Alsea",
-  "systems": {},
-  "careers": [
-   "https://empleos.alsea.net/",
-   "https://www.alsea.net/inversionistas/equipo-directivo.html"
-  ],
-  "job_links": {
-   "https://empleos.alsea.net/": 4,
-   "https://www.alsea.net/inversionistas/equipo-directivo.html": 1
-  }
- },
- {
-  "name": "Grupo Vips",
-  "type": "Restaurant group",
-  "site": "https://www.vips.es",
-  "error": "Blocked: the site would not show its rules for bots today (answer 403)"
- },
- {
-  "name": "Areas",
-  "type": "Restaurant group",
-  "site": "https://www.areas.com",
-  "final": "https://areas.com/",
-  "title": "Revitalizing the travel hospitality experience | Areas - Worldwide",
-  "systems": {},
-  "careers": [
-   "https://areas.com/en/join-us"
-  ],
-  "job_links": {
-   "https://areas.com/en/join-us": 3
-  }
+  "titles": [
+   "- Lucía Piedrabuena (Gerente de Operaciones) -",
+   "- Reinaldo Vargas (Goiko Manager) -",
+   "Jefe/a de Cocina - C.C Bahia Plaza",
+   "Jefe/a de cocina - Calle de la Paz",
+   "Jefe/a de cocina - Plaza Alonso Martinez"
+  ]
  },
  {
   "name": "SSP Spain",
   "type": "Restaurant group",
   "site": "https://www.foodtravelexperts.com",
-  "final": "https://www.foodtravelexperts.com/",
-  "title": "Homepage | SSP",
   "systems": {
    "successfactors": "rmkcdn.successfactors.com"
   },
@@ -1662,1266 +421,136 @@
    "https://www.foodtravelexperts.com/careers/",
    "https://www.foodtravelexperts.com/sustainability/people/"
   ],
-  "job_links": {
-   "https://careers.foodtravelexperts.com/": 0,
-   "https://www.foodtravelexperts.com/sustainability/people/": 0
-  }
- },
- {
-  "name": "Restalia",
-  "type": "Restaurant group",
-  "site": "https://gruporestalia.com",
-  "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://gruporestalia.com/"
- },
- {
-  "name": "Tastia",
-  "type": "Restaurant group",
-  "site": "https://www.tastiagroup.com",
-  "final": "https://www.tastiagroup.com/",
-  "title": "Coming soon - Tastia Group",
-  "systems": {},
-  "careers": []
- },
- {
-  "name": "Comess",
-  "type": "Restaurant group",
-  "site": "https://www.comessgroup.com",
-  "final": "https://comessgroup.com/",
-  "title": "Líderes en franquicias de restauración | Comess Group",
-  "systems": {},
-  "careers": [
-   "https://comessgroup.com/equipo-directivo/",
-   "http://comessgroup.com/unete-a-cantina-mariachi/",
-   "http://comessgroup.com/unete-a-casa-garcia/"
-  ],
-  "job_links": {
-   "https://comessgroup.com/equipo-directivo/": 0,
-   "https://comessgroup.com/unete-a-cantina-mariachi/": 0,
-   "https://comessgroup.com/unete-a-casa-garcia/": 0
-  }
- },
- {
-  "name": "AmRest",
-  "type": "Restaurant group",
-  "site": "https://www.amrest.eu",
-  "final": "https://www.amrest.eu/en",
-  "title": "Home | AmRest",
-  "systems": {},
-  "careers": [
-   "https://careeratamrest.com/"
-  ],
-  "job_links": {
-   "https://careeratamrest.com/en": 0
-  }
- },
- {
-  "name": "Rodilla",
-  "type": "Restaurant group",
-  "site": "https://www.rodilla.es",
-  "final": "https://www.rodilla.es/",
-  "title": "Rodilla",
-  "systems": {},
-  "careers": []
- },
- {
-  "name": "La Tagliatella",
-  "type": "Restaurant group",
-  "site": "https://www.latagliatella.es",
-  "final": "https://www.latagliatella.es/",
-  "title": "La Tagliatella",
-  "systems": {},
-  "careers": []
- },
- {
-  "name": "Grupo San Telmo",
-  "type": "Restaurant group",
-  "site": "https://www.gruposantelmo.com",
-  "final": "https://gruposantelmo.com/",
-  "title": "Grupo San Telmo",
-  "systems": {},
-  "careers": [
-   "https://gruposantelmo.com/empleo/"
-  ],
-  "job_links": {
-   "https://gruposantelmo.com/empleo/": 2
-  }
- },
- {
-  "name": "Parking Pizza",
-  "type": "Restaurant group",
-  "site": "https://www.parkingpizza.com",
-  "final": "https://www.parkingpizza.com/",
-  "title": "ES EL SITIO. ES LA PIZZA. | Parking Pizza",
-  "systems": {},
-  "careers": [
-   "https://www.parkingpizza.com/trabaja-con-nosotros/"
-  ],
-  "job_links": {
-   "https://www.parkingpizza.com/trabaja-con-nosotros/": 0
-  }
- },
- {
-  "name": "Grupo Iglesias",
-  "type": "Restaurant group",
-  "site": "https://www.cruixent.com",
-  "error": "ConnectionError: HTTPSConnectionPool(host='www.cruixent.com', port=443): Max retries exceeded with url: /robots.txt (Caused by NameResolutionError(\"HTTPSConn"
- },
- {
-  "name": "elBarri",
-  "type": "Restaurant group",
-  "site": "https://elbarriadria.com",
-  "final": "https://mejorescasinosperu.com/",
-  "title": "Explora los Mejores Casinos Online en Perú",
-  "systems": {},
-  "careers": []
- },
- {
-  "name": "Casa Dani",
-  "type": "Restaurant group",
-  "site": "https://casadani.es",
-  "final": "https://www.casadani.es/",
-  "title": "Casa Dani | Mercado de la Paz | Madrid",
-  "systems": {},
-  "careers": [
-   "https://www.casadani.es/trabaja-con-nosotros"
-  ],
-  "job_links": {
-   "https://www.casadani.es/trabaja-con-nosotros": 0
-  }
- },
- {
-  "name": "Grupo Triton",
-  "type": "Restaurant group",
-  "site": "https://www.grupotriton.com",
-  "error": "ConnectTimeout: HTTPSConnectionPool(host='www.grupotriton.com', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSC"
- },
- {
-  "name": "Grupo Oter",
-  "type": "Restaurant group",
-  "site": "https://www.grupo-oter.com",
-  "error": "ConnectionError: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
- },
- {
-  "name": "Mallorca",
-  "type": "Restaurant group",
-  "site": "https://www.pasteleria-mallorca.com",
-  "final": "https://www.pasteleria-mallorca.com/",
-  "title": "Pastelería Mallorca Obrador Artesano Desde 1931",
-  "systems": {},
-  "careers": [
-   "https://www.pasteleria-mallorca.com/signup-newsletters"
-  ],
-  "job_links": {
-   "https://www.pasteleria-mallorca.com/signup-newsletters": 0
-  }
- },
- {
-  "name": "Cappuccino Grand Café",
-  "type": "Restaurant group",
-  "site": "https://www.grupocappuccino.com",
-  "final": "https://www.cappuccino.com",
-  "title": "GRUPO CAPPUCCINO | Cappuccino Grand Café - Hotel Cappuccino - Tahini Sushi Bar & Restauran",
-  "systems": {},
-  "careers": [
-   "https://www.cappuccino.com/en/careers",
-   "https://www.cappuccino.com/en/careers-v2"
-  ],
-  "job_links": {
-   "https://www.cappuccinograndcafe.es/en/jobs": 1
-  }
- },
- {
-  "name": "Tragabuches",
-  "type": "Restaurant group",
-  "site": "https://www.restaurantetragabuches.com",
-  "error": "ConnectionError: HTTPSConnectionPool(host='www.restaurantetragabuches.com', port=443): Max retries exceeded with url: /robots.txt (Caused by NameResolutionEr"
- },
- {
-  "name": "Botín",
-  "type": "Restaurant group",
-  "site": "https://www.botin.es",
-  "final": "https://botin.es/",
-  "title": "Restaurante Botín. El más antiguo del mundo. 300 Aniversario - Restaurante Botín | Cochini",
-  "systems": {},
-  "careers": []
- },
- {
-  "name": "Brunch & Cake",
-  "type": "Restaurant group",
-  "site": "https://www.brunchandcake.com",
-  "final": "https://brunchandcake.com/",
-  "title": "Home - Brunch & Cake",
-  "systems": {},
-  "careers": [
-   "https://brunchandcake.com/careers/"
-  ],
-  "job_links": {
-   "https://brunchandcake.com/careers/": 0
-  }
- },
- {
-  "name": "El Nacional Barcelona",
-  "type": "Restaurant group",
-  "site": "https://www.elnacionalbcn.com",
-  "final": "https://www.elnacionalbcn.com/",
-  "title": "403 Forbidden",
-  "systems": {},
-  "careers": [
-   "https://www.elnacionalbcn.com/ofertas-trabajo/"
-  ],
-  "job_links": {
-   "https://www.elnacionalbcn.com/ofertas-trabajo/": 7
-  }
- },
- {
-  "name": "Boca Grande",
-  "type": "Restaurant group",
-  "site": "https://www.bocagrande.cat",
-  "final": "https://www.bocagrande.cat/",
-  "title": "Boca Grande",
-  "systems": {},
-  "careers": [
-   "https://www.bocagrande.cat/contact"
-  ],
-  "job_links": {
-   "https://www.bocagrande.cat/contact": 0
-  }
+  "titles": [
+   "Cookie Consent Manager",
+   "Patty Wong, Head of People, SSP Asia Pacific"
+  ]
  },
  {
   "name": "Grupo 7 Portes",
   "type": "Restaurant group",
   "site": "https://7portes.com",
-  "final": "https://7portes.com/es/",
-  "title": "Home | Restaurant 7 Portes",
   "systems": {
    "infojobs": "infojobs.net/offerswidgetjs/R7pBFCbQbcthi2qFSVgPUvwwYgISYQaB"
   },
   "careers": [
    "https://7portes.com/es/restaurante-7-portes-trabaja-con-nosotros/"
-  ],
-  "job_links": {
-   "https://7portes.com/es/restaurante-7-portes-trabaja-con-nosotros/": 0
-  }
+  ]
  },
  {
   "name": "Zuma",
   "type": "Restaurant group",
   "site": "https://zumarestaurant.com",
-  "final": "https://www.zumarestaurant.com/en",
-  "title": "contemporary Japanese cuisine in Europe, Asia, Middle East & North America | Zuma",
-  "systems": {},
+  "systems": {
+   "harri": "harri.com/9b941146-f5f8-4dab-abb5-934b97c3f683"
+  },
   "careers": [
    "https://zumarestaurant.com/en",
    "https://harri.com/Zuma-186",
    "https://www.zumarestaurant.com/en/the-list"
-  ],
-  "job_links": {
-   "https://www.zumarestaurant.com/en": 0,
-   "https://harri.com/Zuma-186": 0,
-   "https://www.zumarestaurant.com/en/the-list": 0
-  }
- },
- {
-  "name": "COYA",
-  "type": "Restaurant group",
-  "site": "https://www.coyarestaurant.com",
-  "final": "https://coyarestaurant.com/",
-  "title": "COYA Restaurant | Peruvian Fusion Delights | City of London",
-  "systems": {},
-  "careers": [
-   "https://coyarestaurant.com/london/en/careers"
-  ],
-  "job_links": {
-   "https://coyarestaurant.com/london/en/careers": 0
-  }
- },
- {
-  "name": "Nusr-Et",
-  "type": "Restaurant group",
-  "site": "https://www.nusr-et.com.tr",
-  "final": "https://www.nusr-et.com.tr/tr",
-  "title": "Nusr-Et | Resmi Web Sitesi | İkonik Saltbae Deneyimi",
-  "systems": {},
-  "careers": []
+  ]
  },
  {
   "name": "Hakkasan Tao Group",
   "type": "Restaurant group",
   "site": "https://taogroup.com",
-  "final": "https://taogroup.com/",
-  "title": "Tao Group Hospitality | Restaurants, Nightlife, Daylife & Special Events",
   "systems": {
    "oracle": "fa-euyb-saasfaprod1.fa.ocs.oraclecloud.com"
   },
   "careers": [
    "https://taogroup.com/careers/",
    "https://taogroup.com/rewards/"
-  ],
-  "job_links": {
-   "https://taogroup.com/careers/": 0,
-   "https://taogroup.com/rewards/": 0
-  }
+  ]
  },
  {
   "name": "Hard Rock Cafe",
   "type": "Restaurant group",
   "site": "https://www.hardrockcafe.com",
-  "final": "https://cafe.hardrock.com/",
-  "title": "Hard Rock Cafe | Local Delivery and Pickup at our Music Themed Restaurants Around The Worl",
   "systems": {
    "workday": "seminolehardrock.wd503.myworkdayjobs.com/en-US/seminolehardrockcareers/userHome"
   },
   "careers": [
    "https://www.gotoworkhappy.com/"
-  ],
-  "job_links": {
-   "https://careers.hardrock.com": 2
-  }
+  ]
  },
  {
   "name": "Five Guys Spain",
   "type": "Restaurant group",
   "site": "https://www.fiveguys.es",
-  "final": "https://www.fiveguys.es/",
-  "title": "Five Guys | Burgers, patatas y batidos hechos al momento",
   "systems": {
+   "teamtailor-own-domain": "yes",
    "teamtailor": "fiveguys-1713953085"
   },
   "careers": [
    "https://careers.fiveguys.com/us/en",
    "https://empleo.fiveguys.es/",
    "https://www.fiveguys.es/sobre-nuestro-equipo/"
-  ],
-  "job_links": {
-   "https://careers.fiveguys.com/us/en": 0,
-   "https://empleo.fiveguys.es/": 19,
-   "https://www.fiveguys.es/sobre-nuestro-equipo/": 1
-  }
- },
- {
-  "name": "Starbucks Spain",
-  "type": "Restaurant group",
-  "site": "https://www.starbucks.es",
-  "final": "https://www.starbucks.es/",
-  "title": "Homepage | Starbucks",
-  "systems": {},
-  "careers": [
-   "https://starbuckspartners.es/trabajar-starbucks",
-   "https://www.starbucks.es/account/create"
-  ],
-  "errors": [
-   "https://starbuckspartners.es/trabajar-starbucks: the site would not show its rules for bots today (answer 403)"
-  ],
-  "job_links": {
-   "https://www.starbucks.es/account/create": 0
-  }
- },
- {
-  "name": "TGB",
-  "type": "Restaurant group",
-  "site": "https://www.thegoodburger.com",
-  "final": "https://thegoodburger.com/es",
-  "title": "The Good Burger - Grupo Restalia",
-  "systems": {},
-  "careers": []
- },
- {
-  "name": "Udon",
-  "type": "Restaurant group",
-  "site": "https://www.udon.com",
-  "error": "Blocked: the site would not show its rules for bots today (answer 403)"
- },
- {
-  "name": "Blu Bar / Costa Este",
-  "type": "Restaurant group",
-  "site": "https://www.grupocostaeste.com",
-  "final": "https://grupocostaeste.com/",
-  "title": "Web oficial de Costa Este",
-  "systems": {},
-  "careers": [
-   "https://grupocostaeste.com/trabaja-con-nosotros/"
-  ],
-  "job_links": {
-   "https://grupocostaeste.com/trabaja-con-nosotros/": 4
-  }
+  ]
  },
  {
   "name": "Lateral",
   "type": "Restaurant group",
   "site": "https://www.lateral.com",
-  "final": "https://www.lateral.com/",
-  "title": "LATERAL Restaurants - LATERAL",
-  "systems": {},
+  "systems": {
+   "viterbit-own-domain": "yes"
+  },
   "careers": [
    "https://unete-al-equipo.lateral.com/",
    "https://www.lateral.com/SomosLTL",
    "https://www.lateral.com/experiencias/abiertos-al-talento-joven"
   ],
-  "job_links": {
-   "https://unete-al-equipo.lateral.com/": 2,
-   "https://www.lateral.com/SomosLTL": 0,
-   "https://www.lateral.com/experiencias/abiertos-al-talento-joven": 0
-  }
- },
- {
-  "name": "Pizza Móvil Grupo Zena",
-  "type": "Restaurant group",
-  "site": "https://www.grupozena.es",
-  "error": "ConnectionError: HTTPSConnectionPool(host='www.grupozena.es', port=443): Max retries exceeded with url: /robots.txt (Caused by NameResolutionError(\"HTTPSConn"
- },
- {
-  "name": "Isabella's",
-  "type": "Restaurant group",
-  "site": "https://www.isabellas.es",
-  "error": "ConnectionError: HTTPSConnectionPool(host='www.isabellas.es', port=443): Max retries exceeded with url: /robots.txt (Caused by NameResolutionError(\"HTTPSConn"
- },
- {
-  "name": "Flax & Kale",
-  "type": "Restaurant group",
-  "site": "https://www.teresacarles.com",
-  "final": "https://teresacarles.com/",
-  "title": "Teresa Carles - Cuina Vegetariana des de 1979",
-  "systems": {
-   "factorial": "teresacarlesflaxandkale"
-  },
-  "careers": [
-   "https://teresacarlesflaxandkale.factorial.es/"
-  ],
-  "job_links": {
-   "https://teresacarlesflaxandkale.factorial.es/": 10
-  }
- },
- {
-  "name": "Tapas 24",
-  "type": "Restaurant group",
-  "site": "https://www.carlesabellan.com",
-  "error": "SSLError: HTTPSConnectionPool(host='www.carlesabellan.com', port=443): Max retries exceeded with url: /robots.txt (Caused by SSLError(SSLCertVerificat"
- },
- {
-  "name": "Sushita",
-  "type": "Restaurant group",
-  "site": "https://www.sushita.com",
-  "error": "Blocked: the site would not show its rules for bots today (answer 500)"
- },
- {
-  "name": "Disfrutar",
-  "type": "Fine dining or Michelin (to confirm)",
-  "site": "https://www.disfrutarbarcelona.com",
-  "final": "https://www.disfrutarbarcelona.com/",
-  "title": "DISFRUTAR",
-  "systems": {},
-  "careers": [
-   "https://www.disfrutarbarcelona.com/job-board"
-  ],
-  "job_links": {
-   "https://www.disfrutarbarcelona.com/job-board": 1
-  }
- },
- {
-  "name": "Lasarte",
-  "type": "Fine dining or Michelin (to confirm)",
-  "site": "https://www.restaurantlasarte.com",
-  "final": "https://www.restaurantlasarte.com/es",
-  "title": "Restaurante Lasarte 3 estrellas michelin en Barcelona",
-  "systems": {},
-  "careers": [
-   "https://www.monumenthotel.com/es/job-board/",
-   "https://www.restaurantlasarte.com/es/equipo"
-  ],
-  "job_links": {
-   "https://www.monumenthotel.com/es/job-board/": 11,
-   "https://www.restaurantlasarte.com/es/equipo": 1
-  }
- },
- {
-  "name": "Cocina Hermanos Torres",
-  "type": "Fine dining or Michelin (to confirm)",
-  "site": "https://cocinahermanostorres.com",
-  "final": "https://cocinahermanostorres.com/es/",
-  "title": "Cocina Hermanos Torres | 3* Michelin",
-  "systems": {},
-  "careers": []
- },
- {
-  "name": "Enigma",
-  "type": "Fine dining or Michelin (to confirm)",
-  "site": "https://elbarriadria.com/restaurant/enigma",
-  "error": "HTTPError: 404 Client Error: Not Found for url: https://mejorescasinosperu.com/restaurant/enigma"
- },
- {
-  "name": "Moments",
-  "type": "Fine dining or Michelin (to confirm)",
-  "site": "https://www.mandarinoriental.com",
-  "final": "https://www.mandarinoriental.com/en",
-  "title": "Luxury 5-Star Hotels & Resorts | Mandarin Oriental",
-  "systems": {},
-  "careers": [
-   "https://careers.mandarinoriental.com/",
-   "https://www.mandarinoriental.com/en/fans-of-mo/benefits-enrolment",
-   "https://www.mandarinoriental.com/en/fans-of-mo/login"
-  ],
-  "errors": [
-   "https://careers.mandarinoriental.com/: the site would not show its rules for bots today (answer 403)"
-  ],
-  "job_links": {
-   "https://www.mandarinoriental.com/en/fans-of-mo/benefits-enrolment": 0,
-   "https://www.mandarinoriental.com/en/fans-of-mo/login": 0
-  }
- },
- {
-  "name": "Cinc Sentits",
-  "type": "Fine dining or Michelin (to confirm)",
-  "site": "https://www.cincsentits.com",
-  "final": "https://cincsentits.com/",
-  "title": "Home - Cinc Sentits",
-  "systems": {},
-  "careers": [
-   "https://cincsentits.com/trabajar/"
-  ],
-  "job_links": {
-   "https://cincsentits.com/trabajar/": 0
-  }
- },
- {
-  "name": "DiverXO",
-  "type": "Fine dining or Michelin (to confirm)",
-  "site": "https://diverxo.com",
-  "final": "https://diverxo.com/es",
-  "title": "DiverXO",
-  "systems": {
-   "bizneo": "assets.bizneo.com"
-  },
-  "careers": [
-   "https://diverxo.jobsxo.com/jobs"
-  ],
-  "job_links": {
-   "https://diverxo.jobsxo.com/jobs": 2
-  }
- },
- {
-  "name": "Coque",
-  "type": "Fine dining or Michelin (to confirm)",
-  "site": "https://www.restaurantecoque.com",
-  "final": "https://www.restaurantecoque.com/",
-  "title": "Coque Madrid â Restaurante 2 Estrellas Michelin | Mario Sandoval",
-  "systems": {},
-  "careers": [
-   "https://ideavia.com/"
-  ],
-  "job_links": {
-   "https://ideavia.com/": 0
-  }
- },
- {
-  "name": "Smoked Room",
-  "type": "Fine dining or Michelin (to confirm)",
-  "site": "https://www.smokedroom.com",
-  "final": "https://www.smokedroom.com/",
-  "title": "",
-  "systems": {},
-  "careers": []
- },
- {
-  "name": "DSTAgE",
-  "type": "Fine dining or Michelin (to confirm)",
-  "site": "https://dstageconcept.com",
-  "error": "SSLError: HTTPSConnectionPool(host='dstageconcept.com', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECT"
- },
- {
-  "name": "Ramón Freixa",
-  "type": "Fine dining or Michelin (to confirm)",
-  "site": "https://www.ramonfreixamadrid.com",
-  "final": "https://www.ramonfreixamadrid.com/",
-  "title": "RamÃ³n Freixa Madrid",
-  "systems": {},
-  "careers": []
- },
- {
-  "name": "Santceloni",
-  "type": "Fine dining or Michelin (to confirm)",
-  "site": "https://www.restaurantesantceloni.com",
-  "error": "ConnectTimeout: HTTPSConnectionPool(host='www.restaurantesantceloni.com', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutErr"
- },
- {
-  "name": "Saddle",
-  "type": "Fine dining or Michelin (to confirm)",
-  "site": "https://saddle-madrid.com",
-  "final": "https://saddle-madrid.com/",
-  "title": "Saddle Madrid - Restaurante - Saddle Madrid",
-  "systems": {},
-  "careers": [
-   "https://saddle-madrid.com/trabaja-con-nosotros/"
-  ],
-  "job_links": {
-   "https://saddle-madrid.com/trabaja-con-nosotros/": 1
-  }
- },
- {
-  "name": "Zalacaín",
-  "type": "Fine dining or Michelin (to confirm)",
-  "site": "https://www.restaurantezalacain.com",
-  "error": "ConnectTimeout: HTTPSConnectionPool(host='www.restaurantezalacain.com', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError"
- },
- {
-  "name": "Horcher",
-  "type": "Fine dining or Michelin (to confirm)",
-  "site": "https://www.restaurantehorcher.com",
-  "error": "Blocked: the site would not show its rules for bots today (answer 403)"
- },
- {
-  "name": "Alkimia",
-  "type": "Fine dining or Michelin (to confirm)",
-  "site": "https://www.alkimia.cat",
-  "final": "https://alkimia.cat/",
-  "title": "Alkimia - Restaurant",
-  "systems": {},
-  "careers": [
-   "https://alkimia.cat/treballa-amb-nosaltres",
-   "https://alkimia.cat/treballa-amb-nosaltres/"
-  ],
-  "job_links": {
-   "https://alkimia.cat/treballa-amb-nosaltres/": 0
-  }
- },
- {
-  "name": "Via Veneto",
-  "type": "Fine dining or Michelin (to confirm)",
-  "site": "https://www.viavenetobarcelona.com",
-  "final": "https://www.viavenetobarcelona.com/",
-  "title": "Restaurante Via Veneto - Barcelona",
-  "systems": {},
-  "careers": [
-   "https://www.viavenetobarcelona.com/trabaja-con-nosotros"
-  ],
-  "job_links": {
-   "https://www.viavenetobarcelona.com/trabaja-con-nosotros": 0
-  }
- },
- {
-  "name": "Hofmann",
-  "type": "Fine dining or Michelin (to confirm)",
-  "site": "https://www.hofmann-bcn.com",
-  "final": "https://www.hofmann-bcn.com/",
-  "title": "Escuela De Cocina Y Restauración Hofmann Barcelona",
-  "systems": {},
-  "careers": []
- },
- {
-  "name": "Estimar",
-  "type": "Fine dining or Michelin (to confirm)",
-  "site": "https://restaurante-estimar.com/trabaja-con-nosotros/",
-  "final": "https://restaurante-estimar.com/trabaja-con-nosotros/",
-  "title": "Trabaja con nosotros - Restaurante Estimar",
-  "systems": {},
-  "careers": [
-   "https://restaurante-estimar.com/ca/treballa-amb-nosaltres/",
-   "https://restaurante-estimar.com/en/join-our-team/",
-   "https://restaurante-estimar.com/trabaja-con-nosotros/"
-  ],
-  "job_links": {
-   "https://restaurante-estimar.com/ca/treballa-amb-nosaltres/": 0,
-   "https://restaurante-estimar.com/en/join-our-team/": 0,
-   "https://restaurante-estimar.com/trabaja-con-nosotros/": 0
-  }
+  "titles": [
+   "Jefe/a de Cocina - Lateral Madrid",
+   "SEGUNDO/A ENCARGADO/A DE SALA - LATERAL CÉSAR AUGUSTO",
+   "SEGUNDO/A ENCARGADO/A DE SALA - MADRID CENTRO",
+   "Segundo/a de Cocina - Lateral Madrid",
+   "Tercer/a Encargado/a Sala - Lateral Fleming",
+   "🤵 Gerente de Restaurante - Lateral Madrid",
+   "🤵3º Encargado/a sala - Lateral Fuencarral"
+  ]
  },
  {
   "name": "Quique Dacosta",
   "type": "Fine dining or Michelin (to confirm)",
   "site": "https://www.quiquedacosta.es",
-  "final": "https://quiquedacosta.es/",
-  "title": "Quique Dacosta Restaurante Dénia",
-  "systems": {},
   "careers": [
    "https://quiquedacosta.es/unete/"
   ],
-  "jsonld": "https://quiquedacosta.es/unete/",
-  "job_links": {
-   "https://quiquedacosta.es/unete/": 8
-  }
- },
- {
-  "name": "Dos Palillos",
-  "type": "Fine dining or Michelin (to confirm)",
-  "site": "https://dospalillos.com",
-  "final": "https://www.dospalillos.com/",
-  "title": "dos palillos",
-  "systems": {},
-  "careers": [
-   "https://www.dospalillos.com/equipo/"
-  ],
-  "job_links": {
-   "https://www.dospalillos.com/equipo/": 0
-  }
- },
- {
-  "name": "Mont Bar",
-  "type": "Fine dining or Michelin (to confirm)",
-  "site": "https://www.montbar.com",
-  "final": "https://montbar.com/",
-  "title": "Montbar",
-  "systems": {},
-  "careers": [
-   "https://montbar.com/trabaja-con-nosotros/"
-  ],
-  "job_links": {
-   "https://montbar.com/trabaja-con-nosotros/": 0
-  }
- },
- {
-  "name": "Koy Shunka",
-  "type": "Fine dining or Michelin (to confirm)",
-  "site": "https://www.koyshunka.com",
-  "error": "SSLError: HTTPSConnectionPool(host='www.koyshunka.com', port=443): Max retries exceeded with url: /robots.txt (Caused by SSLError(SSLError(1, '[SSL: S"
- },
- {
-  "name": "Clos Madrid",
-  "type": "Fine dining or Michelin (to confirm)",
-  "site": "https://restauranteclosmadrid.es",
-  "error": "Blocked: the site would not show its rules for bots today (answer 405)"
- },
- {
-  "name": "Gaytán",
-  "type": "Fine dining or Michelin (to confirm)",
-  "site": "https://chefjaviaranda.com",
-  "error": "ConnectionError: HTTPSConnectionPool(host='chefjaviaranda.com', port=443): Max retries exceeded with url: /robots.txt (Caused by NameResolutionError(\"HTTPSCo"
- },
- {
-  "name": "Paco Roncero",
-  "type": "Fine dining or Michelin (to confirm)",
-  "site": "https://pacoroncero.com",
-  "error": "Blocked: the site's rules (robots.txt) do not allow bots here"
- },
- {
-  "name": "Pacha Group",
-  "type": "Bar, club or members' club",
-  "site": "https://pachagroup.com",
-  "final": "https://pachagroup.com/",
-  "title": "",
-  "systems": {},
-  "careers": []
- },
- {
-  "name": "Opium Costa Este",
-  "type": "Bar, club or members' club",
-  "site": "https://www.opiumbarcelona.com",
-  "final": "https://opiumbarcelona.com/",
-  "title": "Opium Barcelona - Nights are better at Opium",
-  "systems": {},
-  "careers": [
-   "https://opiumbarcelona.com/trabaja-con-nosotros/"
-  ],
-  "job_links": {
-   "https://opiumbarcelona.com/trabaja-con-nosotros/": 0
-  }
- },
- {
-  "name": "Shôko",
-  "type": "Bar, club or members' club",
-  "site": "https://www.shoko.biz",
-  "final": "https://shoko.biz/",
-  "title": "Shôko Barcelona",
-  "systems": {},
-  "careers": []
- },
- {
-  "name": "CDLC",
-  "type": "Bar, club or members' club",
-  "site": "https://www.cdlcbarcelona.com",
-  "final": "https://cdlcbarcelona.com/",
-  "title": "Carpe Diem Lounge Club Barcelona | CDLC Barcelona",
-  "systems": {},
-  "careers": []
- },
- {
-  "name": "Sutton",
-  "type": "Bar, club or members' club",
-  "site": "https://www.suttonbarcelona.com",
-  "final": "https://suttonbarcelona.com/",
-  "title": "Sutton Barcelona | Club Exclusivo | 11º Mejor Club Del Mundo",
-  "systems": {},
-  "careers": []
- },
- {
-  "name": "Paradiso",
-  "type": "Bar, club or members' club",
-  "site": "https://paradiso.cat",
-  "final": "https://paradiso.cat/",
-  "title": "Home - Paradiso",
-  "systems": {},
-  "careers": [
-   "https://paradiso.cat/trabaja-con-nosotros/"
-  ],
-  "job_links": {
-   "https://paradiso.cat/trabaja-con-nosotros/": 0
-  }
- },
- {
-  "name": "Sips",
-  "type": "Bar, club or members' club",
-  "site": "https://sips.barcelona",
-  "final": "https://sips.barcelona/",
-  "title": "home_eng - Sips Barcelona",
-  "systems": {},
-  "careers": []
- },
- {
-  "name": "Salmon Guru",
-  "type": "Bar, club or members' club",
-  "site": "https://www.salmonguru.es",
-  "final": "https://salmonguru.es/",
-  "title": "SALMON GURU - ACONTRACORRIENTE - Coctelería en Madrid",
-  "systems": {},
-  "careers": [
-   "https://salmonguru.es/"
-  ],
-  "job_links": {
-   "https://salmonguru.es/": 0
-  }
- },
- {
-  "name": "Club Matador",
-  "type": "Bar, club or members' club",
-  "site": "https://clubmatador.com",
-  "final": "https://clubmatador.com/",
-  "title": "Club Matador: ideas y cultura para fotógrafos, escritores y artistas",
-  "systems": {},
-  "careers": []
- },
- {
-  "name": "Casino de Madrid",
-  "type": "Bar, club or members' club",
-  "site": "https://www.casinodemadrid.es",
-  "final": "https://www.casinodemadrid.es/",
-  "title": "Casino de Madrid Socios",
-  "systems": {},
-  "careers": []
- },
- {
-  "name": "Círculo Ecuestre",
-  "type": "Bar, club or members' club",
-  "site": "https://www.circuloecuestre.es",
-  "final": "https://www.circuloecuestre.es/",
-  "title": "Círculo Ecuestre, el Club de Barcelona",
-  "systems": {},
-  "careers": [
-   "https://www.circuloecuestre.es/el-equipo"
-  ],
-  "job_links": {
-   "https://www.circuloecuestre.es/el-equipo": 0
-  }
- },
- {
-  "name": "Casino Barcelona",
-  "type": "Bar, club or members' club",
-  "site": "https://www.casinobarcelona.es",
-  "error": "Blocked: the site would not show its rules for bots today (answer 403)"
+  "jsonld": "https://quiquedacosta.es/unete/"
  },
  {
   "name": "Casino Gran Via Madrid",
   "type": "Bar, club or members' club",
   "site": "https://www.casinogranvia.com",
-  "final": "https://www.casinogranvia.com/",
-  "title": "Casino Gran Vía Madrid | El mejor casino en Madrid",
-  "systems": {},
   "careers": [
    "https://www.casinogranvia.com/trabaja-con-nosotros/"
   ],
-  "job_links": {
-   "https://www.casinogranvia.com/trabaja-con-nosotros/": 0
-  }
- },
- {
-  "name": "Teatro Barceló",
-  "type": "Bar, club or members' club",
-  "site": "https://www.teatrobarcelo.com",
-  "final": "https://www.teatrobarcelo.com/",
-  "title": "Teatro Barceló · The Place To be",
-  "systems": {},
-  "careers": []
- },
- {
-  "name": "Kapital",
-  "type": "Bar, club or members' club",
-  "site": "https://teatrokapital.com",
-  "final": "https://teatrokapital.com/",
-  "title": "Home - Teatro Kapital",
-  "systems": {},
-  "careers": [
-   "https://socioskapital.com/registro.html"
-  ],
-  "job_links": {
-   "https://socioskapital.com/": 0
-  }
- },
- {
-  "name": "Real Club de Polo",
-  "type": "Bar, club or members' club",
-  "site": "https://www.rcpolo.com",
-  "final": "https://rcpolo.com/",
-  "title": "Real Club de Polo de Barcelona",
-  "systems": {},
-  "careers": [
-   "https://www.app.rcpolo.com/careers",
-   "https://padelfederacion.es/Camp_Equipos.asp?IdTorneo=19309"
-  ],
-  "job_links": {
-   "https://www.app.rcpolo.com/careers/": 0,
-   "https://padelfederacion.es/Camp_Equipos.asp?IdTorneo=19309": 0
-  }
- },
- {
-  "name": "Real Club de Tenis Barcelona",
-  "type": "Bar, club or members' club",
-  "site": "https://www.rctb1899.es",
-  "final": "https://www.rctb1899.es/",
-  "title": "Reial Club de Tennis Barcelona 1899",
-  "systems": {},
-  "careers": [
-   "https://www.rctb1899.es/ca/treballa-amb-nosaltres",
-   "https://www.rctb1899.es/es/trabaja-con-nosotros"
-  ],
-  "job_links": {
-   "https://www.rctb1899.es/ca/treballa-amb-nosaltres": 0,
-   "https://www.rctb1899.es/es/trabaja-con-nosotros": 0
-  }
- },
- {
-  "name": "One Ocean Club",
-  "type": "Bar, club or members' club",
-  "site": "https://www.oneoceanclub.com",
-  "error": "ConnectionError: HTTPSConnectionPool(host='www.oneoceanclub.com', port=443): Max retries exceeded with url: /robots.txt (Caused by NameResolutionError(\"HTTPS"
- },
- {
-  "name": "DiR",
-  "type": "Bar, club or members' club",
-  "site": "https://www.dir.cat",
-  "final": "https://www.dir.cat/ca",
-  "title": "Gimnasos DIR: Fitness, salut i benestar a Barcelona",
-  "systems": {},
-  "careers": [
-   "https://www.dir.cat/ca/treball"
-  ],
-  "job_links": {
-   "https://www.dir.cat/ca/treball": 1
-  }
- },
- {
-  "name": "Aire Ancient Baths",
-  "type": "Bar, club or members' club",
-  "site": "https://beaire.com",
-  "error": "Blocked: the site would not show its rules for bots today (answer 403)"
- },
- {
-  "name": "Metropolitan",
-  "type": "Bar, club or members' club",
-  "site": "https://clubmetropolitan.com",
-  "final": "https://clubmetropolitan.com/",
-  "title": "Club Metropolitan",
-  "systems": {},
-  "careers": [
-   "https://jobs.clubmetropolitan.com/",
-   "https://clubmetropolitan.com/a-way-of-life/",
-   "https://clubmetropolitan.com/alta/"
-  ],
-  "job_links": {
-   "https://jobs.clubmetropolitan.com/": 36,
-   "https://clubmetropolitan.com/a-way-of-life/": 1,
-   "https://clubmetropolitan.com/alta/": 1
-  }
+  "titles": [
+   "Juego responsable"
+  ]
  },
  {
   "name": "Holmes Place",
   "type": "Bar, club or members' club",
   "site": "https://www.holmesplace.com",
-  "final": "https://www.holmesplace.com/en/en",
-  "title": "Holmes Place | Premium Fitness Clubs | Gym",
-  "systems": {},
   "careers": [
    "https://www.holmesplace.com/en/en/blog/our-people/our-people-dionysis-karapanos-club-manager-holmes-place-glyfada",
    "https://www.holmesplace.com/en/en/our-people",
    "https://www.holmesplace.com/en/en/"
   ],
-  "job_links": {
-   "https://www.holmesplace.com/en/en/blog/our-people/our-people-dionysis-karapanos-club-manager-holmes-place-glyfada": 0,
-   "https://www.holmesplace.com/en/en/our-people": 0,
-   "https://www.holmesplace.com/en/en/": 0
-  }
- },
- {
-  "name": "Caprichos de Meneghina / Mamá Campo",
-  "type": "Bar, club or members' club",
-  "site": "https://www.mamacampo.es",
-  "error": "Blocked: the site would not show its rules for bots today (answer 403)"
- },
- {
-  "name": "Pez Vela Tragaluz",
-  "type": "Bar, club or members' club",
-  "site": "https://grupotragaluz.com/restaurante/pez-vela",
-  "final": "https://grupotragaluz.com/restaurantes/pez-vela/",
-  "title": "Restaurante Pez Vela Barcelona | Grupo Tragaluz",
-  "systems": {
-   "bizneo": "assets.bizneo.com"
-  },
-  "careers": [
-   "https://grupo-tragaluz.careers.ats.bizneo.cloud/jobs"
-  ],
-  "job_links": {
-   "https://grupo-tragaluz.careers.ats.bizneo.cloud/jobs": 13
-  }
- },
- {
-  "name": "Starlite",
-  "type": "Bar, club or members' club",
-  "site": "https://starlite.com",
-  "final": "https://starlite.com/",
-  "title": "STARLITE | Audio Visual & Lighting Solutions – Moorestown, NJ",
-  "systems": {},
-  "careers": [
-   "https://starlite.com/careers/"
-  ],
-  "job_links": {
-   "https://starlite.com/careers/": 1
-  }
- },
- {
-  "name": "Serunion",
-  "type": "Catering and events",
-  "site": "https://www.serunion.es",
-  "final": "https://serunion.elior.com/",
-  "title": "Serunion – La empresa líder de restauración colectiva en España",
-  "systems": {},
-  "careers": [
-   "https://serunion.elior.com/talento/trabaja-con-nosotros",
-   "https://serunion.elior.com/trabaja-con-nostros/ofertas-de-empleo",
-   "https://serunion.elior.com/talento"
-  ],
-  "job_links": {
-   "https://serunion.elior.com/talento/trabaja-con-nosotros": 2,
-   "https://serunion.elior.com/trabaja-con-nostros/ofertas-de-empleo": 17
-  }
- },
- {
-  "name": "Compass Group Spain",
-  "type": "Catering and events",
-  "site": "https://www.compass-group.es",
-  "error": "Blocked: the site would not show its rules for bots today (answer 403)"
- },
- {
-  "name": "Eurest",
-  "type": "Catering and events",
-  "site": "https://www.eurest.es",
-  "final": "https://www.eurest.es/",
-  "title": "Comedor de Empresa e Industria | La alimentación nos une",
-  "systems": {},
-  "careers": []
+  "titles": [
+   "Our People - Dionysis Karapanos - Club Manager Holmes Place Glyfada"
+  ]
  },
  {
   "name": "Sodexo",
   "type": "Catering and events",
   "site": "https://www.sodexo.es",
-  "final": "https://www.sodexo.es/",
-  "title": "Sodexo en España | Servicios de restauración y Facility Management",
   "systems": {
    "epreselec": "sodexo"
   },
   "careers": [
    "https://www.sodexo.es/trabajar-en-sodexo"
-  ],
-  "job_links": {
-   "https://www.sodexo.es/trabajar-en-sodexo": 1
-  }
- },
- {
-  "name": "Aramark Spain",
-  "type": "Catering and events",
-  "site": "https://www.aramark.es",
-  "final": "https://www.aramark.es/home",
-  "title": "Aramark - Food, Facilities, and Uniform Services - Aramark",
-  "systems": {},
-  "careers": []
- },
- {
-  "name": "Mediterránea",
-  "type": "Catering and events",
-  "site": "https://www.mediterranea-group.com",
-  "final": "https://www.mediterranea-group.com/",
-  "title": "Mediterránea Group I Especialistas en restauración",
-  "systems": {},
-  "careers": [
-   "https://www.mediterranea-group.com/trabaja-con-nosotros/"
-  ],
-  "job_links": {
-   "https://www.mediterranea-group.com/trabaja-con-nosotros/": 0
-  }
- },
- {
-  "name": "Vilaplana",
-  "type": "Catering and events",
-  "site": "https://www.vilaplana.com",
-  "final": "https://www.vilaplana.com/",
-  "title": "Vilaplana Catering – Vilaplana Catering Alta Gastronomía para Eventos Corporativos, Empres",
-  "systems": {},
-  "careers": []
- },
- {
-  "name": "Cal Blay",
-  "type": "Catering and events",
-  "site": "https://www.calblay.com",
-  "final": "https://calblay.com/",
-  "title": "Cal Blay - Restaurants i servei de càtering",
-  "systems": {
-   "bizneo": "calblay.bizneohr.com"
-  },
-  "careers": [
-   "https://calblay.com/treballa-amb-nosaltres/"
-  ],
-  "job_links": {
-   "https://calblay.com/treballa-amb-nosaltres/": 0
-  }
- },
- {
-  "name": "Life Gourmet",
-  "type": "Catering and events",
-  "site": "https://www.lifegourmetcatering.com",
-  "error": "SSLError: HTTPSConnectionPool(host='www.lifegourmetcatering.com', port=443): Max retries exceeded with url: /robots.txt (Caused by SSLError(SSLError(1"
- },
- {
-  "name": "Ciboulette",
-  "type": "Catering and events",
-  "site": "https://ciboulette.es",
-  "final": "https://ciboulette.es/",
-  "title": "Ciboulette Catering – Organización de bodas, fincas para bodas, celebración de bodas y cat",
-  "systems": {},
-  "careers": []
- },
- {
-  "name": "Medems",
-  "type": "Catering and events",
-  "site": "https://www.medems.com",
-  "error": "ConnectionError: HTTPSConnectionPool(host='www.medems.com', port=443): Max retries exceeded with url: /robots.txt (Caused by NewConnectionError(\"HTTPSConnect"
- },
- {
-  "name": "Isabel Maestre",
-  "type": "Catering and events",
-  "site": "https://isabelmaestre.com",
-  "final": "https://isabelmaestre.com/",
-  "title": "Isabel Maestre · Madrid",
-  "systems": {},
-  "careers": []
- },
- {
-  "name": "Laurel Catering",
-  "type": "Catering and events",
-  "site": "https://www.laurelcatering.com",
-  "final": "https://www.laurelcatering.com/",
-  "title": "Catering en Madrid | El Laurel Catering",
-  "systems": {},
-  "careers": []
- },
- {
-  "name": "Sensacions Nuba",
-  "type": "Catering and events",
-  "site": "https://www.nuba.cat",
-  "error": "ConnectionError: HTTPSConnectionPool(host='www.nuba.cat', port=443): Max retries exceeded with url: /robots.txt (Caused by NameResolutionError(\"HTTPSConnecti"
- },
- {
-  "name": "Newrest",
-  "type": "Catering and events",
-  "site": "https://www.newrest.eu",
-  "final": "https://www.newrest.eu/",
-  "title": "Newrest, solutions de restauration Unlimited",
-  "systems": {},
-  "careers": [
-   "https://careers.newrest.eu",
-   "https://careers.newrest.eu/",
-   "https://careers.newrest.eu/fr"
-  ],
-  "job_links": {
-   "https://careers.newrest.eu/en": 2,
-   "https://careers.newrest.eu/fr": 2
-  }
- },
- {
-  "name": "Gate Gourmet",
-  "type": "Catering and events",
-  "site": "https://careers.gategroup.com",
-  "error": "SSLError: HTTPSConnectionPool(host='careers.gategroup.com', port=443): Max retries exceeded with url: /robots.txt (Caused by SSLError(SSLCertVerificat"
- },
- {
-  "name": "IFEMA",
-  "type": "Catering and events",
-  "site": "https://www.ifema.es",
-  "final": "https://www.ifema.es/",
-  "title": "IFEMA MADRID: Eventos, Ferias y Congresos | IFEMA MADRID",
-  "systems": {},
-  "careers": [
-   "https://www.ifema.es/calendario/empleo",
-   "https://www.ifema.es/nosotros/personas-talento"
-  ],
-  "job_links": {
-   "https://www.ifema.es/calendario/empleo": 1
-  },
-  "errors": [
-   "https://www.ifema.es/nosotros/personas-talento: HTTPSConnectionPool(host='www.ifema.es', port=443): Max retries exceeded with url: /nosotros/persona"
   ]
- },
- {
-  "name": "Fira Barcelona",
-  "type": "Catering and events",
-  "site": "https://www.firabarcelona.com",
-  "final": "https://www.firabarcelona.com/",
-  "title": "Fira de Barcelona",
-  "systems": {},
-  "careers": [
-   "https://talentarena.tech/",
-   "https://www.firabarcelona.com/treballa-amb-nosaltres/"
-  ],
-  "job_links": {
-   "https://talentarena.tech/": 0,
-   "https://www.firabarcelona.com/treballa-amb-nosaltres/": 5
-  }
- },
- {
-  "name": "CCIB",
-  "type": "Catering and events",
-  "site": "https://www.ccib.es",
-  "final": "https://ccib.es/",
-  "title": "Inici - CCIB",
-  "systems": {},
-  "careers": []
- },
- {
-  "name": "Movistar Arena",
-  "type": "Catering and events",
-  "site": "https://www.movistararena.es",
-  "final": "https://www.movistararena.es/",
-  "title": "Movistar Arena · Conciertos, eventos y entradas",
-  "systems": {},
-  "careers": [
-   "https://www.movistararena.es/ayuda/",
-   "https://www.realmadrid.com/es-ES/baloncesto/primer-equipo/inicio"
-  ],
-  "job_links": {
-   "https://www.movistararena.es/ayuda/": 0,
-   "https://www.realmadrid.com/es-ES/baloncesto/primer-equipo/inicio": 0
-  }
- },
- {
-  "name": "FC Barcelona",
-  "type": "Catering and events",
-  "site": "https://www.fcbarcelona.com",
-  "final": "https://www.fcbarcelona.com/en/",
-  "title": "Official FC Barcelona  Website",
-  "systems": {},
-  "careers": []
- },
- {
-  "name": "Levy Real Madrid",
-  "type": "Catering and events",
-  "site": "https://www.realmadrid.com",
-  "final": "https://www.realmadrid.com/",
-  "title": "REAL MADRID C.F. - ERROR",
-  "systems": {},
-  "careers": []
  }
 ]
