@@ -1,6 +1,6 @@
 # Hospitality management jobs: Madrid and Barcelona
 
-Last run: 2027-01-01 16:11 (Madrid time). **113 open jobs**, 113 new today. Employers connected: 46. Failed today: 1. Check yourself: 12.
+Last run: 2027-01-01 16:19 (Madrid time). **113 open jobs**, 113 new today. Employers connected: 46. Failed today: 1. Check yourself: 12.
 
 Tap a title to open the page where you apply. Stars and Michelin: not confirmed unless shown.
 
@@ -244,7 +244,7 @@ Tap a title to open the page where you apply. Stars and Michelin: not confirmed 
 
 ## Failed today (their jobs are not closed)
 
-- Barceló Hotel Group: the site would not show its rules for bots today (answer 429)
+- Barceló Hotel Group: barcelo.wd3.myworkdayjobs.com refused the bot (429)
 
 ## Check yourself
 
