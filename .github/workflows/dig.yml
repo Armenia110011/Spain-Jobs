@@ -1,0 +1,37 @@
+name: Dig for more employers
+on:
+  push:
+    branches: ["claude/**"]
+    paths: ["bot/dig.py"]
+permissions:
+  contents: write
+jobs:
+  dig:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    strategy:
+      fail-fast: false
+      matrix: {part: [0, 1, 2, 3, 4, 5, 6, 7]}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install -q requests pyyaml
+      - run: python -m bot.dig ${{ matrix.part }} 8
+      - uses: actions/upload-artifact@v4
+        with: {name: "part-${{ matrix.part }}", path: "part-*.json"}
+  save:
+    needs: dig
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with: {pattern: "part-*", path: parts}
+      - run: python3 -c "import json,glob;json.dump([x for f in glob.glob('parts/**/*.json',recursive=True) for x in json.load(open(f))],open('data/dig.json','w'),ensure_ascii=False,indent=0)"
+      - run: |
+          git config user.name "job-bot"
+          git config user.email "job-bot@users.noreply.github.com"
+          git add data/dig.json
+          git commit -m "Search results for more employers" || exit 0
+          git pull --rebase && git push
