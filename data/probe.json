@@ -1,973 +1,227 @@
 [
  {
-  "name": "Hotusa",
-  "page": "https://jobs.grupohotusa.com/",
-  "final": "https://jobs.grupohotusa.com/",
-  "size": 174234,
-  "systems": {
-   "successfactors": "rmkcdn.successfactors.com"
-  },
-  "ld": 0,
-  "links": [
-   "https://jobs.grupohotusa.com/?locale=en_US",
-   "https://jobs.grupohotusa.com/?locale=es_ES",
-   "https://jobs.grupohotusa.com/",
-   "https://hotelestur-test.valhalla2.stage.jobs2web.com/search",
-   "https://jobs.grupohotusa.com/talentcommunity/subscribe/?locale=es_ES",
-   "https://jobs.grupohotusa.com//search",
-   "https://jobs.grupohotusa.com/search/?createNewAlert=false&amp;q=&amp;locationsearch=&amp;optionsFacetsDD_facility=&amp;optionsFacetsDD_city=&amp;optionsFacetsDD_customfield2=",
-   "https://jobs.grupohotusa.com/go/Oficinas/8957902/",
-   "https://jobs.grupohotusa.com/go/Hoteles/8958002/",
-   "https://jobs.grupohotusa.com/go/Pr%C3%A1cticas/8958102/",
-   "https://jobs.grupohotusa.com/search/",
-   "https://jobs.grupohotusa.com/content/AvisoLegal/?locale=es_ES",
-   "https://jobs.grupohotusa.com/content/ProteccionDeDatos/?locale=es_ES"
-  ],
-  "rss": "<!DOCTYPE html>\n<html class=\"html5\" xml:lang=\"es-ES\" lang=\"es-ES\" xmlns=\"http://",
-  "maps": [
-   "https://jobs.grupohotusa.com/sitemap.xml"
-  ],
-  "map_total": 200,
-  "map_city": 55,
-  "map_sample": [
-   "https://jobs.grupohotusa.com/job/Barcelona-AGENTE-RESERVAS-GRUPOS-INTERNACIONAL-Appr-Barcelona/1367280757/",
-   "https://jobs.grupohotusa.com/job/Madrid-BECARIOA-GESTI%C3%93N-DE-CUENTAS-Apro-Madrid/1380928957/",
-   "https://jobs.grupohotusa.com/job/Barcelona-AGENTE-RESERVAS-GRUPOS-INTERNACIONAL-Appr-Barcelona/1355596257/",
-   "https://jobs.grupohotusa.com/job/Barcelona-Administrativoa-Junior-de-Pagos-a-Proveedores-Appr-Barcelona/1364035657/"
-  ],
-  "sample_ld": []
- },
- {
-  "name": "Pestana",
-  "page": "https://careers.pestana.com/",
-  "error": "HTTPSConnectionPool(host='careers.pestana.com', port=443): Max retries exceeded with url: /robots.txt (Caused by NameResolutionError(\"HTTPSConnection(",
-  "rss": "no: HTTPSConnectionPool(host='careers.pestana.com', port=443): M",
-  "map_error": "HTTPSConnectionPool(host='careers.pestana.com', port=443): Max retries exceeded with url: /robots.tx"
- },
- {
-  "name": "SSP",
-  "page": "https://careers.foodtravelexperts.com/",
-  "final": "https://careers.foodtravelexperts.com/",
-  "size": 160525,
-  "systems": {
-   "successfactors": "rmkcdn.successfactors.com"
-  },
-  "ld": 0,
-  "links": [
-   "https://careers.foodtravelexperts.com/",
-   "https://careers.foodtravelexperts.com/?locale=ar_SA",
-   "https://careers.foodtravelexperts.com/?locale=da_DK",
-   "https://careers.foodtravelexperts.com/?locale=de_DE",
-   "https://careers.foodtravelexperts.com/?locale=el_GR",
-   "https://careers.foodtravelexperts.com/?locale=en_GB",
-   "https://careers.foodtravelexperts.com/?locale=en_US",
-   "https://careers.foodtravelexperts.com/?locale=es_ES",
-   "https://careers.foodtravelexperts.com/?locale=es_MX",
-   "https://careers.foodtravelexperts.com/?locale=et_EE",
-   "https://careers.foodtravelexperts.com/?locale=fi_FI",
-   "https://careers.foodtravelexperts.com/?locale=fr_CA",
-   "https://careers.foodtravelexperts.com/?locale=fr_FR",
-   "https://careers.foodtravelexperts.com/?locale=hu_HU",
-   "https://careers.foodtravelexperts.com/?locale=ms_MY",
-   "https://careers.foodtravelexperts.com/?locale=nl_NL",
-   "https://careers.foodtravelexperts.com/?locale=no_NO",
-   "https://careers.foodtravelexperts.com/?locale=sv_SE",
-   "https://careers.foodtravelexperts.com/?locale=th_TH",
-   "https://careers.foodtravelexperts.com/?locale=zh_CN",
-   "https://careers.foodtravelexperts.com/?locale=zh_HK",
-   "https://careers.foodtravelexperts.com/content/About-Us/?locale=en_GB",
-   "https://careers.foodtravelexperts.com/content/Join-Us/?locale=en_GB",
-   "https://careers.foodtravelexperts.com/content/Africa-and-Middle-East/?locale=en_GB",
-   "https://careers.foodtravelexperts.com/content/Asia-Pacific/?locale=en_GB"
-  ],
-  "rss": "<!DOCTYPE html>\n<html class=\"html5\" xml:lang=\"en-GB\" lang=\"en-GB\" xmlns=\"http://",
-  "maps": [
-   "https://careers.foodtravelexperts.com/sitemap.xml"
-  ],
-  "map_total": 356,
-  "map_city": 0,
-  "map_sample": [
-   "https://careers.foodtravelexperts.com/job/%CE%91s_-Kitchen-Pret-A-Manger/1150320001/",
-   "https://careers.foodtravelexperts.com/job/ALFORTVILLE-GESTIONNAIRE-PAIE-&-ADMIN-PERSO-94-94140/1443300033/",
-   "https://careers.foodtravelexperts.com/job/Ab-Kettleby-Assistant-General-Manager-BT29-4AB/1456000233/",
-   "https://careers.foodtravelexperts.com/job/Amsterdam-Barbediening-medewerker-Waterfront-Amsterdam-CS/1235313101/"
-  ]
- },
- {
-  "name": "Unico",
-  "page": "https://careers.unicohotels.com/",
-  "final": "https://careers.unicohotels.com/",
-  "size": 94962,
-  "systems": {},
-  "ld": 0,
-  "links": [
-   "https://careers.unicohotels.com/jobs.rss",
-   "https://careers.unicohotels.com/cookie-policy",
-   "https://careers.unicohotels.com/",
-   "https://careers.unicohotels.com/jobs",
-   "https://careers.unicohotels.com/locations",
-   "https://careers.unicohotels.com/pages/sobre-nosotros",
-   "https://careers.unicohotels.com/pages/we-care-at-unico-hotels",
-   "https://careers.unicohotels.com/connect/login",
-   "https://careers.unicohotels.com/connect",
-   "https://careers.unicohotels.com/jobs/8944061-project-manager-jefe-a-de-proyectos",
-   "https://careers.unicohotels.com/jobs/8697468-mice-sales-specialist-cluster",
-   "https://careers.unicohotels.com/jobs/8938466-ayudante-de-camarero-a",
-   "https://careers.unicohotels.com/jobs/8887720-coordinador-a-de-grupos-y-eventos",
-   "https://careers.unicohotels.com/jobs/8865270-ayudante-de-mantenimiento",
-   "https://careers.unicohotels.com/es/people/4047206-rocio-moreno",
-   "https://careers.unicohotels.com/es/people/4675596-karima-el-hoz",
-   "https://careers.unicohotels.com/es/people/4305663-paola-de-abreu",
-   "https://careers.unicohotels.com/es/people/3995043-maria-sanchez",
-   "https://careers.unicohotels.com/es/people/4513996-carlos-dulcey",
-   "https://careers.unicohotels.com/es/people/3995042-ingrid-garcia-salazar",
-   "https://careers.unicohotels.com/es/people/3993001-isabel-ferrer",
-   "https://careers.unicohotels.com/es/people/3992810-santiago-doblas",
-   "https://careers.unicohotels.com/people",
-   "https://careers.unicohotels.com/data-privacy",
-   "https://careers.unicohotels.com/sso_login"
-  ],
-  "rss": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<rss version=\"2.0\" xmlns:tt=\"https://team",
-  "maps": [
-   "https://careers.unicohotels.com/sitemap.xml"
-  ],
-  "map_total": 31,
-  "map_city": 0,
-  "map_sample": [
-   "https://careers.unicohotels.com/",
-   "https://careers.unicohotels.com/cookie-policy",
-   "https://careers.unicohotels.com/data-privacy",
-   "https://careers.unicohotels.com/jobs"
-  ]
- },
- {
-  "name": "Monument",
-  "page": "https://www.monumenthotel.com/es/job-board/",
-  "final": "https://www.monumenthotel.com/es/job-board/",
-  "size": 143902,
-  "systems": {},
-  "ld": 0,
-  "links": [
-   "https://www.monumenthotel.com/es/job-board/",
-   "https://www.monumenthotel.com/en/job-board/",
-   "https://www.monumenthotel.com/zh/job-board/",
-   "https://www.monumenthotel.com/it/job-board/",
-   "https://www.monumenthotel.com/pt/job-board/",
-   "https://www.monumenthotel.com/ca/job-board/",
-   "https://www.monumenthotel.com/de/job-board/",
-   "https://www.monumenthotel.com/ar/job-board/",
-   "https://www.monumenthotel.com/ja/job-board/",
-   "https://www.monumenthotel.com/ru/job-board/",
-   "https://www.monumenthotel.com/fr/job-board/"
-  ],
-  "rss": "no: 404 Client Error: Not Found for url: https://www.monumenthot",
-  "maps": [
-   "https://www.monumenthotel.com/sitemap_index.xml"
-  ],
-  "map_total": 550,
-  "map_city": 0,
-  "map_sample": [
-   "https://www.monumenthotel.com/ar/",
-   "https://www.monumenthotel.com/ar/alfaaalyat-barcelona/",
-   "https://www.monumenthotel.com/ar/almawqie-wasat-barshaluna/",
-   "https://www.monumenthotel.com/ar/bera-por-martin-berasategui/"
-  ]
- },
- {
-  "name": "Condes",
-  "page": "https://www.condesdebarcelona.com/es/job-board/",
-  "final": "https://www.condesdebarcelona.com/es/job-board/",
-  "size": 127067,
-  "systems": {},
-  "ld": 0,
-  "links": [
-   "https://www.condesdebarcelona.com/es/job-board/",
-   "https://www.condesdebarcelona.com/it/job-board/",
-   "https://www.condesdebarcelona.com/ja/job-board/",
-   "https://www.condesdebarcelona.com/de/job-board/",
-   "https://www.condesdebarcelona.com/ca/job-board/",
-   "https://www.condesdebarcelona.com/pt/job-board/",
-   "https://www.condesdebarcelona.com/zh/job-board/",
-   "https://www.condesdebarcelona.com/ru/job-board/",
-   "https://www.condesdebarcelona.com/en/job-board/",
-   "https://www.condesdebarcelona.com/fr/job-board/",
-   "https://www.condesdebarcelona.com/es/ofertas/"
-  ],
-  "rss": "no: 404 Client Error: Not Found for url: https://www.condesdebar",
-  "maps": [
-   "https://www.condesdebarcelona.com/sitemap_index.xml"
-  ],
-  "map_total": 440,
-  "map_city": 13,
-  "map_sample": [
-   "https://www.condesdebarcelona.com/zh/job-board/",
-   "https://www.condesdebarcelona.com/ru/job-board/",
-   "https://www.condesdebarcelona.com/ca/job-board/",
-   "https://www.condesdebarcelona.com/ja/job-board/"
-  ],
-  "sample_ld": []
- },
- {
-  "name": "Center",
-  "page": "https://www.hotelescenter.es/empleo/",
-  "final": "https://www.hotelescenter.es/empleo/",
-  "size": 259637,
-  "systems": {},
-  "ld": 0,
-  "links": [
-   "https://www.hotelescenter.es/empleo/",
-   "https://www.hotelescenter.es/hotel-giralda-center-sevilla/ofertas/",
-   "https://www.hotelescenter.es/hotel-casa-fuster/ofertas/",
-   "https://www.hotelescenter.es/hotel-barcelona-center/ofertas/",
-   "https://www.hotelescenter.es/suites-center-barcelona/ofertas/",
-   "https://www.hotelescenter.es/hotel-granada-center/ofertas/",
-   "https://www.hotelescenter.es/hotel-andalucia-center-granada/ofertas/",
-   "https://www.hotelescenter.es/hotel-cordoba-center/ofertas/",
-   "https://www.hotelescenter.es/hotel-sevilla-center/ofertas/",
-   "https://www.hotelescenter.es/hotel-valencia-center/ofertas/",
-   "https://www.hotelescenter.es/hotel-badajoz-center/ofertas/",
-   "https://www.hotelescenter.es/hotel-mezquita-center-cordoba/ofertas/",
-   "https://www.hotelescenter.es/ofertas/"
-  ],
-  "rss": "no: 404 Client Error: Not Found for url: https://www.hotelescent",
-  "maps": [
-   "https://www.hotelescenter.es/sitemap_index.xml"
-  ],
-  "map_error": "site map too large"
- },
- {
-  "name": "Princess",
-  "page": "https://www.princess-hotels.com/empleo/",
-  "final": "https://www.princess-hotels.com/empleo/",
-  "size": 382056,
-  "systems": {},
-  "ld": 0,
-  "links": [
-   "https://www.princess-hotels.com/empleo/",
-   "https://www.princess-hotels.com/en/job/",
-   "https://www.princess-hotels.com/ofertas/",
-   "https://jobs.princess-hotels.com/jobs/autocandidatura-unete-al-equipo-princess-peninsula",
-   "https://jobs.princess-hotels.com/jobs/unete-al-equipo-princess-canarias",
-   "https://jobs.princess-hotels.com/jobs/autocandidatura-unete-al-equipo-princess-rep-dom",
-   "https://jobs.princess-hotels.com/jobs/autocandidatura-unete-al-equipo-princess-mexico"
-  ],
-  "rss": "no: 404 Client Error: Not Found for url: https://www.princess-ho",
-  "maps": [
-   "https://www.princess-hotels.com/sitemap_index.xml"
-  ],
-  "map_error": "site map too large"
- },
- {
-  "name": "Casa Bonay",
-  "page": "https://casabonay.com/jobs/",
-  "final": "https://casabonay.com/jobs/",
-  "size": 83281,
-  "systems": {
-   "infojobs": "infojobs.net/offerswidgetjs/BRaG9DeMgSpUwA1cihcKLcG5wufzQrS6"
-  },
-  "ld": 0,
-  "links": [
-   "https://casabonay.com/jobs/",
-   "https://casabonay.com/es/jobs/",
-   "https://casabonay.com/ca/jobs/",
-   "https://casabonay.com/fr/jobs/",
-   "https://casabonay.com/it/jobs/",
-   "https://casabonay.com/de/jobs/",
-   "https://casabonay.com/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fcasabonay.com%2Fjobs%2F",
-   "https://casabonay.com/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fcasabonay.com%2Fjobs%2F&"
-  ],
-  "rss": "no: 404 Client Error: Not Found for url: https://casabonay.com/j",
-  "maps": [
-   "https://casabonay.com/sitemap.xml"
-  ],
-  "map_total": 296,
-  "map_city": 0,
-  "map_sample": [
-   "https://casabonay.com/",
-   "https://casabonay.com/ca/",
-   "https://casabonay.com/ca/botigues/",
-   "https://casabonay.com/ca/contacte/"
-  ]
- },
- {
-  "name": "Yurbban",
-  "page": "https://www.careers-page.com/yurbbanhospitalitygroup",
-  "final": "https://www.careers-page.com/yurbbanhospitalitygroup",
-  "size": 50587,
-  "systems": {},
-  "ld": 0,
-  "links": [
-   "https://www.careers-page.com/yurbbanhospitalitygroup",
-   "https://www.careers-page.com/getJobUrl(job)",
-   "https://www.careers-page.com/yurbbanhospitalitygroup/job/3W74589W",
-   "https://www.careers-page.com/yurbbanhospitalitygroup/job/4R7W7W35",
-   "https://www.careers-page.com/yurbbanhospitalitygroup/job/V67R86R8",
-   "https://www.careers-page.com/yurbbanhospitalitygroup/job/W39V83V9",
-   "https://www.careers-page.com/yurbbanhospitalitygroup/job/RYW3RVV6",
-   "https://www.careers-page.com/yurbbanhospitalitygroup/job/5W747373",
-   "https://www.careers-page.com/yurbbanhospitalitygroup/job/7X78499X",
-   "https://www.careers-page.com/yurbbanhospitalitygroup/job/V6793V58",
-   "https://www.careers-page.com/yurbbanhospitalitygroup/job/8XR6WV3V",
-   "https://www.careers-page.com/yurbbanhospitalitygroup/job/4R79RRR7",
-   "https://www.careers-page.com/yurbbanhospitalitygroup/job/638479WR",
-   "https://www.careers-page.com/yurbbanhospitalitygroup/job/5W73535R",
-   "https://www.careers-page.com/yurbbanhospitalitygroup/job/W39YRR9W",
-   "https://www.careers-page.com/yurbbanhospitalitygroup/job/W39Y6WX6",
-   "https://www.careers-page.com/yurbbanhospitalitygroup/job/RYW4YVWX",
-   "https://www.careers-page.com/yurbbanhospitalitygroup/job/5W94575R",
-   "https://www.careers-page.com/yurbbanhospitalitygroup/job/8X9R3X3R",
-   "https://www.careers-page.com/yurbbanhospitalitygroup/job/6388X4WW",
-   "https://www.careers-page.com/yurbbanhospitalitygroup/job/5W78X4W3",
-   "https://www.careers-page.com/yurbbanhospitalitygroup/job/93V7V8Y4",
-   "https://www.careers-page.com/yurbbanhospitalitygroup?page=2",
-   "https://www.careers-page.com/yurbbanhospitalitygroup/apply"
-  ],
-  "rss": "no: 404 Client Error: Not Found for url: https://www.careers-pag",
-  "maps": [
-   "https://www.careers-page.com/sitemap.xml"
-  ],
-  "map_error": "404 Client Error: Not Found for url: https://www.careers-page.com/sitemap.xml"
+  "name": "Tragaluz",
+  "u": "https://grupo-tragaluz.careers.ats.bizneo.cloud/jobs/cocinero-a-40h-cb03c44f-2438-4663-9d8b-1114b6f0bfff",
+  "ld": [],
+  "text": "| | | |Grupo Tragaluz | Cocinero/a 40h| | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | || |Volver| | | || |Volver| | |||Iniciar sesión| | | | | | | | ||| | | | | | | | | || ¡Aplica ahora! | | | | | || | |Madrid| | | | || | |Turismo y restauración| | | | || | |Restauración| | | | || | |Hostelería y restaurantes| | | | || | |Completa| | | | || | |Presencial| | | | || | |Empleado| | | | || | |Restauración| | | || | | || | | || | | || | | || | | || | | | | | | | | Cocinero/a 40h | | || | Publicada |28 de Diciembre| | | | | ||En Grupo Tragaluz buscamos a un/a |Cocinero/a, especializado en freidora y plancha, |para uno de nuestros restaurantes en |Madrid|. ||Funciones a desempeñar:||- Asegurar un Servicio que optimice los recursos existentes y que vele por obtener los resultados fijados.||- Controlar la frescura y calidad de los productos alimenticios.||- Leer "
  },
  {
   "name": "Evenia",
-  "page": "https://trabajaconnosotros.eveniahotels.com/jobs_preview",
-  "final": "https://trabajaconnosotros.eveniahotels.com/jobs_preview",
-  "size": 11853,
+  "u": "https://trabajaconnosotros.eveniahotels.com/jobs/unete-al-equipo-6fbda145-2ec5-40b8-a7f7-4ee1bedbfce5",
+  "ld": [
+   [
+    "¿Quieres trabajar con nosotros? Aplica aquí",
+    "Barcelona, Barcelona, ES"
+   ]
+  ],
+  "text": "| | | |🌐Evenia Hotels | ¿Quieres trabajar con nosotros? Aplica aquí| | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | || |Volver| | | || |Volver| | |||Iniciar sesión| | | | | | | | | ||| | | | | | | | | || ¡Aplica ahora! | | | | || | | || | | || | | || | | || | | | | | | | | ¿Quieres trabajar con nosotros? Aplica aquí | | | | || | ||¡Aplica hoy y sé parte de algo extraordinario!||¿Estás buscando una oportunidad para desarrollarte en un entorno dinámico y apasionante?||¡Este es el lugar!||¿Nuestro lema?||Crear experiencias únicas e inolvidables para nuestros huespedes, por eso, cada uno de nuestros colaboradores, constituye una pieza fundamental en la organización.||Buscamos personas auténticas, amables y motivadas que disfruten de lo que hacen y con ganas de crecer tanto a nivel personal como profesional.||¿Qué nos hace diferentes?||En Evenia Hotels, no sol"
+ },
+ {
+  "name": "Yurbban",
+  "u": "https://www.careers-page.com/yurbbanhospitalitygroup/job/3W74589W",
+  "ld": [
+   [
+    "Night Auditor",
+    "Miami Beach, United States"
+   ]
+  ],
+  "text": " | | | | | |Night Auditor - Yurbban Hospitality Group | Career Page| | | | | | | | | | | | | | | | | | | |||| | | | | | | | || | | | | | | | | | | || | | | | || | | | | | | | | | Night Auditor| | ||| Miami Beach, Florida, United States | | | | |Apply for Position| | |Or refer someone| | | | |Job Openings| || |Night Auditor| | | |About the job Night Auditor| | |Night Auditor - Lennox Hotel Miami Beach| |About Yurbban Hospitality Group| |At Yurbban, we don't just offer accommodation, we create moments worth remembering. We are a hospitality group with soul, where service, sustainability, authenticity, and teamwork go hand in hand. We are driven by the desire to surprise, to do things right, and to enjoy the process along the way.| |Our Essence| |WOW, CONSCIOUS, HONEST, PASSION, and TEAM are much more than just words: we love to innovate, we care for people and the planet, we act with trans"
+ },
+ {
+  "name": "Princess",
+  "page": "https://jobs.princess-hotels.com/",
+  "final": "https://jobs.princess-hotels.com/jobs",
+  "size": 15462,
   "systems": {
    "bizneo": "assets.bizneo.com"
   },
   "ld": 0,
   "links": [
-   "https://trabajaconnosotros.eveniahotels.com/jobs/unete-al-equipo-6fbda145-2ec5-40b8-a7f7-4ee1bedbfce5",
-   "https://trabajaconnosotros.eveniahotels.com/jobs/oportunidades-en-ciudad-de-panama",
-   "https://trabajaconnosotros.eveniahotels.com/jobs/camarero-a-632447e5-86a5-4211-b0b0-4a854c09e333",
-   "https://trabajaconnosotros.eveniahotels.com/jobs/camarero-a-de-zonas-comunes-a9a77ef9-80e3-4925-aedb-b8323afb075e",
-   "https://trabajaconnosotros.eveniahotels.com/jobs/bailarina-animadora-hotel-resort-5",
-   "https://trabajaconnosotros.eveniahotels.com/jobs"
+   "https://jobs.princess-hotels.com/jobs/camarero-a-de-restaurante-y-bar-sur-fuerteventura",
+   "https://jobs.princess-hotels.com/jobs/ayudantes-de-camarero-a-restaurante-y-bar-e4f18e6a-abca-4980-ab38-a75f931b5a40",
+   "https://jobs.princess-hotels.com/jobs/ayudante-de-camarero-a-restaurante-temp-invierno",
+   "https://jobs.princess-hotels.com/jobs/encargado-a-de-piscinas",
+   "https://jobs.princess-hotels.com/jobs/cocinero-a-c6e7295c-3e76-4668-9e44-1b484a8d8e34",
+   "https://jobs.princess-hotels.com/jobs?page=2",
+   "https://jobs.princess-hotels.com/jobs?page=3",
+   "https://jobs.princess-hotels.com/jobs?page=7",
+   "https://jobs.princess-hotels.com/jobs?page=8",
+   "https://jobs.princess-hotels.com/jobs?page=9"
   ],
-  "rss": "no: 406 Client Error: Not Acceptable for url: https://trabajacon",
+  "rss": "no: 406 Client Error: Not Acceptable for url: https://jobs.princ",
   "maps": [
-   "https://trabajaconnosotros.eveniahotels.com/sitemap.xml"
+   "https://jobs.princess-hotels.com/sitemap.xml"
   ],
-  "map_error": "404 Client Error: Not Found for url: https://trabajaconnosotros.eveniahotels.com/sitemap.xml"
+  "map_error": "404 Client Error: Not Found for url: https://jobs.princess-hotels.com/sitemap.xml"
  },
  {
-  "name": "Tragaluz",
-  "page": "https://grupo-tragaluz.careers.ats.bizneo.cloud/jobs",
-  "final": "https://grupo-tragaluz.careers.ats.bizneo.cloud/jobs",
-  "size": 21730,
-  "systems": {
-   "bizneo": "assets.bizneo.com"
-  },
-  "ld": 0,
-  "links": [
-   "https://grupo-tragaluz.careers.ats.bizneo.cloud/jobs/cocinero-a-40h-cb03c44f-2438-4663-9d8b-1114b6f0bfff",
-   "https://grupo-tragaluz.careers.ats.bizneo.cloud/jobs/cocinero-a-40h-64561095-5ee1-474b-91f0-c1e5e6f95a6b",
-   "https://grupo-tragaluz.careers.ats.bizneo.cloud/jobs/pizzero-40h-04347c77-0346-4161-9306-0d1468494937",
-   "https://grupo-tragaluz.careers.ats.bizneo.cloud/jobs/camarero-40h-3551ff89-6cc9-40d9-91d6-ceae2db9d8b9",
-   "https://grupo-tragaluz.careers.ats.bizneo.cloud/jobs/becario-a-comercial-y-de-eventos",
-   "https://grupo-tragaluz.careers.ats.bizneo.cloud/jobs/cocinero-a-40h-375e57c6-ef48-49bf-ab9c-3fe7ac33eba7",
-   "https://grupo-tragaluz.careers.ats.bizneo.cloud/jobs/camarero-40h-df5291bf-04e0-4640-ab7b-02c9aee9efd3",
-   "https://grupo-tragaluz.careers.ats.bizneo.cloud/jobs/camarero-a-40h-ef0a896a-a101-4f24-b604-c56e1299dc7b",
-   "https://grupo-tragaluz.careers.ats.bizneo.cloud/jobs/cocinero-a-2b9059b7-6ea4-40e1-8885-ab34ff70f8d6",
-   "https://grupo-tragaluz.careers.ats.bizneo.cloud/jobs/cocinero-a-8613a4fb-b96d-4bae-91a5-35912f3983a0",
-   "https://grupo-tragaluz.careers.ats.bizneo.cloud/jobs/camarero-a-40h-e3904dbb-7011-4b45-b486-2d8d00631d0d",
-   "https://grupo-tragaluz.careers.ats.bizneo.cloud/jobs/limpieza-20h-septiembre",
-   "https://grupo-tragaluz.careers.ats.bizneo.cloud/jobs?page=2"
-  ],
-  "rss": "no: 406 Client Error: Not Acceptable for url: https://grupo-trag",
-  "maps": [
-   "https://grupo-tragaluz.careers.ats.bizneo.cloud/sitemap.xml"
-  ],
-  "map_error": "404 Client Error: Not Found for url: https://grupo-tragaluz.careers.ats.bizneo.cloud/sitemap.xml"
+  "name": "Palladium",
+  "page": "https://careers.palladiumhotelgroup.com/",
+  "error": "HTTPSConnectionPool(host='careers.palladiumhotelgroup.com', port=443): Max retries exceeded with url: /robots.txt (Caused by NameResolutionError(\"HTTP",
+  "rss": "no: HTTPSConnectionPool(host='careers.palladiumhotelgroup.com', ",
+  "map_error": "HTTPSConnectionPool(host='careers.palladiumhotelgroup.com', port=443): Max retries exceeded with url"
  },
  {
-  "name": "Cal Blay",
-  "page": "https://calblay.bizneohr.com/jobs",
-  "error": "the site's rules (robots.txt) do not allow bots here",
-  "rss": "no: the site's rules (robots.txt) do not allow bots here",
-  "maps": [
-   "https://calblay.bizneohr.com/sitemap.xml"
-  ],
-  "map_error": "the site's rules (robots.txt) do not allow bots here"
+  "name": "Iberostar",
+  "page": "https://careers.iberostar.com/",
+  "error": "HTTPSConnectionPool(host='careers.iberostar.com', port=443): Max retries exceeded with url: /robots.txt (Caused by NameResolutionError(\"HTTPSConnectio",
+  "rss": "no: HTTPSConnectionPool(host='careers.iberostar.com', port=443):",
+  "map_error": "HTTPSConnectionPool(host='careers.iberostar.com', port=443): Max retries exceeded with url: /robots."
  },
  {
-  "name": "Lopesan",
-  "page": "https://www.lopesan.com/es/corporativa/empleo",
-  "final": "https://www.lopesan.com/es/corporativa/empleo",
-  "size": 585909,
+  "name": "Room Mate",
+  "page": "https://careers.room-matehotels.com/",
+  "error": "HTTPSConnectionPool(host='careers.room-matehotels.com', port=443): Max retries exceeded with url: /robots.txt (Caused by NameResolutionError(\"HTTPSCon",
+  "rss": "no: HTTPSConnectionPool(host='careers.room-matehotels.com', port",
+  "map_error": "HTTPSConnectionPool(host='careers.room-matehotels.com', port=443): Max retries exceeded with url: /r"
+ },
+ {
+  "name": "Rosewood",
+  "page": "https://careers.rosewoodhotels.com/",
+  "error": "HTTPSConnectionPool(host='careers.rosewoodhotels.com', port=443): Max retries exceeded with url: /robots.txt (Caused by NameResolutionError(\"HTTPSConn",
+  "rss": "no: HTTPSConnectionPool(host='careers.rosewoodhotels.com', port=",
+  "map_error": "HTTPSConnectionPool(host='careers.rosewoodhotels.com', port=443): Max retries exceeded with url: /ro"
+ },
+ {
+  "name": "Majestic",
+  "page": "https://www.majestichotelgroup.com/es/trabaja-con-nosotros",
+  "error": "404 Client Error: Not Found for url: https://majestichotelgroup.com/es/trabaja-con-nosotros",
+  "rss": "no: 404 Client Error: Not Found for url: https://majestichotelgr",
+  "maps": [
+   "https://www.majestichotelgroup.com/sitemap.xml"
+  ],
+  "map_error": "404 Client Error: Not Found for url: https://majestichotelgroup.com/sitemap.xml"
+ },
+ {
+  "name": "Hoxton",
+  "page": "https://jobs.thehoxton.com/",
+  "error": "HTTPSConnectionPool(host='jobs.thehoxton.com', port=443): Max retries exceeded with url: /robots.txt (Caused by NameResolutionError(\"HTTPSConnection(h",
+  "rss": "no: HTTPSConnectionPool(host='jobs.thehoxton.com', port=443): Ma",
+  "map_error": "HTTPSConnectionPool(host='jobs.thehoxton.com', port=443): Max retries exceeded with url: /robots.txt"
+ },
+ {
+  "name": "Honest Greens",
+  "page": "https://careers.honestgreens.com/",
+  "final": "https://careers.honestgreens.com/",
+  "size": 10771,
   "systems": {},
   "ld": 0,
-  "links": [
-   "https://www.lopesan.com/es/corporativa/empleo",
-   "https://www.lopesan.com/es/hoteles/ofertas",
-   "https://www.lopesan.com/en/corporativa/empleo",
-   "https://www.lopesan.com/de/corporativa/empleo",
-   "https://jobs.lopesan.com/?locale=es_ES",
-   "https://www.facebook.com/sharer/sharer.php?u=https://www.lopesan.com/es/corporativa/empleo",
-   "http://www.twitter.com/share?url=https://www.lopesan.com/es/corporativa/empleo",
-   "https://www.linkedin.com/sharing/share-offsite/?url=https://www.lopesan.com/es/corporativa/empleo",
-   "https://www.pinterest.com/pin/create/button/?url=https://www.lopesan.com/es/corporativa/empleo",
-   "https://api.whatsapp.com/send/?text=https://www.lopesan.com/es/corporativa/empleo",
-   "https://t.me/share/url?url=https://www.lopesan.com/es/corporativa/empleo",
-   "mailto:?subject=Lopesan&amp;body=https://www.lopesan.com/es/corporativa/empleo"
-  ],
-  "rss": "no: 404 Client Error: Not Found for url: https://www.lopesan.com",
+  "links": [],
+  "rss": "no: 404 Client Error: Not Found for url: https://careers.honestg",
   "maps": [
-   "https://lopesan.com:443/sitemap.xml"
+   "http://careers.honestgreens.com/sitemap.txt"
   ],
   "map_error": "no element found: line 1, column 0"
  },
  {
-  "name": "Artiem",
-  "page": "https://jobs.artiemhotels.com/",
-  "final": "https://jobs.artiemhotels.com/",
-  "size": 206364,
+  "name": "Goiko",
+  "page": "https://jobs.goiko.com/",
+  "final": "https://www.goiko.com:443/es/",
+  "size": 176965,
   "systems": {},
   "ld": 0,
-  "links": [
-   "https://jobs.artiemhotels.com/",
-   "https://jobs.artiemhotels.com/talent-community/join/",
-   "https://jobs.artiemhotels.com/talent-community/login/",
-   "https://jobs.artiemhotels.com/camarero-a-de-pisos-artiem-audax-temporada-2027-D4TkotphG440/",
-   "https://jobs.artiemhotels.com/ayudante-de-camarero-a-artiem-audax-temporada-2027-0VUqhzHCrRBS/",
-   "https://jobs.artiemhotels.com/terapeuta-spa-artiem-audax-temporada-2027-ixmTCWOewD1Q/",
-   "https://jobs.artiemhotels.com/limpieza-de-cocina-artiem-audax-temporada-2027-nBKeiYLqr7Nu/",
-   "https://jobs.artiemhotels.com/ayudante-de-cocina-artiem-audax-temporada-2027-RQrmUZVgwGBH/",
-   "https://jobs.artiemhotels.com/cocinero-a-artiem-audax-temporada-2027-N9HDDUWdewkP/",
-   "https://jobs.artiemhotels.com/jefe-a-de-partida-artiem-audax-temporada-2027-PhDq5zy4nazB/",
-   "https://jobs.artiemhotels.com/practicas-artiem-restaurante-audax-temporada-2027-IFI3q6TIqpt9/",
-   "https://jobs.artiemhotels.com/practicas-artiem-audax-sports-temporada-2027-40llaAVztK0m/",
-   "https://jobs.artiemhotels.com/jefe-a-de-recepcion-artiem-carlos-fRf6gBEFTJOt/",
-   "https://jobs.artiemhotels.com/candidatura-espontanea-SeNl6XrNP1jB/",
-   "https://viterbit.com?utm_source=career-site&utm_medium=footer&utm_campaign=ARTIEM Hotels",
-   "https://jobs.artiemhotels.com/request-data/",
-   "https://jobs.artiemhotels.com/request-removal/",
-   "https://jobs.artiemhotels.com/privacy-policy/",
-   "https://jobs.artiemhotels.com/cookie-policy/"
-  ],
-  "rss": "<!DOCTYPE html>\n<html lang=\"es\">\n<head>\n    <meta charset=\"utf-8\" />\n    <title>",
+  "links": [],
+  "rss": "<!DOCTYPE html><html lang=\"es\"><head><meta charSet=\"utf-8\"/><meta name=\"viewport",
   "maps": [
-   "https://jobs.artiemhotels.com/sitemap.xml"
+   "https://www.goiko.com/sitemap_index.xml"
   ],
-  "map_total": 11,
+  "map_total": 2261,
   "map_city": 0,
   "map_sample": [
-   "https://jobs.artiemhotels.com/ayudante-de-camarero-a-artiem-audax-temporada-2027-0VUqhzHCrRBS/",
-   "https://jobs.artiemhotels.com/ayudante-de-cocina-artiem-audax-temporada-2027-RQrmUZVgwGBH/",
-   "https://jobs.artiemhotels.com/camarero-a-de-pisos-artiem-audax-temporada-2027-D4TkotphG440/",
-   "https://jobs.artiemhotels.com/candidatura-espontanea-SeNl6XrNP1jB/"
+   "https://www.goiko.com/author/adan/",
+   "https://www.goiko.com/es/",
+   "https://www.goiko.com/es/2x1-mundial-2026/",
+   "https://www.goiko.com/es/2x1octubre2025/"
   ]
  },
  {
-  "name": "TOC",
-  "page": "https://tochostels.com/work-with-us/",
-  "final": "https://tochostels.com/work-with-us/",
-  "size": 151167,
-  "systems": {},
-  "ld": 0,
-  "links": [
-   "https://tochostels.com/jobs/receptionist-trainee-barcelona/",
-   "https://tochostels.com/jobs/receptionist-barcelona/",
-   "https://tochostels.com/jobs/receptionist-trainee/",
-   "https://tochostels.com/jobs/receptionist-granada/",
-   "https://tochostels.com/jobs/receptionist-trainee-madrid/",
-   "https://tochostels.com/jobs/recepcionist/",
-   "https://tochostels.com/jobs/recepcionist-malaga/",
-   "https://tochostels.com/jobs/receptionist-trainee-malaga/",
-   "https://tochostels.com/jobs/recepcionist-trainee-seville/",
-   "https://tochostels.com/jobs/receptionist-sevilla/"
-  ],
-  "rss": "no: 404 Client Error: Not Found for url: https://tochostels.com/",
-  "maps": [
-   "https://tochostels.com/sitemap_index.xml"
-  ],
-  "map_total": 83,
-  "map_city": 0,
-  "map_sample": [
-   "https://tochostels.com/",
-   "https://tochostels.com/?page_id=3454",
-   "https://tochostels.com/?page_id=35942",
-   "https://tochostels.com/bookingstep1/"
-  ]
+  "name": "Dani Garcia",
+  "page": "https://empleo.grupodanigarcia.com/",
+  "error": "HTTPSConnectionPool(host='empleo.grupodanigarcia.com', port=443): Max retries exceeded with url: /robots.txt (Caused by SSLError(SSLError(1, '[SSL: TL",
+  "rss": "no: HTTPSConnectionPool(host='empleo.grupodanigarcia.com', port=",
+  "map_error": "HTTPSConnectionPool(host='empleo.grupodanigarcia.com', port=443): Max retries exceeded with url: /ro"
  },
  {
-  "name": "Big Mamma",
-  "page": "https://www.bigmammagroup.com/joinus",
-  "final": "https://www.bigmammagroup.com/joinus",
-  "size": 2345793,
-  "systems": {},
-  "ld": 0,
-  "links": [
-   "https://www.bigmammagroup.com/joinus/jobs",
-   "https://jobs.bigmammagroup.com/connect",
-   "https://jobs.bigmammagroup.com/fr/jobs/8958147-employe-polyvalent-h-f",
-   "https://jobs.bigmammagroup.com/fr/jobs/8957668-demi-barman-h-f",
-   "https://jobs.bigmammagroup.com/fr/jobs/8955946-chef-de-partie-patisserie-h-f",
-   "https://www.bigmammagroup.com/joinus/jobs?departement=Office",
-   "https://www.bigmammagroup.com/joinus/jobs?departement=Management",
-   "https://www.bigmammagroup.com/joinus/jobs?departement=Cucina",
-   "https://www.bigmammagroup.com/joinus/jobs?departement=Pizzeria",
-   "https://www.bigmammagroup.com/joinus/jobs?departement=Floor",
-   "https://www.bigmammagroup.com/joinus/jobs?departement=Bar"
-  ],
-  "rss": "no: 404 Client Error: Not Found for url: https://www.bigmammagro",
-  "maps": [
-   "https://www.bigmammagroup.com/sitemap.xml"
-  ],
-  "map_total": 845,
-  "map_city": 0,
-  "map_sample": [
-   "https://www.bigmammagroup.com/",
-   "https://www.bigmammagroup.com/air-conditioned-restaurant-barcelona",
-   "https://www.bigmammagroup.com/air-conditioned-restaurant-berlin",
-   "https://www.bigmammagroup.com/air-conditioned-restaurant-birmingham"
-  ]
+  "name": "Alsea",
+  "page": "https://empleo.alsea.es/",
+  "error": "HTTPSConnectionPool(host='empleo.alsea.es', port=443): Max retries exceeded with url: /robots.txt (Caused by NameResolutionError(\"HTTPSConnection(host",
+  "rss": "no: HTTPSConnectionPool(host='empleo.alsea.es', port=443): Max r",
+  "map_error": "HTTPSConnectionPool(host='empleo.alsea.es', port=443): Max retries exceeded with url: /robots.txt (C"
  },
  {
-  "name": "El Nacional",
-  "page": "https://www.elnacionalbcn.com/ofertas-trabajo/",
-  "final": "https://www.elnacionalbcn.com/ofertas-trabajo/",
-  "size": 111250,
-  "systems": {},
-  "ld": 0,
-  "links": [
-   "https://www.elnacionalbcn.com/ofertas-trabajo/",
-   "https://www.elnacionalbcn.com/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.elnacionalbcn.com%2Fofertas-trabajo%2F",
-   "https://www.elnacionalbcn.com/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.elnacionalbcn.com%2Fofertas-trabajo%2F&",
-   "https://www.elnacionalbcn.com/ca/ofertes-feina/",
-   "https://www.elnacionalbcn.com/en/careers/",
-   "https://www.elnacionalbcn.com/oferta-trabajo/%f0%9f%94%a5-te-apasiona-la-carne-unete-a-la-sala-de-la-braseria-como-ayudante-de-camarero/",
-   "https://www.elnacionalbcn.com/oferta-trabajo/%f0%9f%8d%b8-te-apasiona-el-mundo-de-la-cocteleria-esta-barra-es-tu-escenario/",
-   "https://www.elnacionalbcn.com/oferta-trabajo/%f0%9f%8d%b7-te-gusta-el-mundo-del-vino-la-cerveza-y-el-jamon-iberico-esta-barra-es-para-ti/",
-   "https://www.elnacionalbcn.com/oferta-trabajo/%f0%9f%a5%97-te-gustaria-trabajar-en-la-parada-como-ayudante-de-camarero/",
-   "https://www.elnacionalbcn.com/oferta-trabajo/%f0%9f%8d%a4-unete-a-la-taperia-como-ayudante-de-camarero/",
-   "https://www.elnacionalbcn.com/oferta-trabajo/%f0%9f%8d%bd%ef%b8%8f-unete-a-la-sala-de-la-llotja-como-ayudante-de-camarero/"
-  ],
-  "rss": "no: 404 Client Error: Not Found for url: https://www.elnacionalb",
-  "maps": [
-   "https://www.elnacionalbcn.com/sitemap_index.xml"
-  ],
-  "map_total": 206,
-  "map_city": 0,
-  "map_sample": [
-   "https://www.elnacionalbcn.com/",
-   "https://www.elnacionalbcn.com/barra/barra-de-cervezas-pinchos/",
-   "https://www.elnacionalbcn.com/barra/barra-de-cocteles/",
-   "https://www.elnacionalbcn.com/barra/barra-de-ostras/"
-  ]
+  "name": "Areas",
+  "page": "https://careers.areas.com/",
+  "error": "HTTPSConnectionPool(host='careers.areas.com', port=443): Max retries exceeded with url: /robots.txt (Caused by NameResolutionError(\"HTTPSConnection(ho",
+  "rss": "no: HTTPSConnectionPool(host='careers.areas.com', port=443): Max",
+  "map_error": "HTTPSConnectionPool(host='careers.areas.com', port=443): Max retries exceeded with url: /robots.txt "
  },
  {
-  "name": "Five Guys",
-  "page": "https://empleo.fiveguys.es/",
-  "final": "https://empleo.fiveguys.es/",
-  "size": 84628,
-  "systems": {
-   "teamtailor": "fiveguys-1713953085"
-  },
-  "ld": 0,
-  "links": [
-   "https://empleo.fiveguys.es/jobs.rss",
-   "https://assets-aws.teamtailor-cdn.com/assets/careersite/Roboto-latin-basic-739f7cad.woff2",
-   "https://assets-aws.teamtailor-cdn.com/assets/careersite/Inter-latin-basic-1cec9a00.woff2",
-   "https://empleo.fiveguys.es/cookie-policy",
-   "https://empleo.fiveguys.es/",
-   "https://empleo.fiveguys.es/pages/nuestra-historia",
-   "https://empleo.fiveguys.es/pages/nuestros-valores",
-   "https://empleo.fiveguys.es/pages/carrera",
-   "https://empleo.fiveguys.es/jobs",
-   "https://empleo.fiveguys.es/connect/login",
-   "https://empleo.fiveguys.es/connect",
-   "https://empleo.fiveguys.es/jobs/8957227-payroll-manager-temporal",
-   "https://empleo.fiveguys.es/jobs/8895183-beca-en-recursos-humanos-administracion-de-personal",
-   "https://empleo.fiveguys.es/jobs/8883775-subgerente-de-restaurante-mallorca",
-   "https://empleo.fiveguys.es/jobs/8883736-subgerente-de-restaurante-marbella",
-   "https://empleo.fiveguys.es/jobs/8883668-encargado-a-de-turno-marbella",
-   "https://empleo.fiveguys.es/jobs/8883588-encargado-a-de-turno-barcelona",
-   "https://empleo.fiveguys.es/jobs/8883557-subgerente-de-restaurante-barcelona",
-   "https://empleo.fiveguys.es/jobs/8840990-talent-partner",
-   "https://empleo.fiveguys.es/jobs/8834069-personal-de-equipo-de-restaurante-la-vaguada",
-   "https://empleo.fiveguys.es/data-privacy",
-   "https://www.teamtailor.com/?utm_campaign=poweredby&amp;utm_content=empleo.fiveguys.es&amp;utm_medium=referral&amp;utm_source=career-site"
-  ],
-  "rss": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<rss version=\"2.0\" xmlns:tt=\"https://team",
-  "maps": [
-   "https://empleo.fiveguys.es/sitemap.xml"
-  ],
-  "map_total": 32,
-  "map_city": 4,
-  "map_sample": [
-   "https://empleo.fiveguys.es/jobs/8507358-encargado-a-de-turno-de-restaurante-madrid",
-   "https://empleo.fiveguys.es/jobs/8883588-encargado-a-de-turno-barcelona",
-   "https://empleo.fiveguys.es/jobs/8303805-subgerente-de-restaurante-madrid",
-   "https://empleo.fiveguys.es/jobs/8883557-subgerente-de-restaurante-barcelona"
-  ],
-  "sample_ld": [
-   [
-    "Encargado/a de turno de Restaurante - MADRID",
-    "Madrid, Madrid, ES"
-   ]
-  ]
+  "name": "B&B",
+  "page": "https://careers.hotelbb.com/",
+  "error": "HTTPSConnectionPool(host='careers.hotelbb.com', port=443): Max retries exceeded with url: /robots.txt (Caused by NameResolutionError(\"HTTPSConnection(",
+  "rss": "no: HTTPSConnectionPool(host='careers.hotelbb.com', port=443): M",
+  "map_error": "HTTPSConnectionPool(host='careers.hotelbb.com', port=443): Max retries exceeded with url: /robots.tx"
  },
  {
-  "name": "Libere",
-  "page": "https://alliron.teamtailor.com/",
-  "final": "https://alliron.teamtailor.com/",
-  "size": 71428,
-  "systems": {
-   "teamtailor": "alliron"
-  },
-  "ld": 0,
-  "links": [
-   "https://alliron.teamtailor.com/jobs.rss",
-   "https://assets-aws.teamtailor-cdn.com/assets/careersite/Roboto-latin-basic-739f7cad.woff2",
-   "https://assets-aws.teamtailor-cdn.com/assets/careersite/Inter-latin-basic-1cec9a00.woff2",
-   "https://alliron.teamtailor.com/jobs",
-   "https://alliron.teamtailor.com/jobs/8898827-practicas-departamento-legal",
-   "https://alliron.teamtailor.com/jobs/8836446-hospitality-hero-12h-semana",
-   "https://alliron.teamtailor.com/jobs/8825747-tecnico-a-de-mantenimiento",
-   "https://alliron.teamtailor.com/jobs/8551102-breakfast-operations-assistant-18-horas-semana",
-   "https://alliron.teamtailor.com/jobs/8546237-sales-intern",
-   "https://www.teamtailor.com/?utm_campaign=poweredby&amp;utm_content=alliron.teamtailor.com&amp;utm_medium=referral&amp;utm_source=career-site"
-  ],
-  "rss": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<rss version=\"2.0\" xmlns:tt=\"https://team",
-  "maps": [
-   "https://alliron.teamtailor.com/sitemap.xml"
-  ],
-  "map_total": 26,
-  "map_city": 0,
-  "map_sample": [
-   "https://alliron.teamtailor.com/",
-   "https://alliron.teamtailor.com/cookie-policy",
-   "https://alliron.teamtailor.com/data-privacy",
-   "https://alliron.teamtailor.com/jobs"
-  ]
+  "name": "Generator",
+  "page": "https://careers.staygenerator.com/",
+  "error": "HTTPSConnectionPool(host='careers.staygenerator.com', port=443): Max retries exceeded with url: /robots.txt (Caused by NameResolutionError(\"HTTPSConne",
+  "rss": "no: HTTPSConnectionPool(host='careers.staygenerator.com', port=4",
+  "map_error": "HTTPSConnectionPool(host='careers.staygenerator.com', port=443): Max retries exceeded with url: /rob"
  },
  {
-  "name": "Metropolitan",
-  "page": "https://jobs.clubmetropolitan.com/",
-  "final": "https://jobs.clubmetropolitan.com/",
-  "size": 80032,
-  "systems": {},
-  "ld": 0,
-  "links": [
-   "https://jobs.clubmetropolitan.com/",
-   "https://jobs.clubmetropolitan.com/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fjobs.clubmetropolitan.com%2F",
-   "https://jobs.clubmetropolitan.com/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fjobs.clubmetropolitan.com%2F&",
-   "https://jobs.clubmetropolitan.com/wp-json/",
-   "https://jobs.clubmetropolitan.com/wp-json/wp/v2/pages/14",
-   "https://jobs.clubmetropolitan.com/xmlrpc.php?rsd",
-   "https://jobs.clubmetropolitan.com/oferta/esteticista-tecnico-a-belleza-metropolitan-barcelona/",
-   "https://jobs.clubmetropolitan.com/oferta/tecnico-de-mantenimiento-metropolitan-sevilla/",
-   "https://jobs.clubmetropolitan.com/oferta/recepcionista-atencion-al-cliente-metropolitan-eurobuilding/",
-   "https://jobs.clubmetropolitan.com/oferta/recepcionista-atencion-al-cliente-metropolitan-barcelona/",
-   "https://jobs.clubmetropolitan.com/oferta/ayudante-de-cocina-temporal-metropolitan-san-sebastian/",
-   "https://jobs.clubmetropolitan.com/oferta/fisioterapeuta-metropolitan-gijon/",
-   "https://jobs.clubmetropolitan.com/oferta/tecnico-de-mantenimiento-metropolitan-barcelona/",
-   "https://jobs.clubmetropolitan.com/oferta/esteticista-tecnico-a-belleza-metropolitan-sant-just/",
-   "https://jobs.clubmetropolitan.com/oferta/esteticista-tecnico-a-belleza-metropolitan-iradier/",
-   "https://jobs.clubmetropolitan.com/oferta/tecnico-de-mantenimiento-metropolitan-iradier/",
-   "https://jobs.clubmetropolitan.com/oferta/camarero-a-fines-de-semana-y-festivos-metropolitan-iradier/",
-   "https://jobs.clubmetropolitan.com/oferta/fisioterapeuta-metropolitan-iradier/",
-   "https://jobs.clubmetropolitan.com/oferta/tecnico-a-contable-metropolitan-barcelona-2/",
-   "https://jobs.clubmetropolitan.com/oferta/cocinero-a-temporal-metropolitan-iradier/",
-   "https://jobs.clubmetropolitan.com/oferta/responsable-de-mantenimiento-metropolitan-san-sebastian/",
-   "https://jobs.clubmetropolitan.com/oferta/tecnico-a-belleza-esteticista-metropolitan-barcelona/",
-   "https://jobs.clubmetropolitan.com/oferta/tecnico-a-contable-metropolitan-barcelona/",
-   "https://jobs.clubmetropolitan.com/oferta/fisioterapeuta-metropolitan-barcelona/",
-   "https://jobs.clubmetropolitan.com/oferta/fisioterapeuta-metropolitan-badalona/"
-  ],
-  "rss": "no: 404 Client Error: Not Found for url: https://jobs.clubmetrop",
-  "maps": [
-   "https://jobs.clubmetropolitan.com/sitemap_index.xml"
-  ],
-  "map_total": 26,
-  "map_city": 7,
-  "map_sample": [
-   "https://jobs.clubmetropolitan.com/oferta/fisioterapeuta-metropolitan-barcelona/",
-   "https://jobs.clubmetropolitan.com/oferta/tecnico-de-mantenimiento-metropolitan-barcelona/",
-   "https://jobs.clubmetropolitan.com/oferta/tecnico-a-contable-metropolitan-barcelona/",
-   "https://jobs.clubmetropolitan.com/oferta/tecnico-a-contable-metropolitan-barcelona-2/"
-  ],
-  "sample_ld": []
- },
- {
-  "name": "Serunion",
-  "page": "https://serunion.elior.com/trabaja-con-nostros/ofertas-de-empleo",
-  "final": "https://serunion.elior.com/trabaja-con-nostros/ofertas-de-empleo",
-  "size": 99192,
-  "systems": {},
-  "ld": 0,
-  "links": [
-   "http://serunion.elior.com/trabaja-con-nostros/ofertas-de-empleo",
-   "https://serunion.elior.com/trabaja-con-nostros/ofertas-de-empleo",
-   "https://careers-serunion-singularis-derichebourg.velorahr.com/es/register/279",
-   "https://serunion.elior.com/trabaja-con-nostros/ofertas-de-empleo/cocineroa-residencia?back_url=%2Ftrabaja-con-nostros%2Fofertas-de-empleo",
-   "https://serunion.elior.com/trabaja-con-nostros/ofertas-de-empleo/auxiliar-servicio-domicilio-0?back_url=%2Ftrabaja-con-nostros%2Fofertas-de-empleo",
-   "https://serunion.elior.com/trabaja-con-nostros/ofertas-de-empleo/dietista-1?back_url=%2Ftrabaja-con-nostros%2Fofertas-de-empleo",
-   "https://serunion.elior.com/trabaja-con-nostros/ofertas-de-empleo/auxiliar-de-colectividades-comedor-escolar-en-san-sebastian-de-los-reyes?back_url=%2Ftrabaja-con-nostros%2Fofertas-de-empleo",
-   "https://serunion.elior.com/trabaja-con-nostros/ofertas-de-empleo/monitora-comedor-escolar-en-toledo?back_url=%2Ftrabaja-con-nostros%2Fofertas-de-empleo",
-   "https://serunion.elior.com/trabaja-con-nostros/ofertas-de-empleo/referent-atelier-legumerie-mornant-cdd-de-6mois-hf?back_url=%2Ftrabaja-con-nostros%2Fofertas-de-empleo",
-   "https://serunion.elior.com/trabaja-con-nostros/ofertas-de-empleo/maitre-dhotel-fh?back_url=%2Ftrabaja-con-nostros%2Fofertas-de-empleo",
-   "https://serunion.elior.com/trabaja-con-nostros/ofertas-de-empleo/second-de-cuisine-ouest-lyonnais-hf?back_url=%2Ftrabaja-con-nostros%2Fofertas-de-empleo",
-   "https://careers.elior-na.com/job/Baton-Rouge-Registered-Dietitian-LA-70817/1381201657/?feedId=433457",
-   "https://careers.elior-na.com/job/Harvey-Production-Supervisor-LA-70058/1381206257/?feedId=433457",
-   "https://serunion.elior.com/trabaja-con-nostros/ofertas-de-empleo/second-de-cuisine-hf-5?back_url=%2Ftrabaja-con-nostros%2Fofertas-de-empleo",
-   "https://careers.elior-na.com/job/Billings-Cook-MT-59101/1381213257/?feedId=433457",
-   "https://serunion.elior.com/trabaja-con-nostros/ofertas-de-empleo/chef-gerant-hf-11?back_url=%2Ftrabaja-con-nostros%2Fofertas-de-empleo",
-   "https://careers.elior-na.com/job/Albany-Cook-Supervisor-OR-97322/1381215957/?feedId=433457",
-   "https://serunion.elior.com/trabaja-con-nostros/ofertas-de-empleo/casual-barista-0?back_url=%2Ftrabaja-con-nostros%2Fofertas-de-empleo",
-   "https://serunion.elior.com/trabaja-con-nostros/ofertas-de-empleo?page=0",
-   "https://serunion.elior.com/trabaja-con-nostros/ofertas-de-empleo?page=1",
-   "https://serunion.elior.com/trabaja-con-nostros/ofertas-de-empleo?page=2",
-   "https://serunion.elior.com/trabaja-con-nostros/ofertas-de-empleo?page=3",
-   "https://serunion.elior.com/trabaja-con-nostros/ofertas-de-empleo?page=4",
-   "https://serunion.elior.com/trabaja-con-nostros/ofertas-de-empleo?page=5",
-   "https://serunion.elior.com/trabaja-con-nostros/ofertas-de-empleo?page=6"
-  ],
-  "rss": "no: 404 Client Error: Not Found for url: https://serunion.elior.",
-  "maps": [
-   "https://serunion.elior.com/sitemap.xml"
-  ],
-  "map_total": 534,
-  "map_city": 0,
-  "map_sample": [
-   "https://serunion.elior.com/",
-   "https://serunion.elior.com/Aviso-Legal",
-   "https://serunion.elior.com/acciones-medioambientales-serunion",
-   "https://serunion.elior.com/actualidad"
-  ]
- },
- {
-  "name": "Aspasios",
-  "page": "https://aspasios.factorial.es/",
-  "error": "404 Client Error: Not Found for url: https://aspasios.factorial.es/",
-  "rss": "no: 503 Server Error: Service Unavailable for url: https://aspas",
-  "maps": [
-   "https://aspasios.factorial.es/sitemap.xml"
-  ],
-  "map_error": "404 Client Error: Not Found for url: https://aspasios.factorial.es/sitemap.xml"
- },
- {
-  "name": "Melia",
-  "page": "https://careers.melia.com/",
-  "final": "https://careers.melia.com/",
-  "size": 128771,
-  "systems": {
-   "successfactors": "rmkcdn.successfactors.com"
-  },
-  "ld": 0,
-  "links": [
-   "https://careers.melia.com/",
-   "https://careers.melia.com/content/Nuestra-cultura/?locale=es_ES",
-   "https://careers.melia.com/content/Historias-Inspiradoras/?locale=es_ES",
-   "https://meliahotelsinternational.valhalla12.stage.jobs2web.com/?locale=es_ES",
-   "https://careers.melia.com/go/Estudiantes-&amp;-reci%C3%A9n-graduados/8860901/",
-   "https://careers.melia.com/go/Profesionales-de-hotel/8861001/",
-   "https://careers.melia.com/go/Direcci%C3%B3n-de-Hotel/8861101/",
-   "https://careers.melia.com/go/Oficinas-corporativas/8861201/",
-   "https://careers.melia.com/content/Oportunidades-por-destino/?locale=es_ES",
-   "https://careers.melia.com/content/Protege-tu-candidatura/?locale=es_ES",
-   "https://careers.melia.com/?locale=de_DE",
-   "https://careers.melia.com/?locale=en_US",
-   "https://careers.melia.com/?locale=es_ES",
-   "https://careers.melia.com/?locale=fr_FR",
-   "https://careers.melia.com/?locale=it_IT",
-   "https://careers.melia.com/?locale=pt_BR",
-   "https://careers.melia.com/go/Estudiantes-&-reci%C3%A9n-graduados/8860901/",
-   "https://www.instagram.com/meliacareers/",
-   "https://meliahotelsinternational.valhalla12.stage.jobs2web.com/content/Historias-Inspiradoras/?locale=es_ES",
-   "https://careers.melia.com/content/Politica-de-Privacidad-de-Datos/?locale=es_ES"
-  ],
-  "rss": "<!DOCTYPE html>\n<html class=\"html5\" xml:lang=\"es-ES\" lang=\"es-ES\" xmlns=\"http://",
-  "maps": [
-   "https://careers.melia.com/sitemap.xml"
-  ],
-  "map_total": 423,
-  "map_city": 39,
-  "map_sample": [
-   "https://careers.melia.com/job/Barcelona-Sales-Trainee-Barcelona/1411892833/",
-   "https://careers.melia.com/job/Madrid-Luggage-porter-Melia-Barajas/1464731633/",
-   "https://careers.melia.com/job/Madrid-Guest-Experience-Trainee-Gran-Meli%C3%A1-Palacio-de-los-Duques/1461884633/",
-   "https://careers.melia.com/job/Barcelona-Guest-Service-Line-Agent-Torre-Melina-A-Gran-Meli%C3%A1-Hotel/1367645633/"
-  ],
-  "sample_ld": []
- },
- {
-  "name": "Accor",
-  "page": "https://careers.accor.com/",
-  "final": "https://careers.accor.com/",
-  "size": 521032,
-  "systems": {},
-  "ld": 0,
-  "links": [
-   "https://careers.accor.com/",
-   "https://careers.accor.com/privacy-policy",
-   "https://careers.accor.com/global/en/grow-create-your-path",
-   "https://careers.accor.com/global/en/accor-tech-digital",
-   "https://careers.accor.com/accor-at-a-glance",
-   "https://careers.accor.com/why-join-accor",
-   "https://careers.accor.com/be-all-you-are",
-   "https://careers.accor.com/grow-create-your-path",
-   "https://careers.accor.com/work-with-purpose",
-   "https://careers.accor.com/enjoy-and-feel-valued",
-   "https://careers.accor.com/global/en/jobs?options=251%2C252%2C192%2C3%2C5%2C251%2C252%2C192%2C3%2C5&page=1&ln=&la=0&lo=0&lr=1&li=",
-   "https://careers.accor.com/global/en/blogs/2026-6/inspiring-the-next-generation-of-hospitality-talent",
-   "https://careers.accor.com/student-opportunities",
-   "https://careers.accor.com/graduate-opportunities",
-   "https://careers.accor.com/student-challenges",
-   "https://careers.accor.com/global/en/jobs?q=&options=201,&page=1&la=0&lo=0&lr=1",
-   "https://careers.accor.com/emblems-collection",
-   "https://careers.accor.com/fairmont",
-   "https://careers.accor.com/mgallery-collection",
-   "https://careers.accor.com/orient-express",
-   "https://careers.accor.com/raffles",
-   "https://careers.accor.com/sofitel",
-   "https://careers.accor.com/global/en/jobs?q=&options=194,&page=1&la=0&lo=0&lr=1",
-   "https://careers.accor.com/global/en/jobs?q=&options=195,&page=1&la=0&lo=0&lr=1",
-   "https://careers.accor.com/global/en/jobs?q=&options=204,&page=1&la=0&lo=0&lr=1"
-  ],
-  "rss": "no: 404 Client Error: Not Found for url: https://careers.accor.c",
-  "maps": [
-   "https://careers.accor.com/sitemap.xml",
-   "https://careers.accor.com/vacanciessitemap.xml",
-   "https://careers.accor.com/contentsitemap.xml"
-  ],
-  "map_total": 6351,
-  "map_city": 36,
-  "map_sample": [
-   "https://careers.accor.com/global/en/job/sales-internship-in-sofitel-barcelona-skipper-barcelona-spain-jid-87383",
-   "https://careers.accor.com/global/en/job/front-office-internship-in-sofitel-barcelona-skipper-barcelona-spain-jid-87387",
-   "https://careers.accor.com/global/en/job/luxury-reservation-consultant-full-time-french-speaker-in-barcelona-spain-jid-119163",
-   "https://careers.accor.com/global/en/job/event-planner-novotel-barcelona-city-in-novotel-barcelona-city-barcelona-spain-jid-41765"
-  ],
-  "sample_ld": [
-   [
-    "Sales Internship",
-    "Sofitel Barcelona Skipper, Barcelona, Spain"
-   ]
-  ]
- },
- {
-  "name": "Hyatt",
-  "page": "https://careers.hyatt.com/",
+  "name": "Saona",
+  "page": "https://empleo.gruposaona.com/",
   "error": "the site would not show its rules for bots today (answer 403)",
   "rss": "no: the site would not show its rules for bots today (answer 403",
   "maps": [
-   "https://careers.hyatt.com/sitemap.xml"
+   "https://empleo.gruposaona.com/sitemap.xml"
   ],
   "map_error": "the site would not show its rules for bots today (answer 403)"
  },
  {
-  "name": "IHG",
-  "page": "https://careers.ihg.com/",
-  "error": "the site would not show its rules for bots today (answer 403)",
-  "rss": "no: the site would not show its rules for bots today (answer 403",
-  "maps": [
-   "https://careers.ihg.com/sitemap.xml"
-  ],
-  "map_error": "the site would not show its rules for bots today (answer 403)"
- },
- {
-  "name": "Marriott",
-  "page": "https://careers.marriott.com/",
-  "final": "https://careers.marriott.com/",
-  "size": 613523,
-  "systems": {
-   "oracle": "ejwl.fa.us2.oraclecloud.com"
-  },
+  "name": "Kempinski",
+  "page": "https://careers.kempinski.com/",
+  "final": "https://careers.kempinski.com/",
+  "size": 79210,
+  "systems": {},
   "ld": 0,
   "links": [
-   "https://careers.marriott.com/",
-   "https://careers.marriott.com/ar/",
-   "https://careers.marriott.com/de/",
-   "https://careers.marriott.com/es/",
-   "https://careers.marriott.com/fr/",
-   "https://careers.marriott.com/it/",
-   "https://careers.marriott.com/ja/",
-   "https://careers.marriott.com/ko/",
-   "https://careers.marriott.com/pl/",
-   "https://careers.marriott.com/prs/",
-   "https://careers.marriott.com/pt/",
-   "https://careers.marriott.com/ru/",
-   "https://careers.marriott.com/th/",
-   "https://careers.marriott.com/tr/",
-   "https://careers.marriott.com/uk/",
-   "https://careers.marriott.com/zh/",
-   "https://careers.marriott.com/zh-cn/",
-   "https://careers.marriott.com/zh-hk/",
-   "https://careers.marriott.com/el/",
-   "https://careers.marriott.com/id/",
-   "https://careers.marriott.com/vi/",
-   "https://careers.marriott.com/career-journeys/",
-   "https://careers.marriott.com/career-journeys/hotel/",
-   "https://careers.marriott.com/career-journeys/corporate/",
-   "https://careers.marriott.com/career-journeys/flex-talent-solutions/"
+   "https://careers.kempinski.com/_next/static/media/HeleneHess-Regular.2173c10d.woff2",
+   "https://careers.kempinski.com/",
+   "https://careers.kempinski.com/content/download/65097/1790122?version=3&amp;inline=1",
+   "https://careers.kempinski.com/who-we-are",
+   "https://careers.kempinski.com/where-we-are",
+   "https://careers.kempinski.com/culture-values",
+   "https://careers.kempinski.com/training-development",
+   "https://www.instagram.com/kempinski.careers/",
+   "https://careers.kempinski.com/students-and-graduates"
   ],
-  "rss": "no: 404 Client Error: Not Found for url: https://careers.marriot",
+  "rss": "<!DOCTYPE html><html lang=\"en\" data-critters-container><head><meta charset=\"utf-",
   "maps": [
-   "https://careers.marriott.com/sitemap.xml"
+   "https://www.kempinski.com/sitemap.xml"
   ],
-  "map_total": 24718,
-  "map_city": 70,
-  "map_sample": [
-   "https://careers.marriott.com/es/agente-whatever-whenever-operador-a-telefónico-a-w-barcelona/job/P1-7796025-0",
-   "https://careers.marriott.com/es/mgr-sales-i-renaissance-barcelona/job/P1-7924083-0",
-   "https://careers.marriott.com/fr/bellman-the-barcelona-edition/job/P1-8035911-0",
-   "https://careers.marriott.com/es/cook-renaissance-barcelona/job/P1-7924001-0"
-  ],
-  "sample_ld": [
-   [
-    "Agente Whatever/Whenever (Operador/a Telefónico/a) - W Barcelona",
-    "Barcelona, Barce, ES"
-   ]
-  ]
+  "map_error": "site map too large"
  },
  {
-  "name": "Radisson",
-  "page": "https://careers.radissonhotels.com/",
-  "error": "the site would not show its rules for bots today (answer 403)",
-  "rss": "no: the site would not show its rules for bots today (answer 403",
-  "maps": [
-   "https://careers.radissonhotels.com/sitemap.xml"
-  ],
-  "map_error": "the site would not show its rules for bots today (answer 403)"
- },
- {
-  "name": "H10",
-  "page": "https://empleo.h10hotels.com/",
-  "error": "HTTPSConnectionPool(host='empleo.h10hotels.com', port=443): Max retries exceeded with url: /robots.txt (Caused by NameResolutionError(\"HTTPSConnection",
-  "rss": "no: HTTPSConnectionPool(host='empleo.h10hotels.com', port=443): ",
-  "map_error": "HTTPSConnectionPool(host='empleo.h10hotels.com', port=443): Max retries exceeded with url: /robots.t"
- },
- {
-  "name": "Quique Dacosta",
-  "page": "https://quiquedacosta.es/unete/",
-  "final": "https://quiquedacosta.es/unete/",
-  "size": 165997,
+  "name": "Andilana",
+  "page": "https://www.andilana.com/trabaja-con-nosotros/",
+  "final": "https://andilana.com/trabaja-con-nosotros/",
+  "size": 111068,
   "systems": {},
-  "ld": 8,
-  "links": [
-   "https://quiquedacosta.es/oferta/curso-maralba/",
-   "https://quiquedacosta.es/oferta/practicas-con-convenio/",
-   "https://quiquedacosta.es/oferta/curso-fundeum/",
-   "https://quiquedacosta.es/oferta/cocinero-a-llisa-negra/",
-   "https://quiquedacosta.es/oferta/cocinero-a-2/",
-   "https://quiquedacosta.es/oferta/ayudante-camarero-a-parcial/",
-   "https://quiquedacosta.es/oferta/grupo-quique-dacosta/",
-   "https://quiquedacosta.es/oferta/jefe-de-rango-flores-raras/"
-  ],
-  "rss": "no: 404 Client Error: Not Found for url: https://quiquedacosta.e",
+  "ld": 0,
+  "links": [],
+  "rss": "<!doctype html>\n<html lang=\"es-ES\">\n<head>\n\t<meta charset=\"UTF-8\">\n\t<meta name=\"",
   "maps": [
-   "https://quiquedacosta.es/sitemap_index.xml"
+   "https://andilana.com/sitemap_index.xml"
   ],
-  "map_total": 132,
+  "map_total": 149,
   "map_city": 0,
   "map_sample": [
-   "https://quiquedacosta.es/",
-   "https://quiquedacosta.es/blog/",
-   "https://quiquedacosta.es/boutique/",
-   "https://quiquedacosta.es/boutique/cervezas/"
+   "https://andilana.com/",
+   "https://andilana.com/andilana/",
+   "https://andilana.com/author/admin/",
+   "https://andilana.com/aviso-legal/"
   ]
  }
 ]
