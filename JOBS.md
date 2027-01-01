@@ -1,6 +1,6 @@
 # Hospitality management jobs: Madrid and Barcelona
 
-Last run: 2027-01-01 18:23 (Madrid time). **72 open jobs**, 72 new today. Employers connected: 59. Failed today: 3. Check yourself: 20.
+Last run: 2027-01-01 18:25 (Madrid time). **73 open jobs**, 73 new today. Employers connected: 60. Failed today: 0. Check yourself: 26.
 
 Tap a title to open the page where you apply. Stars and Michelin: not confirmed unless shown.
 
@@ -33,12 +33,14 @@ Tap a title to open the page where you apply. Stars and Michelin: not confirmed 
 - [Assistant Front Office Manager - Barcelona](https://www.careers-page.com/yurbbanhospitalitygroup/job/5W78X4W3)  
   Yurbban Hospitality · Barcelona · Assistant manager · Front office and guest relations · **NEW**
 
-## F&B management (14)
+## F&B management (15)
 
 - [Jefe/a de Bares](https://cataloniahotels.teamtailor.com/jobs/8948118-jefe-a-de-bares)  
   Catalonia Hotels & Resorts · Barcelona · Head of department · Bars · **NEW**
 - [Maitre](https://cataloniahotels.teamtailor.com/jobs/8573188-maitre)  
   Catalonia Hotels & Resorts · Madrid + Barcelona · Head of department · F&B and restaurants · **NEW**
+- [Jefe de sala / encargados](https://empleo.confuego.es/ofertas-trabajo/jefe-de-sala-encargados-oven/)  
+  Grupo ConFuego (Ôven, Pizzart, SteakBurger) · Madrid · Head of department · F&B and restaurants · **NEW**
 - [Maitre de restaurante](https://ofertas.gruposagardi.com/jobs/maitre-de-restaurante)  
   Grupo Sagardi · Barcelona · Head of department · F&B and restaurants · **NEW**
 - [Encargado/a de restaurante Ribs Alcalá Magna](https://eatout.viterbit.site/encargado-a-de-restaurante-ribs-alcala-magna-kriSD4rnyzBB/)  
@@ -140,8 +142,6 @@ Tap a title to open the page where you apply. Stars and Michelin: not confirmed 
   Big Mamma · Madrid · To review · F&B and restaurants · **NEW**
 - [Gestor Eventos hotel (media jornada)](https://cataloniahotels.teamtailor.com/jobs/8116019-gestor-eventos-hotel-media-jornada)  
   Catalonia Hotels & Resorts · Barcelona · To review · Events and banqueting · **NEW**
-- [Gestor/a de Apartamentos Corporativos Madrid](https://join.com/companies/caterina/17032938-gestor-a-de-apartamentos-corporativos-madrid)  
-  Caterina · Madrid · To review · F&B and restaurants · **NEW**
 - [Coordinador/a de Eventos - Leonardo Royal Hotel Madrid Valdebebas](https://leonardo-hotels.viterbit.site/coordinador-a-de-eventos-leonardo-royal-hotel-madrid-valdebebas-HJVEWT9i8HFW/)  
   Leonardo Hotels · Madrid · To review · Events and banqueting · **NEW**
 - [Breakfast Operations Assistant 18 horas/semana](https://alliron.teamtailor.com/jobs/8551102-breakfast-operations-assistant-18-horas-semana)  
@@ -150,6 +150,8 @@ Tap a title to open the page where you apply. Stars and Michelin: not confirmed 
   Meliá (Gran Meliá, ME, Meliá, INNSiDE) · Madrid · To review · Events and banqueting · **NEW**
 - [Conference Executive](https://careers.accor.com/global/en/job/conference-executive-in-sls-barcelona-barcelona-spain-jid-120181)  
   Accor (Sofitel, SLS, Hoxton, Novotel...) · Barcelona · To review · Other · **NEW**
+- [Gestor/a de Apartamentos Corporativos Madrid](https://join.com/companies/caterina/17032938-gestor-a-de-apartamentos-corporativos-madrid)  
+  Caterina · Madrid · To review · Other · **NEW**
 - [Coordinador/a de Grupos - Eurostars Grand Marina 5\*](https://jobs.grupohotusa.com/job/Barcelona-Coordinadora-de-Grupos-Eurostars-Grand-Marina-5-Barc-Barcelona/1375862757/)  
   Eurostars / Grupo Hotusa · Barcelona · To review · Other · **NEW**
 - [Guest Experience Expert - Renaissance Barcelona](https://careers.marriott.com/guest-experience-expert-renaissance-barcelona/job/P1-8047623-0)  
@@ -163,11 +165,6 @@ Tap a title to open the page where you apply. Stars and Michelin: not confirmed 
 - [Junior Development Manager Support (Hospitality / Hotels)](https://urban-input-group-sl.jobs.personio.com/job/2707797)  
   Urban Input Group · Barcelona · To review · Other · **NEW**
 
-## Failed today (their jobs are not closed)
-
-- Barceló Hotel Group: barcelo.wd3.myworkdayjobs.com refused the bot (429)
-- Grupo El Paraguas (Amazónico, Ten Con Ten): the site would not show its rules for bots today (answer 429)
-- Meininger Hotels: meiningerhotels.wd103.myworkdayjobs.com refused the bot (429)
 
 ## Check yourself
 
@@ -176,6 +173,7 @@ Tap a title to open the page where you apply. Stars and Michelin: not confirmed 
 - [DO & CO](https://careers.smartrecruiters.com/DOCO1): its job system tells bots to stay out
 - [Relais & Châteaux](https://careers.smartrecruiters.com/RelaisChateaux): its job system tells bots to stay out
 - [Mandarin Oriental](https://careers.mandarinoriental.com): the site refuses to show its rules for bots, so the bot stays out
+- [Barceló Hotel Group](https://barcelo.wd3.myworkdayjobs.com/es/Barcelo_Careers): the site refuses the bot
 - [Derby Hotels (Claris, Urban, Villa Real)](https://derbyhotels.epreselec.com/Ofertas/Ofertas.aspx): the page is protected by a CAPTCHA
 - [ILUNION Hotels](https://ilunion.epreselec.com/Ofertas/Ofertas.aspx): the page is protected by a CAPTCHA
 - [Compass Group](https://compassgroup.epreselec.com/Ofertas/Ofertas.aspx): the page is protected by a CAPTCHA
@@ -191,3 +189,8 @@ Tap a title to open the page where you apply. Stars and Michelin: not confirmed 
 - [Azotea Grupo](https://azoteagrupo.epreselec.com): the page is protected by a CAPTCHA
 - [Sodexo](https://sodexo.epreselec.com): the page is protected by a CAPTCHA
 - [Nobu Hotel Barcelona](https://barcelona.nobuhotels.com/careers/): a fixed page the bot has not been set up for; it may be out of date
+- [Grupo El Paraguas (Amazónico, Ten Con Ten)](https://elparaguas.wd103.myworkdayjobs.com/es/External_Career_Site): the site refuses the bot
+- [Meininger Hotels](https://www.meininger-hotels.com/en/career/): its job system refuses the bot
+- [Ohla Hotels](https://www.ohlaboutiquehotels.com/es/trabaja-con-nosotros/): the jobs load inside the page, where the bot cannot see them
+- [La Martinuca](https://www.lamartinuca.com/trabaja-con-nosotros/): the jobs load inside the page, where the bot cannot see them
+- [Lamucca Company (La Pescadería)](https://www.lamuccacompany.com/trabaja-con-nosotros/): its jobs have no separate pages to link to

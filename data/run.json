@@ -1,30 +1,8 @@
 {
- "finished": "2027-01-01 18:23",
+ "finished": "2027-01-01 18:25",
  "started_by": "push",
- "connected": 59,
- "failed": [
-  {
-   "name": "Barceló Hotel Group",
-   "source": "sitemap:barcelo.wd3.myworkdayjobs.com",
-   "error": "barcelo.wd3.myworkdayjobs.com refused the bot (429)",
-   "blocked": true,
-   "tried": "2027-01-01"
-  },
-  {
-   "name": "Grupo El Paraguas (Amazónico, Ten Con Ten)",
-   "source": "sitemap:elparaguas.wd103.myworkdayjobs.com",
-   "error": "the site would not show its rules for bots today (answer 429)",
-   "blocked": true,
-   "tried": "2027-01-01"
-  },
-  {
-   "name": "Meininger Hotels",
-   "source": "sitemap:meiningerhotels.wd103.myworkdayjobs.com",
-   "error": "meiningerhotels.wd103.myworkdayjobs.com refused the bot (429)",
-   "blocked": true,
-   "tried": "2027-01-01"
-  }
- ],
+ "connected": 60,
+ "failed": [],
  "check_yourself": [
   {
    "name": "Radisson Hotel Group",
@@ -55,6 +33,12 @@
    "type": "Hotel chain",
    "check_yourself": "https://careers.mandarinoriental.com",
    "why": "the site refuses to show its rules for bots, so the bot stays out"
+  },
+  {
+   "name": "Barceló Hotel Group",
+   "type": "Hotel chain",
+   "check_yourself": "https://barcelo.wd3.myworkdayjobs.com/es/Barcelo_Careers",
+   "why": "the site refuses the bot"
   },
   {
    "name": "Derby Hotels (Claris, Urban, Villa Real)",
@@ -145,6 +129,36 @@
    "type": "Hotel",
    "check_yourself": "https://barcelona.nobuhotels.com/careers/",
    "why": "a fixed page the bot has not been set up for; it may be out of date"
+  },
+  {
+   "name": "Grupo El Paraguas (Amazónico, Ten Con Ten)",
+   "type": "Restaurant group",
+   "check_yourself": "https://elparaguas.wd103.myworkdayjobs.com/es/External_Career_Site",
+   "why": "the site refuses the bot"
+  },
+  {
+   "name": "Meininger Hotels",
+   "type": "Hotel chain",
+   "check_yourself": "https://www.meininger-hotels.com/en/career/",
+   "why": "its job system refuses the bot"
+  },
+  {
+   "name": "Ohla Hotels",
+   "type": "Hotel",
+   "check_yourself": "https://www.ohlaboutiquehotels.com/es/trabaja-con-nosotros/",
+   "why": "the jobs load inside the page, where the bot cannot see them"
+  },
+  {
+   "name": "La Martinuca",
+   "type": "Restaurant",
+   "check_yourself": "https://www.lamartinuca.com/trabaja-con-nosotros/",
+   "why": "the jobs load inside the page, where the bot cannot see them"
+  },
+  {
+   "name": "Lamucca Company (La Pescadería)",
+   "type": "Restaurant group",
+   "check_yourself": "https://www.lamuccacompany.com/trabaja-con-nosotros/",
+   "why": "its jobs have no separate pages to link to"
   }
  ],
  "known": [
@@ -168,6 +182,7 @@
   "greenhouse:thesocialhub",
   "join:caterina",
   "join:myspacebarcelona",
+  "links:confuego",
   "links:diverxo",
   "links:evenia",
   "links:sagardi",
@@ -267,14 +282,15 @@
   "links:streetxo": 0,
   "factorial:hotelopera": 0,
   "factorial:letsgo-company": 0,
-  "join:caterina": 2
+  "join:caterina": 2,
+  "links:confuego": 4
  },
- "open": 72,
- "new": 72,
+ "open": 73,
+ "new": 73,
  "closed_today": 0,
  "groups": {
   "Best match": 13,
-  "F&B management": 14,
+  "F&B management": 15,
   "Front office and operations": 7,
   "Supervisor jobs": 24,
   "To review": 14

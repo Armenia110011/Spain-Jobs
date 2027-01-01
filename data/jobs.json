@@ -375,6 +375,34 @@
   "status": "New"
  },
  {
+  "title": "Jefe de sala / encargados",
+  "company": "Grupo ConFuego (Ôven, Pizzart, SteakBurger)",
+  "group_name": "Grupo ConFuego (Ôven, Pizzart, SteakBurger)",
+  "city": "Madrid",
+  "level": "Head of department",
+  "department": "F&B and restaurants",
+  "employer_type": "Restaurant group",
+  "stars": "not confirmed",
+  "michelin": "not confirmed",
+  "luxury": false,
+  "group": 2,
+  "posted": "",
+  "place": "",
+  "url": "https://empleo.confuego.es/ofertas-trabajo/jefe-de-sala-encargados-oven/",
+  "sources": [
+   "links:confuego"
+  ],
+  "links": [
+   "https://empleo.confuego.es/ofertas-trabajo/jefe-de-sala-encargados-oven/",
+   "https://empleo.confuego.es/ofertas-trabajo/jefe-de-sala-encargados-pizzart/",
+   "https://empleo.confuego.es/ofertas-trabajo/jefe-de-sala-encargados-steakburger/",
+   "https://empleo.confuego.es/ofertas-trabajo/jefe-de-sala-encargados-superchulo/"
+  ],
+  "first_seen": "2027-01-01",
+  "last_seen": "2027-01-01",
+  "status": "New"
+ },
+ {
   "title": "Maitre de restaurante",
   "company": "Grupo Sagardi",
   "group_name": "Grupo Sagardi",
@@ -926,31 +954,6 @@
   "status": "New"
  },
  {
-  "title": "Gestor/a de Apartamentos Corporativos Madrid",
-  "company": "Caterina",
-  "group_name": "Caterina",
-  "city": "Madrid",
-  "level": "To review",
-  "department": "F&B and restaurants",
-  "employer_type": "Restaurant",
-  "stars": "not confirmed",
-  "michelin": "not confirmed",
-  "luxury": false,
-  "group": 4,
-  "posted": "2026-05-08T05:54:18.309Z",
-  "place": "Caterina Property Management",
-  "url": "https://join.com/companies/caterina/17032938-gestor-a-de-apartamentos-corporativos-madrid",
-  "sources": [
-   "join:caterina"
-  ],
-  "links": [
-   "https://join.com/companies/caterina/17032938-gestor-a-de-apartamentos-corporativos-madrid"
-  ],
-  "first_seen": "2027-01-01",
-  "last_seen": "2027-01-01",
-  "status": "New"
- },
- {
   "title": "Coordinador/a de Eventos - Leonardo Royal Hotel Madrid Valdebebas",
   "company": "Leonardo Hotels",
   "group_name": "Leonardo Hotels",
@@ -1045,6 +1048,31 @@
   ],
   "links": [
    "https://careers.accor.com/global/en/job/conference-executive-in-sls-barcelona-barcelona-spain-jid-120181"
+  ],
+  "first_seen": "2027-01-01",
+  "last_seen": "2027-01-01",
+  "status": "New"
+ },
+ {
+  "title": "Gestor/a de Apartamentos Corporativos Madrid",
+  "company": "Caterina",
+  "group_name": "Caterina",
+  "city": "Madrid",
+  "level": "To review",
+  "department": "Other",
+  "employer_type": "Serviced apartments",
+  "stars": "not confirmed",
+  "michelin": "not confirmed",
+  "luxury": false,
+  "group": 4,
+  "posted": "2026-05-08T05:54:18.309Z",
+  "place": "Caterina Property Management",
+  "url": "https://join.com/companies/caterina/17032938-gestor-a-de-apartamentos-corporativos-madrid",
+  "sources": [
+   "join:caterina"
+  ],
+  "links": [
+   "https://join.com/companies/caterina/17032938-gestor-a-de-apartamentos-corporativos-madrid"
   ],
   "first_seen": "2027-01-01",
   "last_seen": "2027-01-01",
