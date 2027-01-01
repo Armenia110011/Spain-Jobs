@@ -166,8 +166,15 @@ def linked(page, pattern, cfg=None):
 
 
 def links(i, cfg):
-    """A careers page that links to one page per job."""
-    return linked(cfg["employer"]["page"], cfg["employer"]["pattern"], cfg)
+    """A careers page that links to one page per job. pages: how many list pages to follow."""
+    e, out = cfg["employer"], {}
+    for n in range(1, e.get("pages", 1) + 1):
+        found = linked(e["page"] + (f"?page={n}" if n > 1 else ""), e["pattern"], cfg)
+        new = [j for j in found if j["url"] not in out]
+        out.update((j["url"], j) for j in new)
+        if not new:
+            break
+    return list(out.values())
 
 
 def factorial(i, _):

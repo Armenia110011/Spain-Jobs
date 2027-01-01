@@ -1,23 +1,21 @@
-"""One-off look at how two allowed sites are built."""
+"""One-off look at how Feina Activa lists its offers."""
 import json, re
 from . import net
 out = {}
-def look(u, n=1500):
+def get(u):
     try:
-        r = net.get(u); t = r.text
-        out[u] = dict(final=r.url, size=len(t), links=sorted(set(re.findall(r'href="([^"]+)"', t)))[:45], scripts=re.findall(r'<script[^>]+src="([^"]+)"', t)[:15], ld=t.count("JobPosting"), start=re.sub(r"\s+", " ", t)[:n])
-        return t
+        return net.get(u).text
     except Exception as x:
         out[u] = str(x)[:200]; return ""
-m = look("https://feinaactiva.gencat.cat/sitemap.xml", 2500)
-look("https://feinaactiva.gencat.cat/robots.txt")
-h = look("https://feinaactiva.gencat.cat/", 2500)
-look("https://feinaactiva.gencat.cat/search/offers/list", 2500)
-for s in re.findall(r'src="([^"]*main[^"]*\.js)"', h)[:1]:
-    from urllib.parse import urljoin
-    js = net.get(urljoin("https://feinaactiva.gencat.cat/", s)).text
-    out["api"] = sorted(set(re.findall(r'["\'`](/?[\w/.-]*(?:api|offer|ofert|search)[\w/.?=&${}-]*)["\'`]', js)))[:150]
-    out["hosts"] = sorted(set(re.findall(r'https?://[\w.-]+[\w/.-]*', js)))[:60]
-look("https://ofertas.gruposagardi.com/")
-look("https://ofertas.gruposagardi.com/jobs")
+top = re.findall(r"<loc>(.*?)</loc>", get("https://feinaactiva.gencat.cat/sitemap.xml"))
+offers = [u for u in top if "/offers/" in u]
+out["offer maps"] = len(offers)
+m = get(offers[0]); locs = re.findall(r"<loc>(.*?)</loc>", m)
+out["offers in first map"] = len(locs); out["map start"] = m[:900]
+last = get(offers[-1]); out["last map"] = last[:600]
+t = get(locs[0])
+out["page size"] = len(t); out["ld"] = re.findall(r"<script[^>]*ld\+json[^>]*>(.*?)</script>", t, re.S)[:1]
+out["title"] = re.findall(r"<title>(.*?)</title>", t); out["h"] = [re.sub("<.*?>", " ", x)[:120] for x in re.findall(r"<h[1-4][^>]*>(.*?)</h[1-4]>", t, re.S)][:12]
+body = re.sub(r"\s+", " ", re.sub("<.*?>", "|", re.sub(r"<(script|style).*?</\1>", "", t, flags=re.S)))
+out["text"] = re.sub(r"(\| ?)+", "| ", body)[:2500]
 json.dump(out, open("data/boards.json", "w"), ensure_ascii=False, indent=1)

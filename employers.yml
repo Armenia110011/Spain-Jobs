@@ -55,6 +55,7 @@
 - {name: "Metropolitan clubs", type: "Wellness club", read: sitemap, id: jobs.clubmetropolitan.com, simple: true}
 - {name: "Yurbban Hospitality", type: "Hotel", read: links, id: yurbban, page: "https://www.careers-page.com/yurbbanhospitalitygroup", pattern: "/yurbbanhospitalitygroup/job/"}
 - {name: "Grupo Tragaluz", type: "Restaurant group", read: links, id: tragaluz, page: "https://grupo-tragaluz.careers.ats.bizneo.cloud/jobs", pattern: "/jobs/[a-z0-9-]+$", simple: true}
+- {name: "Grupo Sagardi", type: "Restaurant group", read: links, id: sagardi, page: "https://ofertas.gruposagardi.com/jobs", pages: 5, pattern: "/jobs/[a-z0-9-]+$", simple: true}
 - {name: "Evenia Hotels", type: "Hotel chain", read: links, id: evenia, page: "https://trabajaconnosotros.eveniahotels.com/jobs", pattern: "/jobs/[a-z0-9-]+$"}
 - {name: "RIU Hotels & Resorts", type: "Hotel chain", check_yourself: "https://jobs.riu.com", why: "the bot cannot see which jobs are in Madrid or Barcelona"}
 - {name: "Hyatt", type: "Hotel chain", check_yourself: "https://careers.hyatt.com", why: "the site refuses bots"}
