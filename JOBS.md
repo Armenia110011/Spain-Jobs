@@ -1,10 +1,10 @@
 # Hospitality management jobs: Madrid and Barcelona
 
-Last run: 2027-01-01 18:26 (Madrid time). **73 open jobs**, 73 new today. Employers connected: 60. Failed today: 0. Check yourself: 26.
+Last run: 2027-01-01 18:46 (Madrid time). **271 open jobs**, 271 new today. Employers connected: 60. Failed today: 0. Check yourself: 26.
 
 Tap a title to open the page where you apply. Stars and Michelin: not confirmed unless shown.
 
-## Best match (13)
+## Best match (56)
 
 - [SUBGERENTE DE RESTAURANTE - MADRID](https://empleo.fiveguys.es/jobs/8303805-subgerente-de-restaurante-madrid)  
   Five Guys España · Madrid · Manager · F&B and restaurants · **NEW**
@@ -16,10 +16,48 @@ Tap a title to open the page where you apply. Stars and Michelin: not confirmed 
   Lateral · Madrid · Assistant manager · F&B and restaurants · **NEW**
 - [Assistant Food & Beverage Director - Torre Melina A Gran Melia](https://careers.melia.com/job/Barcelona-Assistant-Food-&-Beverage-Director-Torre-Melina-A-Gran-Melia/1444297633/)  
   Meliá (Gran Meliá, ME, Meliá, INNSiDE) · Barcelona · Assistant manager · F&B and restaurants · **NEW**
+- [Assistant Bar Manager](https://careers.ennismore.com/?brand=brand--sls&team=Choose&country=Choose&city=Choose)  
+  SLS Hotel Barcelona · Barcelona · Assistant manager · Bars · **NEW**
+- [Assistant Director of Food & Beverage](https://careers.ennismore.com/?brand=brand--sls&team=Choose&country=Choose&city=Choose)  
+  SLS Hotel Barcelona · Barcelona · Assistant manager · F&B and restaurants · **NEW**
+- [Assistant F&B Director (M/F/NB)](https://careers.ennismore.com/?brand=brand--sls&team=Choose&country=Choose&city=Choose)  
+  SLS Hotel Barcelona · Barcelona · Assistant manager · F&B and restaurants · **NEW**
+- [Assistant Maître d’Hôtel H/F](https://careers.ennismore.com/?brand=brand--sls&team=Choose&country=Choose&city=Choose)  
+  SLS Hotel Barcelona · Barcelona · Head of department · F&B and restaurants · **NEW**
+- [Assistant Restaurant Manager](https://careers.ennismore.com/?brand=brand--sls&team=Choose&country=Choose&city=Choose)  
+  SLS Hotel Barcelona · Barcelona · Assistant manager · F&B and restaurants · **NEW**
+- [Assistant Restaurant Manager (All-Day Dining Restaurant)](https://careers.ennismore.com/?brand=brand--sls&team=Choose&country=Choose&city=Choose)  
+  SLS Hotel Barcelona · Barcelona · Assistant manager · F&B and restaurants · **NEW**
+- [Assistant Restaurant Manager NENI (m/f/d)](https://careers.ennismore.com/?brand=brand--sls&team=Choose&country=Choose&city=Choose)  
+  SLS Hotel Barcelona · Barcelona · Assistant manager · F&B and restaurants · **NEW**
+- [Assistant Restaurant Manager NENI (m/w/d)](https://careers.ennismore.com/?brand=brand--sls&team=Choose&country=Choose&city=Choose)  
+  SLS Hotel Barcelona · Barcelona · Assistant manager · F&B and restaurants · **NEW**
+- [Assistant Restaurant Manager – Lotti’s](https://careers.ennismore.com/?brand=brand--sls&team=Choose&country=Choose&city=Choose)  
+  SLS Hotel Barcelona · Barcelona · Assistant manager · F&B and restaurants · **NEW**
 - [MR PORTER - Assistant Manager](https://careers.the-entouragegroup.com/o/mr-porter-assistant-manager-2)  
   The Entourage Group · Barcelona · Assistant manager · F&B and restaurants · **NEW**
+- [Assistant Bar Manager](https://careers.ennismore.com/?brand=The%20Hoxton)  
+  The Hoxton · Barcelona · Assistant manager · Bars · **NEW**
+- [Assistant Director of Food & Beverage](https://careers.ennismore.com/?brand=The%20Hoxton)  
+  The Hoxton · Barcelona · Assistant manager · F&B and restaurants · **NEW**
+- [Assistant F&B Director (M/F/NB)](https://careers.ennismore.com/?brand=The%20Hoxton)  
+  The Hoxton · Barcelona · Assistant manager · F&B and restaurants · **NEW**
+- [Assistant Maître d’Hôtel H/F](https://careers.ennismore.com/?brand=The%20Hoxton)  
+  The Hoxton · Barcelona · Head of department · F&B and restaurants · **NEW**
+- [Assistant Restaurant Manager](https://careers.ennismore.com/?brand=The%20Hoxton)  
+  The Hoxton · Barcelona · Assistant manager · F&B and restaurants · **NEW**
+- [Assistant Restaurant Manager (All-Day Dining Restaurant)](https://careers.ennismore.com/?brand=The%20Hoxton)  
+  The Hoxton · Barcelona · Assistant manager · F&B and restaurants · **NEW**
+- [Assistant Restaurant Manager NENI (m/f/d)](https://careers.ennismore.com/?brand=The%20Hoxton)  
+  The Hoxton · Barcelona · Assistant manager · F&B and restaurants · **NEW**
+- [Assistant Restaurant Manager NENI (m/w/d)](https://careers.ennismore.com/?brand=The%20Hoxton)  
+  The Hoxton · Barcelona · Assistant manager · F&B and restaurants · **NEW**
+- [Assistant Restaurant Manager – Lotti’s](https://careers.ennismore.com/?brand=The%20Hoxton)  
+  The Hoxton · Barcelona · Assistant manager · F&B and restaurants · **NEW**
 - [Night Manager](https://careers.accor.com/global/en/job/night-manager-in-the-hoxton-poblenou-barcelona-spain-jid-51027)  
   Accor (Sofitel, SLS, Hoxton, Novotel...) · Barcelona · Assistant manager · Front office and guest relations · **NEW**
+- [Borja Sánchez – Subdirector - Barceló Montecastillo](https://www.barcelogrupo.com/trabaja-con-nosotros/carrera-profesional/)  
+  Barceló Torre de Madrid · Madrid + Barcelona · Assistant manager · Other · **NEW**
 - [Duty Manager Eurostars Grand Marina 5\* - Barcelona](https://jobs.grupohotusa.com/job/Barcelona-Duty-Manager-Eurostars-Grand-Marina-5-Barcelona-Barc-Barcelona/1378190857/)  
   Eurostars / Grupo Hotusa · Barcelona · Assistant manager · Front office and guest relations · **NEW**
 - [2º Jefe de Recepción - Leonardo Royal Hotel Madrid Valdebebas](https://leonardo-hotels.viterbit.site/2o-jefe-de-recepcion-leonardo-royal-hotel-madrid-valdebebas-1p3rNrxR6b5C/)  
@@ -30,23 +68,101 @@ Tap a title to open the page where you apply. Stars and Michelin: not confirmed 
   Meliá (Gran Meliá, ME, Meliá, INNSiDE) · Madrid · Assistant manager · Front office and guest relations · **NEW**
 - [Assistant Guest Experience Manager - Torre Melina A Gran Melia](https://careers.melia.com/job/Barcelona-Assistant-Guest-Experience-Manager-Torre-Melina-A-Gran-Melia/1414660433/)  
   Meliá (Gran Meliá, ME, Meliá, INNSiDE) · Barcelona · Assistant manager · Front office and guest relations · **NEW**
+- [Assistant Entertainment Manager](https://careers.ennismore.com/?brand=brand--sls&team=Choose&country=Choose&city=Choose)  
+  SLS Hotel Barcelona · Barcelona · Assistant manager · Other · **NEW**
+- [Assistant Front Office Manager](https://careers.ennismore.com/?brand=brand--sls&team=Choose&country=Choose&city=Choose)  
+  SLS Hotel Barcelona · Barcelona · Assistant manager · Front office and guest relations · **NEW**
+- [Assistant Front Office Manager (m/f/d)](https://careers.ennismore.com/?brand=brand--sls&team=Choose&country=Choose&city=Choose)  
+  SLS Hotel Barcelona · Barcelona · Assistant manager · Front office and guest relations · **NEW**
+- [Assistant Front Office Manager (m/w/d)](https://careers.ennismore.com/?brand=brand--sls&team=Choose&country=Choose&city=Choose)  
+  SLS Hotel Barcelona · Barcelona · Assistant manager · Front office and guest relations · **NEW**
+- [Assistant Front Office Manager – Russian Speaker](https://careers.ennismore.com/?brand=brand--sls&team=Choose&country=Choose&city=Choose)  
+  SLS Hotel Barcelona · Barcelona · Assistant manager · Front office and guest relations · **NEW**
+- [Assistant Manager – Racket Club Cafe](https://careers.ennismore.com/?brand=brand--sls&team=Choose&country=Choose&city=Choose)  
+  SLS Hotel Barcelona · Barcelona · Assistant manager · Operations and general management · **NEW**
+- [Duty Manager](https://careers.ennismore.com/?brand=brand--sls&team=Choose&country=Choose&city=Choose)  
+  SLS Hotel Barcelona · Barcelona · Assistant manager · Front office and guest relations · **NEW**
+- [Duty Manager (F/M/X)](https://careers.ennismore.com/?brand=brand--sls&team=Choose&country=Choose&city=Choose)  
+  SLS Hotel Barcelona · Barcelona · Assistant manager · Front office and guest relations · **NEW**
+- [Duty Manager (Front Office)](https://careers.ennismore.com/?brand=brand--sls&team=Choose&country=Choose&city=Choose)  
+  SLS Hotel Barcelona · Barcelona · Assistant manager · Front office and guest relations · **NEW**
+- [Night Manager](https://careers.ennismore.com/?brand=brand--sls&team=Choose&country=Choose&city=Choose)  
+  SLS Hotel Barcelona · Barcelona · Assistant manager · Front office and guest relations · **NEW**
+- [Night Manager (Vietnamese Local Only)](https://careers.ennismore.com/?brand=brand--sls&team=Choose&country=Choose&city=Choose)  
+  SLS Hotel Barcelona · Barcelona · Assistant manager · Front office and guest relations · **NEW**
+- [Night Manager (m/w/d)](https://careers.ennismore.com/?brand=brand--sls&team=Choose&country=Choose&city=Choose)  
+  SLS Hotel Barcelona · Barcelona · Assistant manager · Front office and guest relations · **NEW**
+- [Assistant Entertainment Manager](https://careers.ennismore.com/?brand=The%20Hoxton)  
+  The Hoxton · Barcelona · Assistant manager · Other · **NEW**
+- [Assistant Front Office Manager](https://careers.ennismore.com/?brand=The%20Hoxton)  
+  The Hoxton · Barcelona · Assistant manager · Front office and guest relations · **NEW**
+- [Assistant Front Office Manager (m/f/d)](https://careers.ennismore.com/?brand=The%20Hoxton)  
+  The Hoxton · Barcelona · Assistant manager · Front office and guest relations · **NEW**
+- [Assistant Front Office Manager (m/w/d)](https://careers.ennismore.com/?brand=The%20Hoxton)  
+  The Hoxton · Barcelona · Assistant manager · Front office and guest relations · **NEW**
+- [Assistant Front Office Manager – Russian Speaker](https://careers.ennismore.com/?brand=The%20Hoxton)  
+  The Hoxton · Barcelona · Assistant manager · Front office and guest relations · **NEW**
+- [Assistant Manager – Racket Club Cafe](https://careers.ennismore.com/?brand=The%20Hoxton)  
+  The Hoxton · Barcelona · Assistant manager · Operations and general management · **NEW**
+- [Duty Manager](https://careers.ennismore.com/?brand=The%20Hoxton)  
+  The Hoxton · Barcelona · Assistant manager · Front office and guest relations · **NEW**
+- [Duty Manager (F/M/X)](https://careers.ennismore.com/?brand=The%20Hoxton)  
+  The Hoxton · Barcelona · Assistant manager · Front office and guest relations · **NEW**
+- [Duty Manager (Front Office)](https://careers.ennismore.com/?brand=The%20Hoxton)  
+  The Hoxton · Barcelona · Assistant manager · Front office and guest relations · **NEW**
+- [Night Manager](https://careers.ennismore.com/?brand=The%20Hoxton)  
+  The Hoxton · Barcelona · Assistant manager · Front office and guest relations · **NEW**
+- [Night Manager (Vietnamese Local Only)](https://careers.ennismore.com/?brand=The%20Hoxton)  
+  The Hoxton · Barcelona · Assistant manager · Front office and guest relations · **NEW**
+- [Night Manager (m/w/d)](https://careers.ennismore.com/?brand=The%20Hoxton)  
+  The Hoxton · Barcelona · Assistant manager · Front office and guest relations · **NEW**
 - [Assistant Front Office Manager - Barcelona](https://www.careers-page.com/yurbbanhospitalitygroup/job/5W78X4W3)  
   Yurbban Hospitality · Barcelona · Assistant manager · Front office and guest relations · **NEW**
 
-## F&B management (15)
+## F&B management (83)
 
+- [Ayudar al responsable y equipo en tareas diarias](https://www.goutrouge.com/trabajar-con-nosotros/)  
+  Azul Rooftop Barceloneta · Barcelona · Manager · F&B and restaurants · **NEW**
+- [Toggle Google Tag Manager Google Tag Manager](https://benaresrestaurant.com/careers/)  
+  Benares · Madrid · Manager · F&B and restaurants · **NEW**
+- [Responsable](https://www.canros.cat/ca/el-restaurant/treballa-amb-nosaltres.html)  
+  Can Ros · Barcelona · Manager · F&B and restaurants · **NEW**
 - [Jefe/a de Bares](https://cataloniahotels.teamtailor.com/jobs/8948118-jefe-a-de-bares)  
   Catalonia Hotels & Resorts · Barcelona · Head of department · Bars · **NEW**
 - [Maitre](https://cataloniahotels.teamtailor.com/jobs/8573188-maitre)  
   Catalonia Hotels & Resorts · Madrid + Barcelona · Head of department · F&B and restaurants · **NEW**
+- [Gérer en autonomie la pâtisserie et manager un commis](https://www.bigmammagroup.com/joinus)  
+  Gloria Osteria Barcelona · Madrid + Barcelona · Manager · F&B and restaurants · **NEW**
+- [Director/a de Local](https://www.restaurantegreens.com/trabaja-con-nosotros/)  
+  Green's · Barcelona · Director · F&B and restaurants · **NEW**
+- [De Assist. Restaurant Manager a Chief Operating Officer](https://www.grossonapoletano.com/trabaja-con-nosotros/)  
+  Grosso Napoletano · Madrid + Barcelona · Director · F&B and restaurants · **NEW**
+- [De Pizzaiolo a Chief Product R&D Officer](https://www.grossonapoletano.com/trabaja-con-nosotros/)  
+  Grosso Napoletano · Madrid + Barcelona · Director · F&B and restaurants · **NEW**
+- [De Production Manager a Chief Supply Chain Officer](https://www.grossonapoletano.com/trabaja-con-nosotros/)  
+  Grosso Napoletano · Madrid + Barcelona · Director · F&B and restaurants · **NEW**
+- [De Production Staff a Production Manager](https://www.grossonapoletano.com/trabaja-con-nosotros/)  
+  Grosso Napoletano · Madrid + Barcelona · Manager · F&B and restaurants · **NEW**
 - [Jefe de sala / encargados](https://empleo.confuego.es/ofertas-trabajo/jefe-de-sala-encargados-oven/)  
   Grupo ConFuego (Ôven, Pizzart, SteakBurger) · Madrid · Head of department · F&B and restaurants · **NEW**
 - [Maitre de restaurante](https://ofertas.gruposagardi.com/jobs/maitre-de-restaurante)  
   Grupo Sagardi · Barcelona · Head of department · F&B and restaurants · **NEW**
+- [HOT MANAGER](https://hotfrankfurt.com/es/trabaja)  
+  HOT Frankfurt · Barcelona · Manager · F&B and restaurants · **NEW**
 - [Encargado/a de restaurante Ribs Alcalá Magna](https://eatout.viterbit.site/encargado-a-de-restaurante-ribs-alcala-magna-kriSD4rnyzBB/)  
   Ibersol (Ribs, Pans & Company) · Madrid · Manager · F&B and restaurants · **NEW**
+- [Responsable](https://www.lamarsalada.cat/ca/el-restaurant/treballa-amb-nosaltres.html)  
+  La Mar Salada · Barcelona · Manager · F&B and restaurants · **NEW**
+- [2a Jefa de sala de La Taperia](https://www.elnacionalbcn.com/ofertas-trabajo/)  
+  La Parada · Barcelona · Head of department · F&B and restaurants · **NEW**
+- [Jefe de Barra de Ostras](https://www.elnacionalbcn.com/ofertas-trabajo/)  
+  La Parada · Barcelona · Head of department · F&B and restaurants · **NEW**
+- [Director/a de restaurante](https://www.lamuccacompany.com/trabaja-con-nosotros/)  
+  La Pescadería · Madrid · Director · F&B and restaurants · **NEW**
 - [Gerente de Restaurante - Lateral Madrid](https://unete-al-equipo.lateral.com/gerente-de-restaurante-lateral-madrid-CEfYAkSH5dfv/)  
   Lateral · Madrid · Manager · F&B and restaurants · **NEW**
+- [JUEGO RESPONSABLE](https://www.madridjpjuegos.es/trabaja-con-nosotros)  
+  madridjpjuegos.es · Madrid · Manager · F&B and restaurants · **NEW**
 - [Food and Beverage Manager (Restaurants and Bar)- W Barcelona](https://careers.marriott.com/food-and-beverage-manager-restaurants-and-bar-w-barcelona/job/P1-7674797-0)  
   Marriott (W, EDITION, Hotel Arts, Palace, AC...) · Barcelona · Manager · Bars · **NEW**
 - [Head of Bar and Beverage R&D - Hotel Arts Barcelona](https://careers.marriott.com/head-of-bar-and-beverage-r-d-hotel-arts-barcelona/job/P1-7744247-0)  
@@ -57,23 +173,141 @@ Tap a title to open the page where you apply. Stars and Michelin: not confirmed 
   Meliá (Gran Meliá, ME, Meliá, INNSiDE) · Madrid · Manager · F&B and restaurants · **NEW**
 - [Food & Beverage Manager - Meliá Madrid Princesa](https://careers.melia.com/job/Madrid-Food-&-Beverage-Manager-Meli%C3%A1-Madrid-Princesa/1462094633/)  
   Meliá (Gran Meliá, ME, Meliá, INNSiDE) · Madrid · Manager · F&B and restaurants · **NEW**
+- [RESPONSABLE](https://www.rctb1899.es/ca/treballa-amb-nosaltres)  
+  Real Club de Tenis Barcelona · Barcelona · Manager · F&B and restaurants · **NEW**
+- [Maître](https://saddle-madrid.com/trabaja-con-nosotros/)  
+  Saddle · Madrid · Head of department · F&B and restaurants · **NEW**
+- [Jefe de Sala](https://grupoisabellas.com/es/job-openings/)  
+  Senyor Parellada · Barcelona · Head of department · F&B and restaurants · **NEW**
+- [Bar Manager](https://careers.ennismore.com/?brand=brand--sls&team=Choose&country=Choose&city=Choose)  
+  SLS Hotel Barcelona · Barcelona · Manager · Bars · **NEW**
+- [Bar Manager (M/F/NB)](https://careers.ennismore.com/?brand=brand--sls&team=Choose&country=Choose&city=Choose)  
+  SLS Hotel Barcelona · Barcelona · Manager · Bars · **NEW**
+- [Bar Manager (m/w/d)](https://careers.ennismore.com/?brand=brand--sls&team=Choose&country=Choose&city=Choose)  
+  SLS Hotel Barcelona · Barcelona · Manager · Bars · **NEW**
+- [Bar Manager – Lotti’s](https://careers.ennismore.com/?brand=brand--sls&team=Choose&country=Choose&city=Choose)  
+  SLS Hotel Barcelona · Barcelona · Manager · Bars · **NEW**
+- [Beverage Manager at The Hive](https://careers.ennismore.com/?brand=brand--sls&team=Choose&country=Choose&city=Choose)  
+  SLS Hotel Barcelona · Barcelona · Manager · Bars · **NEW**
+- [Breakfast Manager](https://careers.ennismore.com/?brand=brand--sls&team=Choose&country=Choose&city=Choose)  
+  SLS Hotel Barcelona · Barcelona · Manager · F&B and restaurants · **NEW**
+- [Director of Food & Beverage](https://careers.ennismore.com/?brand=brand--sls&team=Choose&country=Choose&city=Choose)  
+  SLS Hotel Barcelona · Barcelona · Director · F&B and restaurants · **NEW**
+- [Events Manager (Saudi National Only)](https://careers.ennismore.com/?brand=brand--sls&team=Choose&country=Choose&city=Choose)  
+  SLS Hotel Barcelona · Barcelona · Manager · Events and banqueting · **NEW**
+- [F&B Manager](https://careers.ennismore.com/?brand=brand--sls&team=Choose&country=Choose&city=Choose)  
+  SLS Hotel Barcelona · Barcelona · Manager · F&B and restaurants · **NEW**
+- [F&B Manager (m/f/d)](https://careers.ennismore.com/?brand=brand--sls&team=Choose&country=Choose&city=Choose)  
+  SLS Hotel Barcelona · Barcelona · Manager · F&B and restaurants · **NEW**
+- [F&B Manager (m/w/d)](https://careers.ennismore.com/?brand=brand--sls&team=Choose&country=Choose&city=Choose)  
+  SLS Hotel Barcelona · Barcelona · Manager · F&B and restaurants · **NEW**
+- [F&B – Floor Manager (M/F/NB)](https://careers.ennismore.com/?brand=brand--sls&team=Choose&country=Choose&city=Choose)  
+  SLS Hotel Barcelona · Barcelona · Manager · F&B and restaurants · **NEW**
+- [Head of Bars](https://careers.ennismore.com/?brand=brand--sls&team=Choose&country=Choose&city=Choose)  
+  SLS Hotel Barcelona · Barcelona · Head of department · Bars · **NEW**
+- [Manager Restaurant Matin (H/F)](https://careers.ennismore.com/?brand=brand--sls&team=Choose&country=Choose&city=Choose)  
+  SLS Hotel Barcelona · Barcelona · Manager · F&B and restaurants · **NEW**
+- [Manager Restaurant tournant (H/F)](https://careers.ennismore.com/?brand=brand--sls&team=Choose&country=Choose&city=Choose)  
+  SLS Hotel Barcelona · Barcelona · Manager · F&B and restaurants · **NEW**
+- [Outlet Manager](https://careers.ennismore.com/?brand=brand--sls&team=Choose&country=Choose&city=Choose)  
+  SLS Hotel Barcelona · Barcelona · Manager · F&B and restaurants · **NEW**
+- [Responsable de Restaurant Bistronomique (H/F/X)](https://careers.ennismore.com/?brand=brand--sls&team=Choose&country=Choose&city=Choose)  
+  SLS Hotel Barcelona · Barcelona · Manager · F&B and restaurants · **NEW**
+- [Restaurant & Bankett Manager (m/w/d)](https://careers.ennismore.com/?brand=brand--sls&team=Choose&country=Choose&city=Choose)  
+  SLS Hotel Barcelona · Barcelona · Manager · F&B and restaurants · **NEW**
+- [Restaurant & Banquet Manager (m/f/d)](https://careers.ennismore.com/?brand=brand--sls&team=Choose&country=Choose&city=Choose)  
+  SLS Hotel Barcelona · Barcelona · Manager · Events and banqueting · **NEW**
+- [Restaurant Manager](https://careers.ennismore.com/?brand=brand--sls&team=Choose&country=Choose&city=Choose)  
+  SLS Hotel Barcelona · Barcelona · Manager · F&B and restaurants · **NEW**
+- [Restaurant Manager (All Day Dining Restaurant)](https://careers.ennismore.com/?brand=brand--sls&team=Choose&country=Choose&city=Choose)  
+  SLS Hotel Barcelona · Barcelona · Manager · F&B and restaurants · **NEW**
+- [Restaurant Manager (m/w/d)](https://careers.ennismore.com/?brand=brand--sls&team=Choose&country=Choose&city=Choose)  
+  SLS Hotel Barcelona · Barcelona · Manager · F&B and restaurants · **NEW**
+- [Restaurant Manager H/F](https://careers.ennismore.com/?brand=brand--sls&team=Choose&country=Choose&city=Choose)  
+  SLS Hotel Barcelona · Barcelona · Manager · F&B and restaurants · **NEW**
+- [Restaurant Manager at The Hive](https://careers.ennismore.com/?brand=brand--sls&team=Choose&country=Choose&city=Choose)  
+  SLS Hotel Barcelona · Barcelona · Manager · F&B and restaurants · **NEW**
+- [Restaurant Reservations Manager](https://careers.ennismore.com/?brand=brand--sls&team=Choose&country=Choose&city=Choose)  
+  SLS Hotel Barcelona · Barcelona · Manager · F&B and restaurants · **NEW**
 - [MR PORTER - Bar Manager](https://careers.the-entouragegroup.com/o/mr-porter-bar-manager-1)  
   The Entourage Group · Barcelona · Manager · Bars · **NEW**
 - [MR PORTER BARCELONA - Restaurant Manager](https://careers.the-entouragegroup.com/o/mr-porter-barcelona-restaurant-manager)  
   The Entourage Group · Barcelona · Manager · F&B and restaurants · **NEW**
+- [Bar Manager](https://careers.ennismore.com/?brand=The%20Hoxton)  
+  The Hoxton · Barcelona · Manager · Bars · **NEW**
+- [Bar Manager (M/F/NB)](https://careers.ennismore.com/?brand=The%20Hoxton)  
+  The Hoxton · Barcelona · Manager · Bars · **NEW**
+- [Bar Manager (m/w/d)](https://careers.ennismore.com/?brand=The%20Hoxton)  
+  The Hoxton · Barcelona · Manager · Bars · **NEW**
+- [Bar Manager – Lotti’s](https://careers.ennismore.com/?brand=The%20Hoxton)  
+  The Hoxton · Barcelona · Manager · Bars · **NEW**
+- [Beverage Manager at The Hive](https://careers.ennismore.com/?brand=The%20Hoxton)  
+  The Hoxton · Barcelona · Manager · Bars · **NEW**
+- [Breakfast Manager](https://careers.ennismore.com/?brand=The%20Hoxton)  
+  The Hoxton · Barcelona · Manager · F&B and restaurants · **NEW**
+- [Director of Food & Beverage](https://careers.ennismore.com/?brand=The%20Hoxton)  
+  The Hoxton · Barcelona · Director · F&B and restaurants · **NEW**
+- [Events Manager (Saudi National Only)](https://careers.ennismore.com/?brand=The%20Hoxton)  
+  The Hoxton · Barcelona · Manager · Events and banqueting · **NEW**
+- [F&B Manager](https://careers.ennismore.com/?brand=The%20Hoxton)  
+  The Hoxton · Barcelona · Manager · F&B and restaurants · **NEW**
+- [F&B Manager (m/f/d)](https://careers.ennismore.com/?brand=The%20Hoxton)  
+  The Hoxton · Barcelona · Manager · F&B and restaurants · **NEW**
+- [F&B Manager (m/w/d)](https://careers.ennismore.com/?brand=The%20Hoxton)  
+  The Hoxton · Barcelona · Manager · F&B and restaurants · **NEW**
+- [F&B – Floor Manager (M/F/NB)](https://careers.ennismore.com/?brand=The%20Hoxton)  
+  The Hoxton · Barcelona · Manager · F&B and restaurants · **NEW**
+- [Head of Bars](https://careers.ennismore.com/?brand=The%20Hoxton)  
+  The Hoxton · Barcelona · Head of department · Bars · **NEW**
+- [Manager Restaurant Matin (H/F)](https://careers.ennismore.com/?brand=The%20Hoxton)  
+  The Hoxton · Barcelona · Manager · F&B and restaurants · **NEW**
+- [Manager Restaurant tournant (H/F)](https://careers.ennismore.com/?brand=The%20Hoxton)  
+  The Hoxton · Barcelona · Manager · F&B and restaurants · **NEW**
+- [Outlet Manager](https://careers.ennismore.com/?brand=The%20Hoxton)  
+  The Hoxton · Barcelona · Manager · F&B and restaurants · **NEW**
+- [Responsable de Restaurant Bistronomique (H/F/X)](https://careers.ennismore.com/?brand=The%20Hoxton)  
+  The Hoxton · Barcelona · Manager · F&B and restaurants · **NEW**
+- [Restaurant & Bankett Manager (m/w/d)](https://careers.ennismore.com/?brand=The%20Hoxton)  
+  The Hoxton · Barcelona · Manager · F&B and restaurants · **NEW**
+- [Restaurant & Banquet Manager (m/f/d)](https://careers.ennismore.com/?brand=The%20Hoxton)  
+  The Hoxton · Barcelona · Manager · Events and banqueting · **NEW**
+- [Restaurant Manager](https://careers.ennismore.com/?brand=The%20Hoxton)  
+  The Hoxton · Barcelona · Manager · F&B and restaurants · **NEW**
+- [Restaurant Manager (All Day Dining Restaurant)](https://careers.ennismore.com/?brand=The%20Hoxton)  
+  The Hoxton · Barcelona · Manager · F&B and restaurants · **NEW**
+- [Restaurant Manager (m/w/d)](https://careers.ennismore.com/?brand=The%20Hoxton)  
+  The Hoxton · Barcelona · Manager · F&B and restaurants · **NEW**
+- [Restaurant Manager H/F](https://careers.ennismore.com/?brand=The%20Hoxton)  
+  The Hoxton · Barcelona · Manager · F&B and restaurants · **NEW**
+- [Restaurant Manager at The Hive](https://careers.ennismore.com/?brand=The%20Hoxton)  
+  The Hoxton · Barcelona · Manager · F&B and restaurants · **NEW**
+- [Restaurant Reservations Manager](https://careers.ennismore.com/?brand=The%20Hoxton)  
+  The Hoxton · Barcelona · Manager · F&B and restaurants · **NEW**
 - [Gerente de restaurante - Tierra Burrito la Moraleja](https://tierra-burritos.viterbit.site/gerente-de-restaurante-tierra-burrito-la-moraleja-p1h5GO-X9-yo/)  
   Tierra Burrito · Madrid · Manager · F&B and restaurants · **NEW**
 - [Gerente/a de restaurante - Tierra Burrito](https://tierra-burritos.viterbit.site/gerente-a-de-restaurante-tierra-burrito-12XYptWbdI0V/)  
   Tierra Burrito · Madrid · Manager · F&B and restaurants · **NEW**
 
-## Front office and operations (7)
+## Front office and operations (46)
 
 - [Jefe de Recepción](https://careers.accor.com/global/en/job/jefe-de-recepcion-in-ibis-barcelona-santa-coloma-santa-coloma-de-gramen-jid-121169)  
   Accor (Sofitel, SLS, Hoxton, Novotel...) · Barcelona · Head of department · Front office and guest relations · **NEW**
+- [General Manager - Almanac Barcelona](https://www.almanachotels.com/careers/)  
+  Almanac · Barcelona · General manager · Operations and general management · **NEW**
+- [General Manager - Almanac X Alcron Prague](https://www.almanachotels.com/careers/)  
+  Almanac · Barcelona · General manager · Operations and general management · **NEW**
+- [Operations Director - Almanac Hotels](https://www.almanachotels.com/careers/)  
+  Almanac · Barcelona · Director · Operations and general management · **NEW**
+- [Senior Vice President, Operations - WSF Group](https://www.almanachotels.com/careers/)  
+  Almanac · Barcelona · Director · Operations and general management · **NEW**
 - [Jefe/a de Recepción - Eurostars Grand Marina 5\*](https://jobs.grupohotusa.com/job/Barcelona-Jefea-de-Recepci%C3%B3n-Eurostars-Grand-Marina-5-Apro-Barcelona/1371947957/)  
   Eurostars / Grupo Hotusa · Barcelona · Head of department · Front office and guest relations · **NEW**
 - [Guest Relations Manager - Hyatt Regency Barcelona Tower](https://hesperiaworld.teamtailor.com/jobs/8954843-guest-relations-manager-hyatt-regency-barcelona-tower)  
   Hesperia World · Barcelona · Manager · Front office and guest relations · **NEW**
+- [Cristina Taglio — Club Manager, Soho House Barcelona](https://careers.sohohouse.com/)  
+  Hotel Soho House · Barcelona · Manager · Operations and general management · **NEW**
+- [JEFE DE RECEPCIÓN \| LATROUPE GRAND PLACE BRUSELAS](https://www.latroupe.com/es/trabaja-con-nosotros/)  
+  La Troupe Prado · Madrid · Head of department · Front office and guest relations · **NEW**
 - [Room Division Manager - Leonardo Royal Hotel Madrid Valdebebas](https://leonardo-hotels.viterbit.site/room-division-manager-leonardo-royal-hotel-madrid-valdebebas-ZUCnW3cisEIL/)  
   Leonardo Hotels · Madrid · Manager · Rooms · **NEW**
 - [Director de Hotel para Empresa de Apartamentos Turísticos - Barcelona](https://join.com/companies/myspacebarcelona/17033977-director-de-hotel-para-empresa-de-apartamentos-turisticos-barcelona)  
@@ -82,8 +316,74 @@ Tap a title to open the page where you apply. Stars and Michelin: not confirmed 
   Nômade · Madrid · Manager · Front office and guest relations · **NEW**
 - [General Manager - Hotel Sir Victor](https://careers.sirclecollection.com/o/general-manager-hotel-sir-victor)  
   Sir Hotels (Sir Victor) · Barcelona · General manager · Operations and general management · **NEW**
+- [Chief Concierge](https://careers.ennismore.com/?brand=brand--sls&team=Choose&country=Choose&city=Choose)  
+  SLS Hotel Barcelona · Barcelona · Director · Front office and guest relations · **NEW**
+- [Director of Front Office](https://careers.ennismore.com/?brand=brand--sls&team=Choose&country=Choose&city=Choose)  
+  SLS Hotel Barcelona · Barcelona · Director · Front office and guest relations · **NEW**
+- [Director of Operations (M/F/X)](https://careers.ennismore.com/?brand=brand--sls&team=Choose&country=Choose&city=Choose)  
+  SLS Hotel Barcelona · Barcelona · Director · Operations and general management · **NEW**
+- [Director of Rooms](https://careers.ennismore.com/?brand=brand--sls&team=Choose&country=Choose&city=Choose)  
+  SLS Hotel Barcelona · Barcelona · Director · Rooms · **NEW**
+- [Front Office Manager (m/f/d)](https://careers.ennismore.com/?brand=brand--sls&team=Choose&country=Choose&city=Choose)  
+  SLS Hotel Barcelona · Barcelona · Manager · Front office and guest relations · **NEW**
+- [Front Office Manager (m/w/d)](https://careers.ennismore.com/?brand=brand--sls&team=Choose&country=Choose&city=Choose)  
+  SLS Hotel Barcelona · Barcelona · Manager · Front office and guest relations · **NEW**
+- [Front-Office Manager](https://careers.ennismore.com/?brand=brand--sls&team=Choose&country=Choose&city=Choose)  
+  SLS Hotel Barcelona · Barcelona · Manager · Front office and guest relations · **NEW**
+- [General Manager](https://careers.ennismore.com/?brand=brand--sls&team=Choose&country=Choose&city=Choose)  
+  SLS Hotel Barcelona · Barcelona · General manager · Operations and general management · **NEW**
+- [General Manager (H/F/NB) \| Mama Shelter Nice](https://careers.ennismore.com/?brand=brand--sls&team=Choose&country=Choose&city=Choose)  
+  SLS Hotel Barcelona · Barcelona · General manager · Operations and general management · **NEW**
+- [General Manager – Residences](https://careers.ennismore.com/?brand=brand--sls&team=Choose&country=Choose&city=Choose)  
+  SLS Hotel Barcelona · Barcelona · General manager · Operations and general management · **NEW**
+- [Gerente de Capacitación](https://careers.ennismore.com/?brand=brand--sls&team=Choose&country=Choose&city=Choose)  
+  SLS Hotel Barcelona · Barcelona · Manager · Operations and general management · **NEW**
+- [Guest Experience Manager (Saudi National)](https://careers.ennismore.com/?brand=brand--sls&team=Choose&country=Choose&city=Choose)  
+  SLS Hotel Barcelona · Barcelona · Manager · Front office and guest relations · **NEW**
+- [Head of Operations DACH (m/f/d) at KNSA Hospitality](https://careers.ennismore.com/?brand=brand--sls&team=Choose&country=Choose&city=Choose)  
+  SLS Hotel Barcelona · Barcelona · Head of department · Operations and general management · **NEW**
+- [Head of Operations DACH (m/w/d) bei KNSA Hospitality](https://careers.ennismore.com/?brand=brand--sls&team=Choose&country=Choose&city=Choose)  
+  SLS Hotel Barcelona · Barcelona · Head of department · Operations and general management · **NEW**
+- [Kids Club Manager](https://careers.ennismore.com/?brand=brand--sls&team=Choose&country=Choose&city=Choose)  
+  SLS Hotel Barcelona · Barcelona · Manager · Operations and general management · **NEW**
+- [Managing Director (Members Club)](https://careers.ennismore.com/?brand=brand--sls&team=Choose&country=Choose&city=Choose)  
+  SLS Hotel Barcelona · Barcelona · General manager · Operations and general management · **NEW**
+- [Chief Concierge](https://careers.ennismore.com/?brand=The%20Hoxton)  
+  The Hoxton · Barcelona · Director · Front office and guest relations · **NEW**
+- [Director of Front Office](https://careers.ennismore.com/?brand=The%20Hoxton)  
+  The Hoxton · Barcelona · Director · Front office and guest relations · **NEW**
+- [Director of Operations (M/F/X)](https://careers.ennismore.com/?brand=The%20Hoxton)  
+  The Hoxton · Barcelona · Director · Operations and general management · **NEW**
+- [Director of Rooms](https://careers.ennismore.com/?brand=The%20Hoxton)  
+  The Hoxton · Barcelona · Director · Rooms · **NEW**
+- [Front Office Manager (m/f/d)](https://careers.ennismore.com/?brand=The%20Hoxton)  
+  The Hoxton · Barcelona · Manager · Front office and guest relations · **NEW**
+- [Front Office Manager (m/w/d)](https://careers.ennismore.com/?brand=The%20Hoxton)  
+  The Hoxton · Barcelona · Manager · Front office and guest relations · **NEW**
+- [Front-Office Manager](https://careers.ennismore.com/?brand=The%20Hoxton)  
+  The Hoxton · Barcelona · Manager · Front office and guest relations · **NEW**
+- [General Manager](https://careers.ennismore.com/?brand=The%20Hoxton)  
+  The Hoxton · Barcelona · General manager · Operations and general management · **NEW**
+- [General Manager (H/F/NB) \| Mama Shelter Nice](https://careers.ennismore.com/?brand=The%20Hoxton)  
+  The Hoxton · Barcelona · General manager · Operations and general management · **NEW**
+- [General Manager – Residences](https://careers.ennismore.com/?brand=The%20Hoxton)  
+  The Hoxton · Barcelona · General manager · Operations and general management · **NEW**
+- [Gerente de Capacitación](https://careers.ennismore.com/?brand=The%20Hoxton)  
+  The Hoxton · Barcelona · Manager · Operations and general management · **NEW**
+- [Guest Experience Manager (Saudi National)](https://careers.ennismore.com/?brand=The%20Hoxton)  
+  The Hoxton · Barcelona · Manager · Front office and guest relations · **NEW**
+- [Head of Operations DACH (m/f/d) at KNSA Hospitality](https://careers.ennismore.com/?brand=The%20Hoxton)  
+  The Hoxton · Barcelona · Head of department · Operations and general management · **NEW**
+- [Head of Operations DACH (m/w/d) bei KNSA Hospitality](https://careers.ennismore.com/?brand=The%20Hoxton)  
+  The Hoxton · Barcelona · Head of department · Operations and general management · **NEW**
+- [Kids Club Manager](https://careers.ennismore.com/?brand=The%20Hoxton)  
+  The Hoxton · Barcelona · Manager · Operations and general management · **NEW**
+- [Managing Director (Members Club)](https://careers.ennismore.com/?brand=The%20Hoxton)  
+  The Hoxton · Barcelona · General manager · Operations and general management · **NEW**
+- [FRONT OFFICE MANAGER \| LATROUPE GRAND PLACE BRUSSELS](https://www.latroupe.com/en/work-with-us/)  
+  Zero Barcelona · Barcelona · Manager · Front office and guest relations · **NEW**
 
-## Supervisor jobs (24)
+## Supervisor jobs (72)
 
 - [Encargado/a de Turno - BARCELONA](https://empleo.fiveguys.es/jobs/8883588-encargado-a-de-turno-barcelona)  
   Five Guys España · Barcelona · Supervisor · F&B and restaurants · **NEW**
@@ -105,10 +405,34 @@ Tap a title to open the page where you apply. Stars and Michelin: not confirmed 
   Nômade · Madrid · Supervisor · Events and banqueting · **NEW**
 - [Responsable de Turno \| Sibuya Pozuelo](https://gruposibuya.viterbit.site/responsable-de-turno-sibuya-pozuelo-Liw_6a152HRk/)  
   Sibuya · Madrid · Supervisor · F&B and restaurants · **NEW**
+- [Bar Supervisor](https://careers.ennismore.com/?brand=brand--sls&team=Choose&country=Choose&city=Choose)  
+  SLS Hotel Barcelona · Barcelona · Supervisor · Bars · **NEW**
+- [F&B Supervisor](https://careers.ennismore.com/?brand=brand--sls&team=Choose&country=Choose&city=Choose)  
+  SLS Hotel Barcelona · Barcelona · Supervisor · F&B and restaurants · **NEW**
+- [Food & Beverage Supervisor at Good Press](https://careers.ennismore.com/?brand=brand--sls&team=Choose&country=Choose&city=Choose)  
+  SLS Hotel Barcelona · Barcelona · Supervisor · F&B and restaurants · **NEW**
+- [Outlet Supervisor](https://careers.ennismore.com/?brand=brand--sls&team=Choose&country=Choose&city=Choose)  
+  SLS Hotel Barcelona · Barcelona · Supervisor · F&B and restaurants · **NEW**
+- [Restaurant Supervisor](https://careers.ennismore.com/?brand=brand--sls&team=Choose&country=Choose&city=Choose)  
+  SLS Hotel Barcelona · Barcelona · Supervisor · F&B and restaurants · **NEW**
+- [Restaurant Supervisor (m/f/d)](https://careers.ennismore.com/?brand=brand--sls&team=Choose&country=Choose&city=Choose)  
+  SLS Hotel Barcelona · Barcelona · Supervisor · F&B and restaurants · **NEW**
 - [MR PORTER - Bar Supervisor](https://careers.the-entouragegroup.com/o/mr-porter-bar-supervisor)  
   The Entourage Group · Barcelona · Supervisor · Bars · **NEW**
 - [MR PORTER BARCELONA - Restaurant Supervisor](https://careers.the-entouragegroup.com/o/mr-porter-barcelona-restaurant-supervisor)  
   The Entourage Group · Barcelona · Supervisor · F&B and restaurants · **NEW**
+- [Bar Supervisor](https://careers.ennismore.com/?brand=The%20Hoxton)  
+  The Hoxton · Barcelona · Supervisor · Bars · **NEW**
+- [F&B Supervisor](https://careers.ennismore.com/?brand=The%20Hoxton)  
+  The Hoxton · Barcelona · Supervisor · F&B and restaurants · **NEW**
+- [Food & Beverage Supervisor at Good Press](https://careers.ennismore.com/?brand=The%20Hoxton)  
+  The Hoxton · Barcelona · Supervisor · F&B and restaurants · **NEW**
+- [Outlet Supervisor](https://careers.ennismore.com/?brand=The%20Hoxton)  
+  The Hoxton · Barcelona · Supervisor · F&B and restaurants · **NEW**
+- [Restaurant Supervisor](https://careers.ennismore.com/?brand=The%20Hoxton)  
+  The Hoxton · Barcelona · Supervisor · F&B and restaurants · **NEW**
+- [Restaurant Supervisor (m/f/d)](https://careers.ennismore.com/?brand=The%20Hoxton)  
+  The Hoxton · Barcelona · Supervisor · F&B and restaurants · **NEW**
 - [Encargado/a de turno - Tierra Burrito Pozuelo](https://tierra-burritos.viterbit.site/encargado-a-de-turno-tierra-burrito-pozuelo-UlC2WLLIPAxJ/)  
   Tierra Burrito · Madrid · Supervisor · F&B and restaurants · **NEW**
 - [Encargado/a de turno- Tierra Burrito la Moraleja](https://tierra-burritos.viterbit.site/encargado-a-de-turno-tierra-burrito-la-moraleja-b_DV89-0Df2k/)  
@@ -131,6 +455,78 @@ Tap a title to open the page where you apply. Stars and Michelin: not confirmed 
   Marriott (W, EDITION, Hotel Arts, Palace, AC...) · Barcelona · Supervisor · Other · **NEW**
 - [Guest Experience Supervisor - Hotel Arts Barcelona](https://careers.marriott.com/guest-experience-supervisor-hotel-arts-barcelona/job/P1-7843637-0)  
   Marriott (W, EDITION, Hotel Arts, Palace, AC...) · Barcelona · Supervisor · Front office and guest relations · **NEW**
+- [AV Supervisor (Vietnamese Local Only)](https://careers.ennismore.com/?brand=brand--sls&team=Choose&country=Choose&city=Choose)  
+  SLS Hotel Barcelona · Barcelona · Supervisor · Other · **NEW**
+- [Bellperson Supervisor](https://careers.ennismore.com/?brand=brand--sls&team=Choose&country=Choose&city=Choose)  
+  SLS Hotel Barcelona · Barcelona · Supervisor · Other · **NEW**
+- [Boutique Supervisor](https://careers.ennismore.com/?brand=brand--sls&team=Choose&country=Choose&city=Choose)  
+  SLS Hotel Barcelona · Barcelona · Supervisor · Other · **NEW**
+- [Bus Driver Team Leader](https://careers.ennismore.com/?brand=brand--sls&team=Choose&country=Choose&city=Choose)  
+  SLS Hotel Barcelona · Barcelona · Supervisor · Other · **NEW**
+- [Captain Waiter/ ess](https://careers.ennismore.com/?brand=brand--sls&team=Choose&country=Choose&city=Choose)  
+  SLS Hotel Barcelona · Barcelona · Supervisor · Other · **NEW**
+- [Floor Supervisor – Lotti’s](https://careers.ennismore.com/?brand=brand--sls&team=Choose&country=Choose&city=Choose)  
+  SLS Hotel Barcelona · Barcelona · Supervisor · Other · **NEW**
+- [Front Office Supervisor](https://careers.ennismore.com/?brand=brand--sls&team=Choose&country=Choose&city=Choose)  
+  SLS Hotel Barcelona · Barcelona · Supervisor · Front office and guest relations · **NEW**
+- [Front Office Supervisor (Russian-Speaking)](https://careers.ennismore.com/?brand=brand--sls&team=Choose&country=Choose&city=Choose)  
+  SLS Hotel Barcelona · Barcelona · Supervisor · Front office and guest relations · **NEW**
+- [Guest Relations Supervisor (Russian-Speaking)](https://careers.ennismore.com/?brand=brand--sls&team=Choose&country=Choose&city=Choose)  
+  SLS Hotel Barcelona · Barcelona · Supervisor · Front office and guest relations · **NEW**
+- [HVAC Supervisor](https://careers.ennismore.com/?brand=brand--sls&team=Choose&country=Choose&city=Choose)  
+  SLS Hotel Barcelona · Barcelona · Supervisor · Other · **NEW**
+- [Night Supervisor](https://careers.ennismore.com/?brand=brand--sls&team=Choose&country=Choose&city=Choose)  
+  SLS Hotel Barcelona · Barcelona · Supervisor · Other · **NEW**
+- [Reception Supervisor](https://careers.ennismore.com/?brand=brand--sls&team=Choose&country=Choose&city=Choose)  
+  SLS Hotel Barcelona · Barcelona · Supervisor · Front office and guest relations · **NEW**
+- [Roller Skater Supervisor](https://careers.ennismore.com/?brand=brand--sls&team=Choose&country=Choose&city=Choose)  
+  SLS Hotel Barcelona · Barcelona · Supervisor · Other · **NEW**
+- [Shift Leader Front Office (f/m/d)](https://careers.ennismore.com/?brand=brand--sls&team=Choose&country=Choose&city=Choose)  
+  SLS Hotel Barcelona · Barcelona · Supervisor · Front office and guest relations · **NEW**
+- [Shift Leader Front Office (w/m/d)](https://careers.ennismore.com/?brand=brand--sls&team=Choose&country=Choose&city=Choose)  
+  SLS Hotel Barcelona · Barcelona · Supervisor · Front office and guest relations · **NEW**
+- [Stewarding Supervisor](https://careers.ennismore.com/?brand=brand--sls&team=Choose&country=Choose&city=Choose)  
+  SLS Hotel Barcelona · Barcelona · Supervisor · Other · **NEW**
+- [Stewarding Team Leader](https://careers.ennismore.com/?brand=brand--sls&team=Choose&country=Choose&city=Choose)  
+  SLS Hotel Barcelona · Barcelona · Supervisor · Other · **NEW**
+- [Therapist Team Leader/Yoga Instructor](https://careers.ennismore.com/?brand=brand--sls&team=Choose&country=Choose&city=Choose)  
+  SLS Hotel Barcelona · Barcelona · Supervisor · Other · **NEW**
+- [AV Supervisor (Vietnamese Local Only)](https://careers.ennismore.com/?brand=The%20Hoxton)  
+  The Hoxton · Barcelona · Supervisor · Other · **NEW**
+- [Bellperson Supervisor](https://careers.ennismore.com/?brand=The%20Hoxton)  
+  The Hoxton · Barcelona · Supervisor · Other · **NEW**
+- [Boutique Supervisor](https://careers.ennismore.com/?brand=The%20Hoxton)  
+  The Hoxton · Barcelona · Supervisor · Other · **NEW**
+- [Bus Driver Team Leader](https://careers.ennismore.com/?brand=The%20Hoxton)  
+  The Hoxton · Barcelona · Supervisor · Other · **NEW**
+- [Captain Waiter/ ess](https://careers.ennismore.com/?brand=The%20Hoxton)  
+  The Hoxton · Barcelona · Supervisor · Other · **NEW**
+- [Floor Supervisor – Lotti’s](https://careers.ennismore.com/?brand=The%20Hoxton)  
+  The Hoxton · Barcelona · Supervisor · Other · **NEW**
+- [Front Office Supervisor](https://careers.ennismore.com/?brand=The%20Hoxton)  
+  The Hoxton · Barcelona · Supervisor · Front office and guest relations · **NEW**
+- [Front Office Supervisor (Russian-Speaking)](https://careers.ennismore.com/?brand=The%20Hoxton)  
+  The Hoxton · Barcelona · Supervisor · Front office and guest relations · **NEW**
+- [Guest Relations Supervisor (Russian-Speaking)](https://careers.ennismore.com/?brand=The%20Hoxton)  
+  The Hoxton · Barcelona · Supervisor · Front office and guest relations · **NEW**
+- [HVAC Supervisor](https://careers.ennismore.com/?brand=The%20Hoxton)  
+  The Hoxton · Barcelona · Supervisor · Other · **NEW**
+- [Night Supervisor](https://careers.ennismore.com/?brand=The%20Hoxton)  
+  The Hoxton · Barcelona · Supervisor · Other · **NEW**
+- [Reception Supervisor](https://careers.ennismore.com/?brand=The%20Hoxton)  
+  The Hoxton · Barcelona · Supervisor · Front office and guest relations · **NEW**
+- [Roller Skater Supervisor](https://careers.ennismore.com/?brand=The%20Hoxton)  
+  The Hoxton · Barcelona · Supervisor · Other · **NEW**
+- [Shift Leader Front Office (f/m/d)](https://careers.ennismore.com/?brand=The%20Hoxton)  
+  The Hoxton · Barcelona · Supervisor · Front office and guest relations · **NEW**
+- [Shift Leader Front Office (w/m/d)](https://careers.ennismore.com/?brand=The%20Hoxton)  
+  The Hoxton · Barcelona · Supervisor · Front office and guest relations · **NEW**
+- [Stewarding Supervisor](https://careers.ennismore.com/?brand=The%20Hoxton)  
+  The Hoxton · Barcelona · Supervisor · Other · **NEW**
+- [Stewarding Team Leader](https://careers.ennismore.com/?brand=The%20Hoxton)  
+  The Hoxton · Barcelona · Supervisor · Other · **NEW**
+- [Therapist Team Leader/Yoga Instructor](https://careers.ennismore.com/?brand=The%20Hoxton)  
+  The Hoxton · Barcelona · Supervisor · Other · **NEW**
 - [Jefe/a de Sector](https://careers.unicohotels.com/jobs/8824887-jefe-a-de-sector)  
   Único Hotels · Madrid · Supervisor · Other · **NEW**
 
