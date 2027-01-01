@@ -8,7 +8,7 @@ from . import notify, sources
 from .net import Blocked
 from .rules import norm, city, level, department, group
 
-GROUPS = {1: "Best match", 2: "Other F&B management", 3: "All other departments", 4: "To review"}
+GROUPS = {1: "Best match", 2: "F&B management", 3: "Front office and operations", 5: "Supervisor jobs", 4: "To review"}
 
 
 def read(e, cfg):
@@ -99,7 +99,7 @@ def merge(old, results, cfg, today, known=None, clock=""):
 
 
 def order(j):
-    return (j["group"], not j["luxury"], j["first_seen"] != j["last_seen"], j["company"].lower(), j["title"])
+    return (j["group"], j["department"] not in ("F&B and restaurants", "Bars", "Events and banqueting"), not j["luxury"], j["first_seen"] != j["last_seen"], j["company"].lower(), j["title"])
 
 
 def listing(jobs, run):

@@ -37,6 +37,8 @@ def level(title, cfg):
 
 def department(title, cfg, employer_type=""):
     t = norm(title)
+    if has(t, cfg["hide_words"]):
+        return "Hidden"
     dep = next((d for d, w in cfg["departments"].items() if has(t, w)), "Other")
     if employer_type.startswith("Restaurant") and dep in ("Other", "Operations and general management"):
         return "F&B and restaurants"
@@ -44,11 +46,16 @@ def department(title, cfg, employer_type=""):
 
 
 def group(title, lvl, dep, cfg, employer_type=""):
-    t = re.sub(r" (de|del|la|of) ", " ", norm(title))
+    """1 best match, 2 F&B, 3 front office and operations, 4 to review, 5 supervisors."""
+    if lvl == "Supervisor":
+        return 5
     if lvl == "To review":
         return 4
-    if has(t, [re.sub(r" (de|del|la|of) ", " ", norm(b)) for b in cfg["best_match"]]):
+    t = re.sub(r" (de|del|la|of) ", " ", norm(title))
+    if lvl == "Assistant manager" or has(t, [re.sub(r" (de|del|la|of) ", " ", norm(b)) for b in cfg["best_match"]]):
+        return 1        # any assistant manager in a department that is not hidden
+    if employer_type.startswith("Restaurant") and has(t, ["subgerente"]):
         return 1
-    if employer_type.startswith("Restaurant") and has(t, ["assistant manager", "assistant general manager", "subdirector", "subgerente"]):
-        return 1        # at a restaurant this is the Assistant Restaurant Manager
+    if dep == "Other":
+        return 4        # clear level, but not clear that it is hotel or restaurant operations
     return 2 if dep in cfg["fnb_departments"] else 3

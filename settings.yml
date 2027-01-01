@@ -25,15 +25,16 @@ best_match:            # shown first
 
 levels:                # first level that matches wins
   Assistant manager: [assistant manager, assistant general manager, assistant director, "assistant [a-z& ]{1,40} manager", "assistant [a-z& ]{1,40} director", deputy, subdirector, subdireccion, subjefe, "segundos? (maitre|jefe|de cocina)", "2o (maitre|jefe|de cocina)", sous chef, subgobernanta, assistant executive housekeeper, assistant head, "adjunto a? ?(la |al )?(direccion|director|jefe|responsable)", duty manager, night manager, jefe de noche]
+  Supervisor: [supervisor, supervisora, supervisores, team leader, captain, "jefe de sector", "(encargado|encargada|encargados|responsable|jefe) de turno", "shift (leader|manager|supervisor)"]
   General manager: [general manager, director general, hotel manager, "director (de|del) hotel", "hotel director", managing director, cluster general manager]
   Director: [director, directora, direccion de, vice president, vp, chief]
   Head of department: [head, jefe, jefa, executive chef, chef ejecutivo, head chef, executive housekeeper, gobernanta, gobernante, maitre, "chef de cocina"]
   Manager: [manager, gerente, encargado, encargada, encargados, responsable, subgerente]
 
-always_exclude: [internshipp, intern, interns, internship, internships, practicas, trainee, trainees, trainee programme, becario, beca, apprentice, aprendiz, working student, estudiante, supervisor, supervisora, supervisores]
-never_manager: [jefe de partida, jefe de rango, jefe de sector, chef de partie, chef de rang, demi chef, night auditor]
-exclude_if_no_manager_word: [waiter, waitress, waiters, server, camarero, camarera, camareros, runner, commis, ayudante, auxiliar, receptionist, recepcionista, recepcionistas, botones, bellboy, bellman, host, hostess, cocinero, cocinera, cocineros, cook, barista, barman, bartender, barback, mozo, limpieza, cleaner, room attendant, housekeeping attendant, attendant, valet, agent, agente, clerk, friegaplatos, dishwasher, steward, kitchen porter, porter, doorman, tecnico de mantenimiento, maintenance technician, repartidor, rider, dependiente, team member, crew, socorrista, lifeguard, therapist, terapeuta, pastelero, oficial, animador, administrativo, administratiu, contable, tecnico, tecnic, monitor, monitors, "personal (de|equipo|mantenimiento)", dependientes, sushiman, "mantenimiento y", "especialista mantenimiento", equip, candidatura, abogado, interiorista, interiorsta, delineante, florist, bellhop, fisioterapeuta, night audit, housekeeper, "quieres trabajar"]
-send_to_review: ["junior [a-z ]*manager", turno, shift, assistant to, management assistant, asistente de direccion, community manager, account manager, team leader, project manager, product manager]
+always_exclude: [internshipp, intern, interns, internship, internships, practicas, trainee, trainees, trainee programme, becario, beca, apprentice, aprendiz, working student, estudiante]
+never_manager: [jefe de partida, jefe de rango, chef de partie, chef de rang, demi chef, night auditor]
+exclude_if_no_manager_word: [waiter, waitress, waiters, server, camarero, camarera, camareros, runner, commis, ayudante, auxiliar, receptionist, recepcionista, recepcionistas, botones, bellboy, bellman, host, hostess, cocinero, cocinera, cocineros, cook, barista, barman, bartender, barback, mozo, limpieza, cleaner, room attendant, housekeeping attendant, attendant, valet, agent, agente, clerk, friegaplatos, dishwasher, steward, kitchen porter, porter, doorman, tecnico de mantenimiento, maintenance technician, repartidor, rider, dependiente, team member, crew, socorrista, lifeguard, therapist, terapeuta, pastelero, oficial, animador, administrativo, administratiu, contable, tecnico, tecnic, monitor, monitors, "personal (de|equipo|mantenimiento)", dependientes, sushiman, "mantenimiento y", "especialista mantenimiento", equip, candidatura, abogado, interiorista, interiorsta, delineante, florist, bellhop, fisioterapeuta, night audit, housekeeper, "quieres trabajar", unete]
+send_to_review: ["junior [a-z ]*manager", assistant to, management assistant, asistente de direccion, community manager, account manager, project manager, product manager]
 
 departments:           # first match wins
   Kitchen: [chef, chefs, sous, cocinero, pizzero, pastelero, obrador, kitchen, cocina, culinary, pastry, pasteleria]
@@ -51,9 +52,12 @@ departments:           # first match wins
   Rooms: [rooms, room division, alojamiento]
   Operations and general management: [general manager, operations, operaciones, hotel manager, hotel, pre-opening, preopening, opening, club, gerente, encargado, director general, area manager]
 
-notify_groups: [1, 2, 3]         # phone alerts: 1 best match, 2 other F&B, 3 other departments, 4 to review
+notify_groups: [1, 2, 3]         # phone alerts: 1 best match, 2 F&B, 3 front office and operations, 4 to review, 5 supervisors
 
-hide_departments: [Kitchen]      # never shown
+# never shown: only front office, F&B, events and hotel operations are wanted
+hide_departments: [Hidden, Kitchen, Revenue and reservations, Sales and marketing, HR and training, Finance, Engineering and quality, Spa and wellness, Housekeeping]
+# a job with one of these words is hidden, even if the title also says restaurant or events
+hide_words: [engineer, engineering, architect, finance, financial, controller, payroll, revenue, marketing, sales, procurement, "^comercial", "(director|directora|jefe|ejecutivo|responsable) (de )?(ventas|comercial|compras)"]
 
 fnb_departments: [F&B and restaurants, Bars, Events and banqueting]
 

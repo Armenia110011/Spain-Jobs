@@ -10,9 +10,9 @@ def test_levels():
         "Assistant Food & Beverage Manager": "Assistant manager", "Night Manager": "Assistant manager", "Jefe/a de Bares": "Head of department",
         "Director of Food and Beverage": "Director", "Restaurant Manager - Florentine Madrid (Opening)": "Manager", "Encargado/a de sala": "Manager",
         "General Manager": "General manager", "Maître / Jefe de sala": "Head of department", "Director/a de Hotel": "General manager",
-        "Sous Chef": "Assistant manager", "Housekeeping Supervisor": None, "F&B Intern": None, "Camarero/a": None, "Jefe/a de Partida": None,
+        "Sous Chef": "Assistant manager", "Restaurant Supervisor": "Supervisor", "Supervisor/a de Recepción": "Supervisor", "Jefe/a de Sector": "Supervisor", "Assistant Front Office Manager": "Assistant manager", "Jefe/a de Rango": None, "F&B Intern": None, "Camarero/a": None, "Jefe/a de Partida": None,
         "Chef de Partie": None, "Prácticas Recepción": None, "Recepcionista": None, "Management Trainee Programme": None,
-        "Recepcionista turno noche": None, "Técnico/a de Sistemas": None, "Encargados/as de Cocina": "Manager", "Segundos/as de cocina": "Assistant manager", "Junior Development Manager Support": "To review", "Encargado de turno": "To review", "Sommelier": "To review", "Comercial Eventos hotel": "To review", "Management Assistant": "To review"}.items():
+        "Recepcionista turno noche": None, "Técnico/a de Sistemas": None, "Encargados/as de Cocina": "Manager", "Segundos/as de cocina": "Assistant manager", "Junior Development Manager Support": "To review", "Encargado de turno": "Supervisor", "Sommelier": "To review", "Comercial Eventos hotel": "To review", "Management Assistant": "To review"}.items():
         assert level(t, C) == want, (t, level(t, C))
 
 
@@ -20,13 +20,13 @@ def test_city_and_group():
     assert city("Barcelona, Spain", C) == "Barcelona" and city("Madrid, Barcelona", C) == "Madrid + Barcelona"
     assert city("Palma, Spain", C) is None and city("Comunidad de Madrid", C) == "Madrid"
     g = lambda t: group(t, level(t, C), department(t, C), C)
-    assert [g(t) for t in ("2º Jefe/a de Sala", "Assistant F&B Manager", "Subdirector/a Restaurante", "Segundo Maître", "Assistant Director of Food & Beverage", "Restaurant Manager", "Revenue Manager", "Sommelier")] == [1, 1, 1, 1, 1, 2, 3, 4]
+    assert [g(t) for t in ("2º Jefe/a de Sala", "Assistant F&B Manager", "Subdirector/a Restaurante", "Segundo Maître", "Assistant Director of Food & Beverage", "Restaurant Manager", "Front Office Manager", "Sommelier", "Assistant Front Office Manager", "Duty Manager", "Bar Supervisor", "Something Else Manager")] == [1, 1, 1, 1, 1, 2, 3, 4, 1, 1, 5, 4]
 
 
 def test_restaurant_assistant_manager_is_best_match():
     t = "MR PORTER - Assistant Manager"
     assert group(t, level(t, C), department(t, C, "Restaurant group"), C, "Restaurant group") == 1
-    assert group(t, level(t, C), department(t, C, "Hotel"), C, "Hotel") == 3
+    assert group(t, level(t, C), department(t, C, "Hotel"), C, "Hotel") == 1
 
 
 def test_open_closed_failed():
@@ -48,12 +48,12 @@ def test_one_language():
     assert one_language({b + "fr/chef-w-barcelona/job/P1-7796025-0", b + "es/chef-w-barcelona/job/P1-7796025-0", b + "chef-w-barcelona/job/P1-7796025-0"}) == {b + "chef-w-barcelona/job/P1-7796025-0"}
 
 
-def test_no_kitchen():
+def test_only_operations():
     e = dict(name="H", read="x", id="h", type="Hotel")
     r = [dict(title=t, location="Madrid", url=t, posted="", employer=None) for t in
-         ("Head Chef", "2º Jefe/a de Cocina", "Sous Chef", "Banquet Chef", "F&B Manager", "Banquet Manager", "Jefe de Sala")]
+         ("Revenue Manager", "Director of Finance", "Events Sales Manager", "Director/a Comercial", "Executive Housekeeper", "Kitchen Supervisor", "HR Manager", "Chief Engineer", "Spa Manager", "Head Chef", "2º Jefe/a de Cocina", "Sous Chef", "Banquet Chef", "F&B Manager", "Banquet Manager", "Jefe de Sala", "Encargado restaurante Las Ventas", "Encargado restaurante centro comercial")]
     a, _ = merge({}, [(e, r, None, False)], C, "2027-01-01")
-    assert {j["title"] for j in a.values()} == {"F&B Manager", "Banquet Manager", "Jefe de Sala"}
+    assert {j["title"] for j in a.values()} == {"F&B Manager", "Banquet Manager", "Jefe de Sala", "Encargado restaurante Las Ventas", "Encargado restaurante centro comercial"}
 
 
 def test_alerts_only_for_really_new_jobs(monkeypatch):
