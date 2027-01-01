@@ -29,7 +29,8 @@ def key(employer, title, c):
 
 def place(r, e):
     """The hotel or restaurant name, when the page gives one and the title does not already say it."""
-    p = r.get("place") or ""
+    m = re.search(r"-in-(.+?)-(?:madrid|barcelona)-spain-jid", r["url"])     # Accor puts the hotel in the address
+    p = m.group(1).replace("-", " ").title() if m else r.get("place") or ""
     return "" if not p or len(p) > 60 or norm(p) in norm(r["title"] + " " + e["name"]) else p
 
 
