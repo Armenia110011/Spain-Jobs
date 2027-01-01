@@ -91,13 +91,29 @@ def messages(host, user, password, days):
             pass
 
 
+def why(x, user, password):
+    """The reason in plain words. The log is public, so never the address, the password or the server's own text."""
+    t = str(x).lower()
+    if not re.fullmatch(r"[^@\s]+@[^@\s]+\.[a-z]+", user, re.I):
+        return "MAIL_USER is not a full email address"
+    if "application-specific" in t or "app password" in t:
+        return "Google wants an app password, not the normal password"
+    if "authenticationfailed" in t or "invalid credentials" in t:
+        return "the address and password were not accepted" + ("" if re.fullmatch("[a-z]{16}", password) else "; MAIL_PASSWORD is not in the form of a Google app password")
+    if "web browser" in t or "alert" in t:
+        return "Google asks the owner to sign in and confirm first"
+    if "disabled" in t or "not enabled" in t:
+        return "mail reading (IMAP) is switched off for this mailbox"
+    return type(x).__name__
+
+
 def everything(cfg, user, password, days, now):
     """(website, time, jobs) from the personal-use pages and then from the alert emails."""
     for url, (name, where) in PAGES.items():
         try:
             r = net.get(url)
             found = jobs_in(r.text, where, cfg, r.url)
-            print(f"{name}: {len(found)} wanted jobs")
+            print(f"{name}: {len(found)} wanted jobs" + ("" if found else f" (page size {len(r.text)}, {r.text.count('<a ')} links)"))
             yield name, now, [dict(j, company=name if j["company"] == "Company not shown" else j["company"]) for j in found]
         except Exception as x:
             print(f"{name}: not read ({type(x).__name__})")
@@ -114,12 +130,13 @@ def everything(cfg, user, password, days, now):
             yield name, sent, found
         print(f"Alert emails: {mails} read")
     except Exception as x:
-        print("Alert emails: the mailbox could not be read:", type(x).__name__)
+        print("Alert emails: the mailbox could not be read:", why(x, user, password))
 
 
 def update(cfg, public):
     """Returns new private jobs for the phone alert. public: jobs already shown from company sites."""
     user, password, lockword = (os.environ.get(k, "").strip() for k in ("MAIL_USER", "MAIL_PASSWORD", "APP_PASSWORD"))
+    user, password = re.sub(r"\s", "", user), re.sub(r"\s", "", password)      # Google shows the 16 letters with spaces
     if not lockword:
         return print("Private area: not set up yet")
     if len(lockword) < 12:

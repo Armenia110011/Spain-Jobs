@@ -109,3 +109,10 @@ def test_due():
     assert due(at(11, 7), "2027-01-02 10:08", "schedule") and not due(at(10, 37), "2027-01-02 10:08", "schedule")
     assert due(at(5, 7), "2027-01-02 01:08", "schedule")
     assert due(at(10, 9), "2027-01-02 10:08", "workflow_dispatch") and due(at(10, 9), None, "schedule")
+
+
+def test_mail_reason_is_private():
+    from bot.inbox import why
+    x = Exception("[AUTHENTICATIONFAILED] Invalid credentials (Failure) me@example.com")
+    assert "were not accepted" in why(x, "me@example.com", "a" * 16) and "example" not in why(x, "me@example.com", "secret")
+    assert "app password" in why(x, "me@example.com", "secret") and "full email" in why(x, "me", "a" * 16)
