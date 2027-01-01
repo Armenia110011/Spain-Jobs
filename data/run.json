@@ -1,5 +1,5 @@
 {
- "finished": "2027-01-01 20:43",
+ "finished": "2027-01-01 20:46",
  "started_by": "workflow_dispatch",
  "connected": 92,
  "failed": [],
@@ -565,7 +565,7 @@
  },
  "watched_at": "2027-01-01T20:41",
  "read": {
-  "greenhouse:sohohouseco": 213,
+  "greenhouse:sohohouseco": 212,
   "greenhouse:thesocialhub": 97,
   "teamtailor:nomade": 19,
   "teamtailor:cataloniahotels": 100,
