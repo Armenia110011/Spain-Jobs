@@ -279,4 +279,4 @@ def adzuna(_, cfg):
     return list(out.values())
 
 
-READERS = {"pinpoint": pinpoint, f.__name__: f for f in (greenhouse, smartrecruiters, teamtailor, recruitee, workable, personio, lever, factorial, join, links, sitemap, viterbit, adzuna)}
+READERS = {f.__name__: f for f in (greenhouse, smartrecruiters, teamtailor, recruitee, workable, personio, lever, factorial, join, links, sitemap, viterbit, pinpoint, adzuna)}
