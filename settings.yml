@@ -36,7 +36,7 @@ exclude_if_no_manager_word: [waiter, waitress, waiters, server, camarero, camare
 send_to_review: ["junior [a-z ]*manager", turno, shift, assistant to, management assistant, asistente de direccion, community manager, account manager, team leader, project manager, product manager]
 
 departments:           # first match wins
-  Kitchen: [chef, kitchen, cocina, culinary, pastry, pasteleria]
+  Kitchen: [chef, chefs, sous, cocinero, pizzero, pastelero, obrador, kitchen, cocina, culinary, pastry, pasteleria]
   Events and banqueting: [event, events, eventos, banquet, banquets, banqueting, banquetes, catering, mice, groups]
   Bars: [bar, bars, bares, beverage manager, mixology, cocteleria]
   F&B and restaurants: ["f&b", food, restaurant, restaurants, restaurante, restaurantes, maitre, sala, outlet, outlets, room service, rooftop, sommelier, breakfast, desayunos]
@@ -50,6 +50,8 @@ departments:           # first match wins
   Engineering and quality: [engineering, mantenimiento, maintenance, quality, calidad, sustainability, it, sistemas, security, seguridad]
   Rooms: [rooms, room division, alojamiento]
   Operations and general management: [general manager, operations, operaciones, hotel manager, hotel, pre-opening, preopening, opening, club, gerente, encargado, director general, area manager]
+
+hide_departments: [Kitchen]      # never shown
 
 fnb_departments: [F&B and restaurants, Bars, Events and banqueting]
 

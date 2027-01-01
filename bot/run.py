@@ -55,6 +55,8 @@ def merge(old, results, cfg, today):
             k = key(emp, r["title"], c)
             kind = e.get("type", "")
             dep = department(r["title"], cfg, kind)
+            if dep in cfg["hide_departments"]:
+                continue
             j = found.setdefault(k, dict(title=r["title"], company=emp, group_name=e["name"], city=c, level=lvl, department=dep,
                  employer_type=e.get("type", "not confirmed"), stars=e.get("stars", "not confirmed"), michelin=e.get("michelin", "not confirmed"),
                  luxury=bool(e.get("luxury")), group=group(r["title"], lvl, dep, cfg, kind), posted=r["posted"], place=place(r, e), url=r["url"], sources=[], links=[]))
@@ -75,6 +77,8 @@ def merge(old, results, cfg, today):
     for k, o in old.items():
         if k in out:
             continue
+        if not level(o["title"], cfg) or department(o["title"], cfg, o["employer_type"]) in cfg["hide_departments"]:
+            continue        # the settings changed and no longer want this job: remove it, do not call it closed
         o = dict(o)
         if o["status"] != "Closed":
             days = (datetime.fromisoformat(today) - datetime.fromisoformat(o["last_seen"])).days

@@ -46,3 +46,11 @@ def test_one_language():
     from bot.sources import one_language
     b = "https://careers.marriott.com/"
     assert one_language({b + "fr/chef-w-barcelona/job/P1-7796025-0", b + "es/chef-w-barcelona/job/P1-7796025-0", b + "chef-w-barcelona/job/P1-7796025-0"}) == {b + "chef-w-barcelona/job/P1-7796025-0"}
+
+
+def test_no_kitchen():
+    e = dict(name="H", read="x", id="h", type="Hotel")
+    r = [dict(title=t, location="Madrid", url=t, posted="", employer=None) for t in
+         ("Head Chef", "2º Jefe/a de Cocina", "Sous Chef", "Banquet Chef", "F&B Manager", "Banquet Manager", "Jefe de Sala")]
+    a, _ = merge({}, [(e, r, None, False)], C, "2027-01-01")
+    assert {j["title"] for j in a.values()} == {"F&B Manager", "Banquet Manager", "Jefe de Sala"}
