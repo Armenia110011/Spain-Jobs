@@ -70,7 +70,6 @@
 - {name: "Iberostar", type: "Hotel chain", check_yourself: "https://www.grupoiberostar.com/es/portal-de-empleo/", why: "the page is protected by a CAPTCHA"}
 - {name: "VP Hoteles (VP Plaza España Design)", type: "Hotel chain", check_yourself: "https://www.vphoteles.com/empleo-hoteles/", why: "the page is protected by a CAPTCHA"}
 - {name: "Azotea Grupo", type: "Restaurant group", check_yourself: "https://azoteagrupo.epreselec.com", why: "the page is protected by a CAPTCHA"}
-- {name: "Sodexo", type: "Catering and events", check_yourself: "https://sodexo.epreselec.com", why: "the page is protected by a CAPTCHA"}
 - {name: "Nobu Hotel Barcelona", type: "Hotel", check_yourself: "https://barcelona.nobuhotels.com/careers/", why: "a fixed page the bot has not been set up for; it may be out of date"}
 - {name: "Grupo El Paraguas (Amazónico, Ten Con Ten)", type: "Restaurant group", check_yourself: "https://elparaguas.wd103.myworkdayjobs.com/es/External_Career_Site", why: "the site refuses the bot"}
 - {name: "Meininger Hotels", type: "Hotel chain", check_yourself: "https://www.meininger-hotels.com/en/career/", why: "its job system refuses the bot"}
@@ -84,5 +83,19 @@
 - {name: "Caterina", type: "Serviced apartments", read: join, id: caterina}
 - {name: "Grupo ConFuego (Ôven, Pizzart, SteakBurger)", type: "Restaurant group", read: links, id: confuego, page: "https://empleo.confuego.es/ofertas-de-trabajo/", pattern: "/ofertas-trabajo/[a-z0-9-]+/?$", simple: true}
 - {name: "Ohla Hotels", type: "Hotel", check_yourself: "https://www.ohlaboutiquehotels.com/es/trabaja-con-nosotros/", why: "the jobs load inside the page, where the bot cannot see them"}
-- {name: "La Martinuca", type: "Restaurant", check_yourself: "https://www.lamartinuca.com/trabaja-con-nosotros/", why: "the jobs load inside the page, where the bot cannot see them"}
 - {name: "Lamucca Company (La Pescadería)", type: "Restaurant group", check_yourself: "https://www.lamuccacompany.com/trabaja-con-nosotros/", why: "its jobs have no separate pages to link to"}
+- {name: "Foodbox", type: "Restaurant group", read: viterbit, id: foodbox}
+- {name: "Life Gourmet Catering", type: "Catering and events", read: viterbit, id: lifegourmetcatering}
+- {name: "La Martinuca", type: "Restaurant", read: viterbit, id: lamartinuca}
+- {name: "Sodexo", type: "Catering and events", read: viterbit, id: sodexo}
+- {name: "Landy Company", type: "not confirmed", read: viterbit, id: company}
+- {name: "Casino Gran Madrid", type: "Nightlife and entertainment", read: viterbit, id: casinogranmadrid}
+- {name: "Grupo Constant", type: "Staffing agency", read: viterbit, id: grupoconstant}
+- {name: "Grup Montaner", type: "Staffing agency", read: viterbit, id: montaner}
+- {name: "Pierre & Vacances", type: "Hotel chain", read: viterbit, id: pierre-vacances}
+- {name: "Empleabilidad ETT", type: "Staffing agency", read: viterbit, id: empleabilidad-ett}
+- {name: "Grupo 360 ETT", type: "Staffing agency", read: viterbit, id: grupo-360-recursos-humanos-ett}
+- {name: "Vincci Hoteles", type: "Hotel chain", read: viterbit, id: vinccihoteles}
+- {name: "Sofitel Barcelona Skipper", type: "Hotel", read: factorial, id: sofitel}
+- {name: "Museo del Jamón", type: "Restaurant chain", read: factorial, id: museodeljamon}
+- {name: "Cømpanium Hospitality (headhunter)", type: "Recruiter", read: links, id: companium, page: "https://www.careers-page.com/companium-hospitality", pattern: "/companium-hospitality/job/"}
