@@ -1,6 +1,6 @@
 """Used when growing the list: visits each candidate's official site, finds its careers page,
 and detects which job system it uses. Writes data/discovery.json. Not part of the daily run."""
-import csv, html, json, re, time
+import csv, html, json, re, subprocess
 from concurrent.futures import ThreadPoolExecutor
 from urllib.parse import urljoin, urlsplit
 import yaml
@@ -28,34 +28,41 @@ def detect(text):
     return hits
 
 
-CITY = {"Madrid": "40.33,-3.84,40.52,-3.55", "Barcelona": "41.32,2.05,41.47,2.23"}
+BOX = {"Madrid": (40.33, -3.84, 40.52, -3.55), "Barcelona": (41.32, 2.05, 41.47, 2.23)}
+AREAS = {"Madrid": "madrid", "Barcelona": "cataluna"}
+
+
+def places(city):
+    """Hotels, restaurants, bars, clubs and caterers with a website, from the OpenStreetMap download by Geofabrik."""
+    raw, small, out = f"{city}.osm.pbf", f"{city}-small.osm.pbf", f"{city}.geojsonseq"
+    subprocess.run(["curl", "-sSfL", "--retry", "3", "-o", raw, f"https://download.geofabrik.de/europe/spain/{AREAS[city]}-latest.osm.pbf"], check=True)
+    subprocess.run(["osmium", "tags-filter", "-O", "-o", small, raw, "nwr/tourism=hotel,apartment,hostel,guest_house", "nwr/amenity=restaurant,bar,nightclub,casino,events_venue", "nwr/craft=caterer"], check=True)
+    subprocess.run(["osmium", "export", "-O", "-f", "geojsonseq", "-o", out, small], check=True)
+    for line in open(out, encoding="utf-8"):
+        f = json.loads(line.strip("\x1e\n"))
+        t, c = f["properties"], f["geometry"]["coordinates"]
+        while isinstance(c[0], list):
+            c = c[0]
+        s, w, n, e = BOX[city]
+        if s < c[1] < n and w < c[0] < e and (t.get("website") or t.get("contact:website")):
+            yield t
 
 
 def from_map():
-    """Every hotel, restaurant, bar and club with a website in both cities, from OpenStreetMap."""
     sites = {}
-    for city, box in CITY.items():
-        for kind, q in {"Hotel": "nwr[tourism~'^(hotel|apartment|hostel|guest_house)$']", "Restaurant": "nwr[amenity=restaurant]", "Bar or club": "nwr[amenity~'^(bar|nightclub|casino|events_venue)$']", "Catering": "nwr[craft=caterer]"}.items():
-            query = f"[out:json][timeout:120];({q}[website]({box});{q}['contact:website']({box}););out tags;"
-            for attempt in range(4):
-                try:
-                    r = net.requests.post("https://overpass-api.de/api/interpreter", data=dict(data=query), headers={"User-Agent": net.UA}, timeout=150)
-                    r.raise_for_status()
-                    break
-                except net.requests.RequestException as x:
-                    print("map service:", x); time.sleep(30)
-            else:
-                continue
-            for e in r.json()["elements"]:
-                t = e["tags"]
-                u = (t.get("website") or t.get("contact:website")).split(";")[0].strip()
-                u = u if u.startswith("http") else "https://" + u
+    for city in BOX:
+        for t in places(city):
+            u = (t.get("website") or t.get("contact:website")).split(";")[0].strip()
+            u = u if u.startswith("http") else "https://" + u
+            try:
                 host = urlsplit(u).netloc.lower().removeprefix("www.")
-                if not host or re.search(r"facebook|instagram|google|booking|tripadvisor|thefork|eltenedor|linktr|wixsite|whatsapp|twitter|airbnb", host):
-                    continue
-                s = sites.setdefault(host, dict(name=t.get("name", host), type=kind, site=f"{urlsplit(u).scheme}://{urlsplit(u).netloc}/", city=set(), places=0, stars=""))
-                s["city"].add(city); s["places"] += 1; s["stars"] = s["stars"] or t.get("stars", "")
-            time.sleep(8)
+            except ValueError:
+                continue
+            if "." not in host or re.search(r"facebook|instagram|google|booking|tripadvisor|thefork|eltenedor|linktr|whatsapp|twitter|airbnb", host):
+                continue
+            kind = "Hotel" if t.get("tourism") in ("hotel", "apartment", "hostel", "guest_house") else "Restaurant" if t.get("amenity") == "restaurant" else "Catering" if t.get("craft") else "Bar or club"
+            s = sites.setdefault(host, dict(name=t.get("name", host), type=kind, site=f"{urlsplit(u).scheme}://{urlsplit(u).netloc}/", city=set(), places=0, stars=""))
+            s["city"].add(city); s["places"] += 1; s["stars"] = s["stars"] or t.get("stars", "")
     for s in sites.values():
         s["city"] = " + ".join(sorted(s["city"]))
     return list(sites.values())
@@ -97,6 +104,13 @@ def check(c):
     return out
 
 
+def safe(c):
+    try:
+        return check(c)
+    except Exception as x:          # one odd website must not stop the whole check
+        return dict(c, error=type(x).__name__)
+
+
 if __name__ == "__main__":
     net.TIMEOUT = 12
     todo = from_map()
@@ -104,7 +118,7 @@ if __name__ == "__main__":
     todo += [c for c in csv.DictReader(open("candidates.csv"), delimiter="|") if urlsplit(c["site"]).netloc.removeprefix("www.") not in hosts]
     print(len(todo), "official sites to check")
     with ThreadPoolExecutor(64) as ex:
-        res = list(ex.map(check, todo))
+        res = list(ex.map(safe, todo))
     useful = [r for r in res if r.get("systems") or r.get("jsonld") or r.get("titles")]
     slim = lambda r: {k: r[k] for k in ("name", "type", "city", "places", "stars", "site", "systems", "careers", "jsonld", "titles") if r.get(k)}
     json.dump([slim(r) for r in useful], open("data/discovery.json", "w"), ensure_ascii=False, indent=1)

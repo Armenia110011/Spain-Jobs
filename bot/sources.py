@@ -241,9 +241,17 @@ def sitemap(i, cfg):
 
 
 def viterbit(i, cfg):
-    base = f"https://{i}.viterbit.site/"
+    base = f"https://{i}/" if "." in i else f"https://{i}.viterbit.site/"
     urls = {u for u in read_maps([base + "sitemap.xml"]) if re.search(r"-[\w-]{12}/$", u)}
     return details(not_junior(urls, cfg))
+
+
+def pinpoint(i, _):
+    out = []
+    for p in net.get(f"https://{i}.pinpointhq.com/postings.json").json()["data"]:
+        l = p.get("location") or {}
+        out.append(job(p["title"], ", ".join(str(l[k]) for k in ("city", "name", "province") if l.get(k)), p["url"]))
+    return out
 
 
 def adzuna(_, cfg):
@@ -271,4 +279,4 @@ def adzuna(_, cfg):
     return list(out.values())
 
 
-READERS = {f.__name__: f for f in (greenhouse, smartrecruiters, teamtailor, recruitee, workable, personio, lever, factorial, join, links, sitemap, viterbit, adzuna)}
+READERS = {"pinpoint": pinpoint, f.__name__: f for f in (greenhouse, smartrecruiters, teamtailor, recruitee, workable, personio, lever, factorial, join, links, sitemap, viterbit, adzuna)}
