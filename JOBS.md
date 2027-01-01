@@ -229,6 +229,9 @@ Tap a title to open the page where you apply. Stars and Michelin: not confirmed 
 - [Customer Experience Area Madrid](https://careers.melia.com/job/Madrid-Customer-Experience-Area-Madrid/1422180033/)  
   Meliá (Gran Meliá, ME, Meliá, INNSiDE) · Madrid · To review · Other · **NEW**
 
+## Failed today (their jobs are not closed)
+
+- Omicron Hotels: apply.workable.com refused the bot (429)
 
 ## Check yourself
 
