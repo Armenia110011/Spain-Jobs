@@ -57,7 +57,7 @@ notify_groups: [1, 2, 3]         # phone alerts: 1 best match, 2 F&B, 3 front of
 # never shown: only front office, F&B, events and hotel operations are wanted
 hide_departments: [Hidden, Kitchen, Revenue and reservations, Sales and marketing, HR and training, Finance, Engineering and quality, Spa and wellness, Housekeeping]
 # a job with one of these words is hidden, even if the title also says restaurant or events
-hide_words: ["servicios tecnicos", construction, "call center", "contact center", facilities, "development manager", "manager de expansion", rewards, salesforce, arquitecto, arquitecta, masajista, masajistas, masseur, masseuse, accountant, ledger, "business developer", "project manager", "jefe de proyectos", "rr hh", subvenciones, cro, engineer, engineering, architect, finance, financial, controller, payroll, revenue, marketing, sales, procurement, "^comercial", "(director|directora|jefe|ejecutivo|responsable) (de )?(ventas|comercial|compras)"]
+hide_words: ["servicios tecnicos", construction, "call center", "contact center", facilities, "facility manager", "gestor de flota", ingeniero, ingeniera, "programa graduate", "development manager", "manager de expansion", rewards, salesforce, arquitecto, arquitecta, masajista, masajistas, masseur, masseuse, accountant, ledger, "business developer", "project manager", "jefe de proyectos", "rr hh", subvenciones, cro, engineer, engineering, architect, finance, financial, controller, payroll, revenue, marketing, sales, procurement, "^comercial", "(director|directora|jefe|ejecutivo|responsable) (de )?(ventas|comercial|compras)"]
 
 fnb_departments: [F&B and restaurants, Bars, Events and banqueting]
 
