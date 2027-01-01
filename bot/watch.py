@@ -9,7 +9,7 @@ from .rules import norm, has, city, level, department, group
 # job boards and sites that do not want bots: never opened here
 NEVER = r"linkedin|indeed|infojobs|turijobs|jobleads|hosco|hosteleo|jobtoday|harri\.com|smartrecruiters|epreselec|necesitocamarero|randstad|infoempleo|join\.chat|whatsapp|facebook|instagram|google\.|cheerfy"
 ELSEWHERE = ["valencia", "sevilla", "malaga", "marbella", "ibiza", "eivissa", "mallorca", "palma", "menorca", "tenerife", "lanzarote", "fuerteventura", "gran canaria", "bilbao", "zaragoza", "alicante", "murcia", "granada", "cordoba", "toledo", "girona", "tarragona", "sitges", "lleida", "san sebastian", "donostia", "santander", "cadiz", "almeria", "andorra", "lisboa", "lisbon", "porto", "paris", "london", "berlin", "milan", "roma", "miami", "dubai", "mexico", "salamanca", "valladolid", "vigo", "coruna", "oviedo", "gijon", "pamplona", "logrono", "huelva", "burgos", "castellon", "benidorm", "costa brava", "punta cana", "brussels", "bruselas", "bruxelles", "prague", "praga", "vienna", "amsterdam", "nice", "marrakech", "riyadh", "saudi", "vietnam", "vietnamese", "doha", "germany", "france", "italy", "portugal"]
-NOT_A_JOB = r"[?!¿¡\"“”@:]|\.$|tratamiento|privacidad|cookie|\b(nuestr|tu|tus|your|our|ser|somos|eres|mi|soy)\w*\b|^-|^(el|la|los|las|the|un|una|si|por|como|about|meet)\b|experiencia|funciones|requisit|formulario|whats|^(de|ayudar|gerer|gérer|toggle|juego) |^(2a |2o )?\w+ de sala de | — |^\w+ \w+ [–—-] |tag manager|group$|hotels$"
+NOT_A_JOB = r"[?!¿¡\"“”@:]|\.$|tratamiento|privacidad|cookie|\b(nuestr|tu|tus|your|our|ser|somos|eres|mi|soy)\w*\b|^-|^(el|la|los|las|the|un|una|si|por|como|about|meet)\b|experiencia|funciones|requisit|formulario|whats|^(de|ayudar|gerer|gérer|toggle|juego) |^(2a |2o )?\w+ de sala de | — |tag manager|group$|hotels$"
 
 
 def spoken(x):
@@ -25,6 +25,8 @@ def titles(page, text, site, cfg):
         t = spoken(m.group(3))
         if not 5 < len(t) < 75 or len(t.split()) > 9 or re.search(NOT_A_JOB, t, re.I):
             continue
+        if re.search(r" [–—-] ", t) and not level(re.split(r" [–—-] ", t)[0], cfg):
+            continue        # "Name Surname - Manager" on a team page
         lvl = level(t, cfg)
         dep = department(t, cfg, site["type"])
         if not lvl or dep in cfg["hide_departments"] or group(t, lvl, dep, cfg, site["type"]) == 4:
@@ -67,4 +69,8 @@ def sites():
 def run(cfg, skip=()):
     net.TIMEOUT, net.LIMIT = 10, 1_500_000
     with ThreadPoolExecutor(40) as ex:
-        return list(ex.map(lambda s: one(s, cfg), [s for s in sites() if f"page:{s['url']}" not in skip]))
+        todo = [s for s in sites() if f"page:{s['url']}" not in skip]
+        first = list(ex.map(lambda s: one(s, cfg), todo))
+    with ThreadPoolExecutor(10) as ex:          # one more try for pages that did not answer
+        again = {s["url"]: ex.submit(one, s, cfg) for s, r in zip(todo, first) if r[2] and not r[3]}
+        return [again[s["url"]].result() if s["url"] in again else r for s, r in zip(todo, first)]

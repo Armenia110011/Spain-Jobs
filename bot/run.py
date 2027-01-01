@@ -128,7 +128,7 @@ def page(jobs, run, market):
     off = run.get("watched", {})
     data = dict(jobs=[{**{k: j.get(k, "") for k in keep}, **({"seen": 1} if all(s.startswith("page:") for s in j["sources"]) else {})} for j in sorted(jobs, key=order) if j["status"] != "Closed"], finished=run["finished"],
                 check=[dict(name=e["name"], url=e["check_yourself"], why=e["why"]) for e in run["check_yourself"]]
-                + [dict(name=f["name"], url="https://" + f["source"].split(":", 1)[1], why="could not be read today: " + f["error"]) for f in run["failed"] if f["blocked"]], missing=market, groups=GROUPS, read=run["connected"], pages=[dict(n=s["name"], c=s["city"], u=s["url"]) for s in watch.sites() if f"page:{s['url']}" not in off.get("blocked", {}) and s["url"] not in off.get("unreachable", [])])
+                + [dict(name=f["name"], url="https://" + f["source"].split(":", 1)[1], why="could not be read today: " + f["error"]) for f in run["failed"] if f["blocked"]], missing=market, groups=GROUPS, read=run["connected"], pages=[dict(n=s["name"], c=s["city"], u=s["url"]) for s in watch.sites() if f"page:{s['url']}" not in off.get("blocked", {})])
     return open("bot/page.html").read().replace("__DATA__", json.dumps(data, ensure_ascii=False).replace("<", "\\u003c"))
 
 
