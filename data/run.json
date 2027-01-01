@@ -1,5 +1,5 @@
 {
- "finished": "2027-01-01 16:06",
+ "finished": "2027-01-01 16:08",
  "started_by": "push",
  "connected": 46,
  "failed": [
@@ -134,7 +134,7 @@
  },
  "open": 129,
  "new": 129,
- "closed_today": 10,
+ "closed_today": 0,
  "groups": {
   "Best match": 5,
   "Other F&B management": 12,
