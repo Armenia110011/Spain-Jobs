@@ -156,25 +156,24 @@ def details(urls, simple=False):
     return out
 
 
-def linked(page, pattern, cfg=None):
+def job_links(page, pattern, must=True):
     text = net.get(page).text
     urls = {urljoin(page, html.unescape(h)).split("#")[0].split("?")[0] for h in re.findall(r'href=["\']([^"\']+)', text)}
-    urls = sorted(u for u in urls if re.search(pattern, u))
-    if not urls and not re.search(r"no (hay|tenemos|open|current)|sin ofertas|0 (jobs|ofertas)|no jobs|próximamente|actualmente no", text, re.I):
+    urls = {u for u in urls if re.search(pattern, u)}
+    if must and not urls and not re.search(r"no (hay|tenemos|open|current)|sin ofertas|0 (jobs|ofertas)|no jobs|próximamente|actualmente no", text, re.I):
         raise ValueError("no job links found on the careers page")
-    return details(not_junior(urls, cfg) if cfg else urls, bool(cfg and cfg["employer"].get("simple")))
+    return urls
 
 
 def links(i, cfg):
-    """A careers page that links to one page per job. pages: how many list pages to follow."""
-    e, out = cfg["employer"], {}
+    """A careers page that links to one page per job. pages: how many list pages to follow at most."""
+    e, urls = cfg["employer"], set()
     for n in range(1, e.get("pages", 1) + 1):
-        found = linked(e["page"] + (f"?page={n}" if n > 1 else ""), e["pattern"], cfg)
-        new = [j for j in found if j["url"] not in out]
-        out.update((j["url"], j) for j in new)
+        new = job_links(e["page"] + (f"?page={n}" if n > 1 else ""), e["pattern"], n == 1) - urls
         if not new:
             break
-    return list(out.values())
+        urls |= new
+    return details(not_junior(urls, cfg), bool(e.get("simple")))
 
 
 def factorial(i, _):
@@ -196,7 +195,7 @@ def factorial(i, _):
 
 
 def join(i, _):
-    return linked(f"https://join.com/companies/{i}", rf"/companies/{i}/\d+-")
+    return details(sorted(job_links(f"https://join.com/companies/{i}", rf"/companies/{i}/\d+-", False)))
 
 
 def read_maps(todo, only=""):
@@ -234,7 +233,7 @@ def sitemap(i, cfg):
     """Big careers sites: read the site's own map, open only Madrid/Barcelona pages that are not junior jobs."""
     start = cfg["employer"].get("map")
     todo = [start] if start else [t for t in (net.robots(f"https://{i}/").site_maps() or [f"https://{i}/sitemap.xml"]) if urlsplit(t).netloc == i]
-    urls = {u for u in read_maps(todo, cfg["employer"].get("only", "")) if re.search(r"/jobs?/|/oferta/", u) and re.search("madrid|barcelona" + cfg["employer"].get("also", ""), norm(unquote(u)))}
+    urls = {u for u in read_maps(todo, cfg["employer"].get("only", "")) if re.search(r"/jobs?/|/oferta/|/annonce/", u) and re.search("madrid|barcelona" + cfg["employer"].get("also", ""), norm(unquote(u)))}
     if not urls:
         raise ValueError("site map lists no Madrid or Barcelona job pages the bot can recognise")
     return details(not_junior(one_language(urls), cfg), cfg["employer"].get("simple"))
