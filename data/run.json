@@ -1,6 +1,6 @@
 {
- "finished": "2027-01-02 00:08",
- "started_by": "workflow_dispatch",
+ "finished": "2027-01-02 00:10",
+ "started_by": "push",
  "connected": 92,
  "failed": [],
  "check_yourself": [
@@ -574,6 +574,7 @@
   "teamtailor:wingspain": 8,
   "recruitee:theentouragegroup": 100,
   "personio:urban-input-group-sl": 1,
+  "workable:omicron-hotels": 6,
   "factorial:ehogroup": 10,
   "factorial:grupoequo": 0,
   "factorial:gruprv": 11,
