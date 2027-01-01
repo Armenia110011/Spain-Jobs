@@ -31,6 +31,10 @@ def one(c):
             o["sample_ld"] = [(j.get("title"), sources.where(j)) for j in sources.postings(net.get(hit[0]).text)][:1]
     except Exception as x:
         o["map_error"] = str(x)[:100]
+    if c["name"] in ("Tragaluz", "Evenia", "Yurbban"):
+        u = [x for x in o["links"] if re.search(r"/jobs?/[\w-]{6,}", x)][0]
+        t = net.get(u).text
+        o = dict(name=c["name"], u=u, ld=[(j.get("title"), sources.where(j)) for j in sources.postings(t)], text=re.sub(r"\s+", " ", re.sub("<[^>]+>", "|", re.sub(r"<(script|style|svg).*?</\1>", "", t, flags=re.S)))[:900])
     return o
 
 

@@ -7,7 +7,6 @@
 - {name: "Hesperia World", type: "Hotel chain", read: teamtailor, id: hesperiaworld}
 - {name: "Florentine", type: "Restaurant", read: teamtailor, id: florentine}
 - {name: "Wingstop España", type: "Restaurant chain", read: teamtailor, id: wingspain}
-- {name: "Accor", type: "Hotel chain", check_yourself: "https://careers.accor.com", why: "its job system tells bots to stay out"}
 - {name: "Radisson Hotel Group", type: "Hotel chain", check_yourself: "https://careers.smartrecruiters.com/RHG", why: "its job system tells bots to stay out"}
 - {name: "Motel One", type: "Hotel chain", check_yourself: "https://careers.smartrecruiters.com/MotelOne", why: "its job system tells bots to stay out"}
 - {name: "DO & CO", type: "Catering and events", check_yourself: "https://careers.smartrecruiters.com/DOCO1", why: "its job system tells bots to stay out"}
@@ -15,7 +14,6 @@
 - {name: "The Entourage Group", type: "Restaurant group", read: recruitee, id: theentouragegroup}
 - {name: "Urban Input Group", type: "not confirmed", read: personio, id: urban-input-group-sl}
 - {name: "Omicron Hotels", type: "Hotel", read: workable, id: omicron-hotels}
-- {name: "Wecamp", type: "Lifestyle", read: factorial, id: wecamp}
 - {name: "Ehogroup", type: "Hotel", read: factorial, id: ehogroup}
 - {name: "Grupo Equo", type: "Hotel", read: factorial, id: grupoequo}
 - {name: "Grup RV", type: "Hotel chain", read: factorial, id: gruprv}
@@ -31,8 +29,6 @@
 - {name: "My Space Barcelona", type: "Serviced apartments", read: join, id: myspacebarcelona}
 - {name: "Mandarin Oriental", type: "Hotel chain", check_yourself: "https://careers.mandarinoriental.com", why: "the site refuses to show its rules for bots, so the bot stays out"}
 - {name: "Minor Hotels (NH, Anantara, Tivoli)", type: "Hotel chain", read: sitemap, id: euamcareers.minorhotels.com}
-- {name: "Marriott", type: "Hotel chain", check_yourself: "https://careers.marriott.com", why: "job addresses do not show the city; needs its own reader"}
-- {name: "RIU Hotels & Resorts", type: "Hotel chain", read: sitemap, id: jobs.riu.com}
 - {name: "Barceló Hotel Group", type: "Hotel chain", read: sitemap, id: barcelo.wd3.myworkdayjobs.com}
 - {name: "Four Seasons", type: "Hotel chain", read: sitemap, id: careers.fourseasons.com, map: "https://careers.fourseasons.com/us/en/sitemap_index.xml"}
 - {name: "Leonardo Hotels", type: "Hotel chain", read: viterbit, id: leonardo-hotels}
@@ -48,3 +44,18 @@
 - {name: "ILUNION Hotels", type: "Hotel chain", check_yourself: "https://ilunion.epreselec.com/Ofertas/Ofertas.aspx", why: "the page is protected by a CAPTCHA"}
 - {name: "Compass Group", type: "Catering and events", check_yourself: "https://compassgroup.epreselec.com/Ofertas/Ofertas.aspx", why: "the page is protected by a CAPTCHA"}
 - {name: "Hilton", type: "Hotel chain", check_yourself: "https://jobs.hilton.com", why: "its site map does not list the jobs"}
+- {name: "Marriott (W, EDITION, Hotel Arts, Palace, AC...)", type: "Hotel chain", read: sitemap, id: careers.marriott.com, also: "|hotel arts"}
+- {name: "Accor (Sofitel, SLS, Hoxton, Novotel...)", type: "Hotel chain", read: sitemap, id: careers.accor.com, map: "https://careers.accor.com/vacanciessitemap.xml"}
+- {name: "Meliá (Gran Meliá, ME, Meliá, INNSiDE)", type: "Hotel chain", read: sitemap, id: careers.melia.com}
+- {name: "Eurostars / Grupo Hotusa", type: "Hotel chain", read: sitemap, id: jobs.grupohotusa.com}
+- {name: "Único Hotels", type: "Hotel", read: teamtailor, id: careers.unicohotels.com}
+- {name: "Big Mamma", type: "Restaurant group", read: teamtailor, id: jobs.bigmammagroup.com}
+- {name: "Five Guys España", type: "Restaurant chain", read: teamtailor, id: empleo.fiveguys.es}
+- {name: "Líbere Hospitality", type: "Serviced apartments", read: teamtailor, id: alliron}
+- {name: "Metropolitan clubs", type: "Wellness club", read: sitemap, id: jobs.clubmetropolitan.com, simple: true}
+- {name: "Yurbban Hospitality", type: "Hotel", read: links, id: yurbban, page: "https://www.careers-page.com/yurbbanhospitalitygroup", pattern: "/yurbbanhospitalitygroup/job/"}
+- {name: "Grupo Tragaluz", type: "Restaurant group", read: links, id: tragaluz, page: "https://grupo-tragaluz.careers.ats.bizneo.cloud/jobs", pattern: "/jobs/[a-z0-9-]+$"}
+- {name: "Evenia Hotels", type: "Hotel chain", read: links, id: evenia, page: "https://trabajaconnosotros.eveniahotels.com/jobs", pattern: "/jobs/[a-z0-9-]+$"}
+- {name: "RIU Hotels & Resorts", type: "Hotel chain", check_yourself: "https://jobs.riu.com", why: "the bot cannot see which jobs are in Madrid or Barcelona"}
+- {name: "Hyatt", type: "Hotel chain", check_yourself: "https://careers.hyatt.com", why: "the site refuses bots"}
+- {name: "IHG (InterContinental, Kimpton)", type: "Hotel chain", check_yourself: "https://careers.ihg.com", why: "the site refuses bots"}

@@ -39,8 +39,9 @@ def smartrecruiters(i, _):
 
 def teamtailor(i, _):
     out, seen, off = [], set(), 0
+    host = i if "." in i else i + ".teamtailor.com"
     while True:
-        text = net.get(f"https://{i}.teamtailor.com/jobs.rss?per_page=100&offset={off}").text
+        text = net.get(f"https://{host}/jobs.rss?per_page=100&offset={off}").text
         if "<!ENTITY" in text:
             raise ValueError("unexpected feed")
         new = 0
@@ -110,8 +111,8 @@ def where(p):
     return ", ".join(str(x) for x in out if x)
 
 
-def details(urls):
-    """Open each job page and read its JobPosting label."""
+def details(urls, simple=False):
+    """Open each job page and read its JobPosting label. simple: plain sites with no label, so use the page heading."""
     if len(urls) > MAX_PAGES:
         raise ValueError(f"{len(urls)} job pages, more than the safety limit")
     out, missing = [], 0
@@ -127,6 +128,10 @@ def details(urls):
         if not p and t:             # older label style: the city is in the page address
             out.append(job(t.group(1), unquote(urlsplit(u).path).replace("-", " "), u))
             continue
+        h1 = re.search(r"<h1[^>]*>(.*?)</h1>", text, re.S)
+        if not p and simple and h1:
+            out.append(job(re.sub("<.*?>", " ", h1.group(1)), unquote(urlsplit(u).path).replace("-", " "), u))
+            continue
         if not p:
             missing += 1
             continue
@@ -136,13 +141,18 @@ def details(urls):
     return out
 
 
-def linked(page, pattern):
+def linked(page, pattern, cfg=None):
     text = net.get(page).text
     urls = {urljoin(page, html.unescape(h)).split("#")[0].split("?")[0] for h in re.findall(r'href=["\']([^"\']+)', text)}
     urls = sorted(u for u in urls if re.search(pattern, u))
     if not urls and not re.search(r"no (hay|tenemos|open|current)|sin ofertas|0 (jobs|ofertas)|no jobs|próximamente|actualmente no", text, re.I):
         raise ValueError("no job links found on the careers page")
-    return details(urls)
+    return details(not_junior(urls, cfg) if cfg else urls)
+
+
+def links(i, cfg):
+    """A careers page that links to one page per job."""
+    return linked(cfg["employer"]["page"], cfg["employer"]["pattern"], cfg)
 
 
 def factorial(i, _):
@@ -188,14 +198,24 @@ def not_junior(urls, cfg):
     return [u for u in sorted(urls) if level(re.sub(r"[-_/]+", " ", unquote(urlsplit(u).path)), cfg)]
 
 
+def one_language(urls):
+    """Big chains list each job once per language. Keep one: English or Spanish first."""
+    rank = lambda u: (not re.search(r"://[^/]+/(global/en/|us/en/)?jobs?/|://[^/]+/[^/]+/job/", u), "/es/" not in u, len(u), u)
+    best = {}
+    for u in sorted(urls, key=rank):
+        ids = re.findall(r"\d{5,}", u)
+        best.setdefault(ids[-1] if ids else u, u)
+    return set(best.values())
+
+
 def sitemap(i, cfg):
     """Big careers sites: read the site's own map, open only Madrid/Barcelona pages that are not junior jobs."""
     start = cfg["employer"].get("map")
     todo = [start] if start else [t for t in (net.robots(f"https://{i}/").site_maps() or [f"https://{i}/sitemap.xml"]) if urlsplit(t).netloc == i]
-    urls = {u for u in read_maps(todo) if re.search(r"/jobs?/", u) and re.search("madrid|barcelona", norm(unquote(u)))}
+    urls = {u for u in read_maps(todo) if re.search(r"/jobs?/|/oferta/", u) and re.search("madrid|barcelona" + cfg["employer"].get("also", ""), norm(unquote(u)))}
     if not urls:
         raise ValueError("site map lists no Madrid or Barcelona job pages the bot can recognise")
-    return details(not_junior(urls, cfg))
+    return details(not_junior(one_language(urls), cfg), cfg["employer"].get("simple"))
 
 
 def viterbit(i, cfg):
@@ -227,4 +247,4 @@ def adzuna(_, cfg):
     return list(out.values())
 
 
-READERS = {f.__name__: f for f in (greenhouse, smartrecruiters, teamtailor, recruitee, workable, personio, lever, factorial, join, sitemap, viterbit, adzuna)}
+READERS = {f.__name__: f for f in (greenhouse, smartrecruiters, teamtailor, recruitee, workable, personio, lever, factorial, join, links, sitemap, viterbit, adzuna)}

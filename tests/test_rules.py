@@ -40,3 +40,9 @@ def test_open_closed_failed():
     assert c[k]["status"] == "Closed"
     d, _ = merge(c, [(e, [r], None, False)], C, "2027-01-04")
     assert d[k]["status"] == "New" and len(d) == 1
+
+
+def test_one_language():
+    from bot.sources import one_language
+    b = "https://careers.marriott.com/"
+    assert one_language({b + "fr/chef-w-barcelona/job/P1-7796025-0", b + "es/chef-w-barcelona/job/P1-7796025-0", b + "chef-w-barcelona/job/P1-7796025-0"}) == {b + "chef-w-barcelona/job/P1-7796025-0"}
