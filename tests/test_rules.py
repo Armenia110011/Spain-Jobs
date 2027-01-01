@@ -51,7 +51,7 @@ def test_one_language():
 def test_only_operations():
     e = dict(name="H", read="x", id="h", type="Hotel")
     r = [dict(title=t, location="Madrid", url=t, posted="", employer=None) for t in
-         ("Revenue Manager", "Director of Finance", "Events Sales Manager", "Director/a Comercial", "Executive Housekeeper", "Kitchen Supervisor", "HR Manager", "Chief Engineer", "Spa Manager", "Head Chef", "2º Jefe/a de Cocina", "Sous Chef", "Banquet Chef", "F&B Manager", "Banquet Manager", "Jefe de Sala", "Encargado restaurante Las Ventas", "Encargado restaurante centro comercial")]
+         ("Revenue Manager", "Director of Finance", "Events Sales Manager", "Director/a Comercial", "Executive Housekeeper", "Kitchen Supervisor", "HR Manager", "Chief Engineer", "Spa Manager", "Segundo jefe de servicios técnicos", "Generalista RR.HH", "Project Manager", "Head Chef", "2º Jefe/a de Cocina", "Sous Chef", "Banquet Chef", "F&B Manager", "Banquet Manager", "Jefe de Sala", "Encargado restaurante Las Ventas", "Encargado restaurante centro comercial")]
     a, _ = merge({}, [(e, r, None, False)], C, "2027-01-01")
     assert {j["title"] for j in a.values()} == {"F&B Manager", "Banquet Manager", "Jefe de Sala", "Encargado restaurante Las Ventas", "Encargado restaurante centro comercial"}
 
