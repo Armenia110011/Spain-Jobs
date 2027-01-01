@@ -7,6 +7,7 @@ import requests
 UA = "HospitalityJobsBot/1.0 (personal job search; reads public job pages once a day)"
 _locks, _last, _robots, _refused, _guard = {}, {}, {}, {}, threading.Lock()
 DELAY = 0.7
+TIMEOUT = 25
 SLOWER = {"myworkdayjobs.com": 3}      # sites that asked us to slow down
 
 
@@ -23,7 +24,7 @@ def _raw(url, **kw):
         if wait > 0:
             time.sleep(wait)
         try:
-            return requests.get(url, headers={"User-Agent": UA}, timeout=25, **kw)
+            return requests.get(url, headers={"User-Agent": UA}, timeout=TIMEOUT, **kw)
         finally:
             _last[host] = time.time()
 

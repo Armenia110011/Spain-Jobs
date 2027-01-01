@@ -1,22 +1,26 @@
 """Used when growing the list: visits each candidate's official site, finds its careers page,
 and detects which job system it uses. Writes data/discovery.json. Not part of the daily run."""
-import csv, html, json, re
+import csv, html, json, re, time
 from concurrent.futures import ThreadPoolExecutor
 from urllib.parse import urljoin, urlsplit
+import yaml
 from . import net
+from .rules import level
+
+CFG = yaml.safe_load(open("settings.yml"))
 
 SYSTEMS = {
-    "teamtailor": r"([\w-]+)\.teamtailor\.com", "factorial": r"([\w-]+)\.factorial(?:hr)?\.(?:es|com)", "smartrecruiters": r"(?:jobs|careers)\.smartrecruiters\.com/(?:\?company=)?([\w-]+)",
+    "teamtailor": r"([\w-]+)\.teamtailor\.com", "factorial": r"([\w-]+)\.factorial(?:hr)?\.(?:es|com)", "viterbit": r"([\w-]+)\.viterbit\.site", "smartrecruiters": r"(?:jobs|careers)\.smartrecruiters\.com/(?:\?company=)?([\w-]+)",
     "greenhouse": r"(?:boards|job-boards)(?:\.eu)?\.greenhouse\.io/(?:embed/job_board(?:/js)?\?for=)?([\w-]+)", "workable": r"apply\.workable\.com/([\w-]+)", "recruitee": r"([\w-]+)\.recruitee\.com",
-    "personio": r"([\w-]+)\.jobs\.personio\.\w+", "lever": r"jobs\.(?:eu\.)?lever\.co/([\w-]+)", "join": r"join\.com/companies/([\w-]+)",
-    "bizneo": r"([\w.-]+\.bizneo(?:hr)?\.com|[\w-]+\.jobs\.bizneo\.com)", "talentclue": r"([\w-]+)\.talentclue\.com", "epreselec": r"([\w-]+)\.epreselec\.com", "workday": r"([\w-]+\.wd\d+\.myworkdayjobs\.com/[\w/-]+)",
-    "successfactors": r"([\w.-]+\.successfactors\.\w+)", "oracle": r"([\w.-]+\.oraclecloud\.com)", "icims": r"([\w-]+\.icims\.com)", "infojobs": r"(infojobs\.net/[\w/.-]+)", "hosco": r"(hosco\.com/[\w/.-]+)", "turijobs": r"(turijobs\.com/[\w/.-]+)", "linkedin": r"(linkedin\.com/company/[\w%-]+/jobs)"}
-IGNORE = {"www", "api", "app", "cdn", "assets", "career", "careers", "help", "blog", "images", "scripts", "tt", "embed", "static", "jobs", "support", "j", "js"}
+    "personio": r"([\w-]+)\.jobs\.personio\.\w+", "lever": r"jobs\.(?:eu\.)?lever\.co/([\w-]+)", "join": r"join\.com/companies/([\w-]+)", "careerspage": r"careers-page\.com/([\w-]+)", "harri": r"(harri\.com/[\w-]+)", "ashby": r"jobs\.ashbyhq\.com/([\w-]+)", "bamboo": r"([\w-]+)\.bamboohr\.com", "pinpoint": r"([\w-]+)\.pinpointhq\.com",
+    "bizneo": r"([\w-]+\.(?:careers\.ats\.bizneo\.cloud|bizneohr\.com|jobs\.bizneo\.com))", "talentclue": r"([\w-]+)\.talentclue\.com", "epreselec": r"([\w-]+)\.epreselec\.com", "workday": r"([\w-]+\.wd\d+\.myworkdayjobs\.com/[\w/-]+)",
+    "successfactors": r"([\w.-]+\.successfactors\.\w+)", "oracle": r"([\w.-]+\.oraclecloud\.com)", "icims": r"([\w-]+\.icims\.com)", "sesame": r"([\w.-]+\.sesametime\.com/[\w/-]+)", "kenjo": r"([\w-]+\.kenjo\.io)", "infojobs": r"(infojobs\.net/[\w/.-]+)", "hosco": r"(hosco\.com/[\w/.-]+)", "turijobs": r"(turijobs\.com/[\w/.-]+)", "jobtoday": r"(jobtoday\.com/[\w/.-]+)"}
+IGNORE = {"www", "api", "app", "cdn", "assets", "assets-aws", "careers-analytics", "scripts", "career", "careers", "help", "blog", "images", "scripts", "tt", "embed", "static", "jobs", "support", "j", "js"}
 WORDS = r"trabaja|empleo|career|jobs?\b|talent|join|unete|únete|work.with|vacan|equipo|recruit|people|treballa"
 
 
 def detect(text):
-    hits = {}
+    hits = {"teamtailor-own-domain": "yes"} if "teamtailor-cdn.com" in text else {"viterbit-own-domain": "yes"} if "viterbit" in text and "vb-job" in text else {"bizneo-own-domain": "yes"} if "assets.bizneo.com" in text else {}
     for s, p in SYSTEMS.items():
         ids = [x for x in re.findall(p, text, re.I) if x.lower() not in IGNORE]
         if ids:
@@ -24,8 +28,47 @@ def detect(text):
     return hits
 
 
+CITY = {"Madrid": "40.33,-3.84,40.52,-3.55", "Barcelona": "41.32,2.05,41.47,2.23"}
+
+
+def from_map():
+    """Every hotel, restaurant, bar and club with a website in both cities, from OpenStreetMap."""
+    sites = {}
+    for city, box in CITY.items():
+        for kind, q in {"Hotel": "nwr[tourism~'^(hotel|apartment|hostel|guest_house)$']", "Restaurant": "nwr[amenity=restaurant]", "Bar or club": "nwr[amenity~'^(bar|nightclub|casino|events_venue)$']", "Catering": "nwr[craft=caterer]"}.items():
+            query = f"[out:json][timeout:120];({q}[website]({box});{q}['contact:website']({box}););out tags;"
+            for attempt in range(4):
+                try:
+                    r = net.requests.post("https://overpass-api.de/api/interpreter", data=dict(data=query), headers={"User-Agent": net.UA}, timeout=150)
+                    r.raise_for_status()
+                    break
+                except net.requests.RequestException as x:
+                    print("map service:", x); time.sleep(30)
+            else:
+                continue
+            for e in r.json()["elements"]:
+                t = e["tags"]
+                u = (t.get("website") or t.get("contact:website")).split(";")[0].strip()
+                u = u if u.startswith("http") else "https://" + u
+                host = urlsplit(u).netloc.lower().removeprefix("www.")
+                if not host or re.search(r"facebook|instagram|google|booking|tripadvisor|thefork|eltenedor|linktr|wixsite|whatsapp|twitter|airbnb", host):
+                    continue
+                s = sites.setdefault(host, dict(name=t.get("name", host), type=kind, site=f"{urlsplit(u).scheme}://{urlsplit(u).netloc}/", city=set(), places=0, stars=""))
+                s["city"].add(city); s["places"] += 1; s["stars"] = s["stars"] or t.get("stars", "")
+            time.sleep(8)
+    for s in sites.values():
+        s["city"] = " + ".join(sorted(s["city"]))
+    return list(sites.values())
+
+
+def manager_titles(text, cfg):
+    """Link texts and headings that look like a management job."""
+    found = {html.unescape(re.sub(r"\s+", " ", re.sub("<.*?>", " ", x))).strip() for _, x in re.findall(r"<(a|h[1-5]|strong|summary)\b[^>]*>(.*?)</\1>", text, re.S)}
+    return sorted(x for x in found if 5 < len(x) < 90 and level(x, cfg) not in (None, "To review"))[:12]
+
+
 def check(c):
-    out = dict(name=c["name"], type=c["type"], site=c["site"])
+    out = dict(c)
     try:
         r = net.get(c["site"])
         t = re.search(r"<title[^>]*>(.*?)</title>", r.text, re.S | re.I)
@@ -44,6 +87,7 @@ def check(c):
                 out["systems"] |= detect(p.text + p.url)
                 if "JobPosting" in p.text:
                     out["jsonld"] = u
+                out["titles"] = sorted(set(out.get("titles", []) + manager_titles(p.text, CFG)))[:15]
                 n = len(set(re.findall(r'href=["\']([^"\']*(?:/job|/oferta|/empleo|/vacan|/position)[^"\']*)', p.text, re.I)))
                 out.setdefault("job_links", {})[p.url] = n
             except Exception as x:
@@ -54,7 +98,15 @@ def check(c):
 
 
 if __name__ == "__main__":
-    with ThreadPoolExecutor(24) as ex:
-        res = list(ex.map(check, csv.DictReader(open("candidates.csv"), delimiter="|")))
-    json.dump(res, open("data/discovery.json", "w"), ensure_ascii=False, indent=1)
-    print(len(res), "checked;", sum("error" in r for r in res), "sites not reachable")
+    net.TIMEOUT = 12
+    todo = from_map()
+    hosts = {urlsplit(t["site"]).netloc.removeprefix("www.") for t in todo}
+    todo += [c for c in csv.DictReader(open("candidates.csv"), delimiter="|") if urlsplit(c["site"]).netloc.removeprefix("www.") not in hosts]
+    print(len(todo), "official sites to check")
+    with ThreadPoolExecutor(64) as ex:
+        res = list(ex.map(check, todo))
+    useful = [r for r in res if r.get("systems") or r.get("jsonld") or r.get("titles")]
+    slim = lambda r: {k: r[k] for k in ("name", "type", "city", "places", "stars", "site", "systems", "careers", "jsonld", "titles") if r.get(k)}
+    json.dump([slim(r) for r in useful], open("data/discovery.json", "w"), ensure_ascii=False, indent=1)
+    json.dump([[r["name"], r["type"], r.get("city", ""), r.get("places", 1), r.get("stars", ""), r["site"], (r.get("careers") or [""])[0], "error" in r] for r in res], open("data/all_sites.json", "w"), ensure_ascii=False, indent=0)
+    print(len(res), "checked,", sum("error" in r for r in res), "not reachable or closed to bots,", len(useful), "with a job system or job titles")
