@@ -1,6 +1,6 @@
 # Hospitality management jobs: Madrid and Barcelona
 
-Last run: 2027-01-01 15:55 (Madrid time). **61 open jobs**, 61 new today. Employers connected: 29. Failed today: 8. Check yourself: 11.
+Last run: 2027-01-01 15:56 (Madrid time). **61 open jobs**, 61 new today. Employers connected: 34. Failed today: 3. Check yourself: 11.
 
 Tap a title to open the page where you apply. Stars and Michelin: not confirmed unless shown.
 
@@ -140,14 +140,9 @@ Tap a title to open the page where you apply. Stars and Michelin: not confirmed 
 
 ## Failed today (their jobs are not closed)
 
-- Omicron Hotels: site could not be reached
-- Wecamp: site could not be reached
-- Ehogroup: site could not be reached
-- Grupo Equo: site could not be reached
-- Roc Hotels: site could not be reached
-- Seaside Collection: site could not be reached
-- RIU Hotels & Resorts: site could not be reached
-- Barceló Hotel Group: barcelo.wd3.myworkdayjobs.com refused the bot (429)
+- Wecamp: site answered with error 404
+- RIU Hotels & Resorts: ValueError: site map lists no Madrid or Barcelona job pages the bot can recognise
+- Barceló Hotel Group: the site would not show its rules for bots today (answer 429)
 
 ## Check yourself
 

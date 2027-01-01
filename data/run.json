@@ -1,54 +1,24 @@
 {
- "finished": "2027-01-01 15:55",
- "started_by": "manual",
- "connected": 29,
+ "finished": "2027-01-01 15:56",
+ "started_by": "push",
+ "connected": 34,
  "failed": [
-  {
-   "name": "Omicron Hotels",
-   "source": "workable:omicron-hotels",
-   "error": "site could not be reached",
-   "blocked": false
-  },
   {
    "name": "Wecamp",
    "source": "factorial:wecamp",
-   "error": "site could not be reached",
-   "blocked": false
-  },
-  {
-   "name": "Ehogroup",
-   "source": "factorial:ehogroup",
-   "error": "site could not be reached",
-   "blocked": false
-  },
-  {
-   "name": "Grupo Equo",
-   "source": "factorial:grupoequo",
-   "error": "site could not be reached",
-   "blocked": false
-  },
-  {
-   "name": "Roc Hotels",
-   "source": "factorial:roc-hotels",
-   "error": "site could not be reached",
-   "blocked": false
-  },
-  {
-   "name": "Seaside Collection",
-   "source": "factorial:seaside-collection",
-   "error": "site could not be reached",
+   "error": "site answered with error 404",
    "blocked": false
   },
   {
    "name": "RIU Hotels & Resorts",
    "source": "sitemap:jobs.riu.com",
-   "error": "site could not be reached",
+   "error": "ValueError: site map lists no Madrid or Barcelona job pages the bot can recognise",
    "blocked": false
   },
   {
    "name": "Barceló Hotel Group",
    "source": "sitemap:barcelo.wd3.myworkdayjobs.com",
-   "error": "barcelo.wd3.myworkdayjobs.com refused the bot (429)",
+   "error": "the site would not show its rules for bots today (answer 429)",
    "blocked": true
   }
  ],
@@ -130,8 +100,13 @@
   "teamtailor:wingspain": 8,
   "recruitee:theentouragegroup": 100,
   "personio:urban-input-group-sl": 1,
+  "workable:omicron-hotels": 6,
+  "factorial:ehogroup": 10,
+  "factorial:grupoequo": 0,
   "factorial:gruprv": 11,
+  "factorial:roc-hotels": 5,
   "factorial:feelathome": 3,
+  "factorial:seaside-collection": 17,
   "factorial:leroomservice": 0,
   "factorial:teresacarlesflaxandkale": 10,
   "factorial:gruporestalia": 0,
