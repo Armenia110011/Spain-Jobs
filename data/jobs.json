@@ -12,6 +12,7 @@
   "luxury": false,
   "group": 1,
   "posted": "Tue, 01 Sep 2026 16:35:19",
+  "place": "",
   "url": "https://empleo.fiveguys.es/jobs/8303805-subgerente-de-restaurante-madrid",
   "sources": [
    "teamtailor:empleo.fiveguys.es"
@@ -36,6 +37,7 @@
   "luxury": false,
   "group": 1,
   "posted": "Mon, 14 Dec 2026 14:54:33",
+  "place": "",
   "url": "https://empleo.fiveguys.es/jobs/8883557-subgerente-de-restaurante-barcelona",
   "sources": [
    "teamtailor:empleo.fiveguys.es"
@@ -60,6 +62,7 @@
   "luxury": false,
   "group": 1,
   "posted": "Thu, 17 Dec 2026 19:30:59",
+  "place": "",
   "url": "https://hesperiaworld.teamtailor.com/jobs/8907149-2-maitre-de-banquetes-y-eventos-hyatt-regency-hesperia-madrid",
   "sources": [
    "teamtailor:hesperiaworld"
@@ -84,6 +87,7 @@
   "luxury": false,
   "group": 1,
   "posted": "",
+  "place": "",
   "url": "https://careers.melia.com/job/Barcelona-Assistant-Food-&-Beverage-Director-Torre-Melina-A-Gran-Melia/1444297633/",
   "sources": [
    "sitemap:careers.melia.com"
@@ -108,6 +112,7 @@
   "luxury": false,
   "group": 1,
   "posted": "2021-10-18 10:09:35 UTC",
+  "place": "",
   "url": "https://careers.the-entouragegroup.com/o/mr-porter-assistant-manager-2",
   "sources": [
    "recruitee:theentouragegroup"
@@ -132,6 +137,7 @@
   "luxury": false,
   "group": 2,
   "posted": "Mon, 28 Dec 2026 11:59:08",
+  "place": "",
   "url": "https://cataloniahotels.teamtailor.com/jobs/8948118-jefe-a-de-bares",
   "sources": [
    "teamtailor:cataloniahotels"
@@ -156,36 +162,13 @@
   "luxury": false,
   "group": 2,
   "posted": "Tue, 20 Oct 2026 09:42:15",
+  "place": "",
   "url": "https://cataloniahotels.teamtailor.com/jobs/8573188-maitre",
   "sources": [
    "teamtailor:cataloniahotels"
   ],
   "links": [
    "https://cataloniahotels.teamtailor.com/jobs/8573188-maitre"
-  ],
-  "first_seen": "2027-01-01",
-  "last_seen": "2027-01-01",
-  "status": "New"
- },
- {
-  "title": "Payroll Manager- Temporal",
-  "company": "Five Guys España",
-  "group_name": "Five Guys España",
-  "city": "Madrid",
-  "level": "Manager",
-  "department": "F&B and restaurants",
-  "employer_type": "Restaurant chain",
-  "stars": "not confirmed",
-  "michelin": "not confirmed",
-  "luxury": false,
-  "group": 2,
-  "posted": "Thu, 31 Dec 2026 10:55:37",
-  "url": "https://empleo.fiveguys.es/jobs/8957227-payroll-manager-temporal",
-  "sources": [
-   "teamtailor:empleo.fiveguys.es"
-  ],
-  "links": [
-   "https://empleo.fiveguys.es/jobs/8957227-payroll-manager-temporal"
   ],
   "first_seen": "2027-01-01",
   "last_seen": "2027-01-01",
@@ -204,6 +187,7 @@
   "luxury": false,
   "group": 2,
   "posted": "2026-12-14",
+  "place": "",
   "url": "https://eatout.viterbit.site/encargado-a-de-restaurante-ribs-alcala-magna-kriSD4rnyzBB/",
   "sources": [
    "viterbit:eatout"
@@ -228,6 +212,7 @@
   "luxury": false,
   "group": 2,
   "posted": "2027-01-01T11:43:57.73620",
+  "place": "",
   "url": "https://careers.marriott.com/food-and-beverage-manager-restaurants-and-bar-w-barcelona/job/P1-7674797-0",
   "sources": [
    "sitemap:careers.marriott.com"
@@ -252,6 +237,7 @@
   "luxury": false,
   "group": 2,
   "posted": "2026-12-01T18:35:05.04160",
+  "place": "",
   "url": "https://careers.marriott.com/head-of-bar-and-beverage-r-d-hotel-arts-barcelona/job/P1-7744247-0",
   "sources": [
    "sitemap:careers.marriott.com"
@@ -276,6 +262,7 @@
   "luxury": false,
   "group": 2,
   "posted": "",
+  "place": "",
   "url": "https://careers.melia.com/job/Madrid-Banquet-Manager-Meli%C3%A1-Barajas/1466976233/",
   "sources": [
    "sitemap:careers.melia.com"
@@ -300,6 +287,7 @@
   "luxury": false,
   "group": 2,
   "posted": "",
+  "place": "",
   "url": "https://careers.melia.com/job/Madrid-Food-&-Beverage-Manager-Meli%C3%A1-Barajas/1463358733/",
   "sources": [
    "sitemap:careers.melia.com"
@@ -324,6 +312,7 @@
   "luxury": false,
   "group": 2,
   "posted": "",
+  "place": "",
   "url": "https://careers.melia.com/job/Madrid-Food-&-Beverage-Manager-Meli%C3%A1-Madrid-Princesa/1462094633/",
   "sources": [
    "sitemap:careers.melia.com"
@@ -348,6 +337,7 @@
   "luxury": false,
   "group": 2,
   "posted": "2021-10-18 10:12:21 UTC",
+  "place": "",
   "url": "https://careers.the-entouragegroup.com/o/mr-porter-bar-manager-1",
   "sources": [
    "recruitee:theentouragegroup"
@@ -372,6 +362,7 @@
   "luxury": false,
   "group": 2,
   "posted": "2024-03-25 12:40:49 UTC",
+  "place": "",
   "url": "https://careers.the-entouragegroup.com/o/mr-porter-barcelona-restaurant-manager",
   "sources": [
    "recruitee:theentouragegroup"
@@ -396,6 +387,7 @@
   "luxury": false,
   "group": 2,
   "posted": "2026-12-24",
+  "place": "",
   "url": "https://tierra-burritos.viterbit.site/gerente-de-restaurante-tierra-burrito-la-moraleja-p1h5GO-X9-yo/",
   "sources": [
    "viterbit:tierra-burritos"
@@ -420,6 +412,7 @@
   "luxury": false,
   "group": 2,
   "posted": "2026-12-31",
+  "place": "",
   "url": "https://tierra-burritos.viterbit.site/gerente-a-de-restaurante-tierra-burrito-12XYptWbdI0V/",
   "sources": [
    "viterbit:tierra-burritos"
@@ -444,6 +437,7 @@
   "luxury": false,
   "group": 3,
   "posted": "2026-11-03T08:49:31+00:00",
+  "place": "",
   "url": "https://careers.accor.com/global/en/job/assistant-chief-engineer-in-the-hoxton-poblenou-barcelona-spain-jid-116197",
   "sources": [
    "sitemap:careers.accor.com"
@@ -468,6 +462,7 @@
   "luxury": false,
   "group": 3,
   "posted": "2026-11-10T12:44:40+00:00",
+  "place": "",
   "url": "https://careers.accor.com/global/en/job/brand-and-pr-manager-in-the-hoxton-poblenou-barcelona-spain-jid-117067",
   "sources": [
    "sitemap:careers.accor.com"
@@ -492,6 +487,7 @@
   "luxury": false,
   "group": 3,
   "posted": "2026-12-23T11:03:58+00:00",
+  "place": "",
   "url": "https://careers.accor.com/global/en/job/head-chef-in-the-hoxton-poblenou-barcelona-spain-jid-121510",
   "sources": [
    "sitemap:careers.accor.com"
@@ -525,6 +521,32 @@
   ],
   "first_seen": "2027-01-01",
   "last_seen": "2027-01-01",
+  "status": "Closed",
+  "closed_on": "2027-01-01"
+ },
+ {
+  "title": "Jefe de Recepción",
+  "company": "Accor (Sofitel, SLS, Hoxton, Novotel...)",
+  "group_name": "Accor (Sofitel, SLS, Hoxton, Novotel...)",
+  "city": "Barcelona",
+  "level": "Head of department",
+  "department": "Front office and guest relations",
+  "employer_type": "Hotel chain",
+  "stars": "not confirmed",
+  "michelin": "not confirmed",
+  "luxury": false,
+  "group": 3,
+  "posted": "2026-12-21T17:48:35+00:00",
+  "place": "",
+  "url": "https://careers.accor.com/global/en/job/jefe-de-recepcion-in-ibis-barcelona-santa-coloma-santa-coloma-de-gramen-jid-121169",
+  "sources": [
+   "sitemap:careers.accor.com"
+  ],
+  "links": [
+   "https://careers.accor.com/global/en/job/jefe-de-recepcion-in-ibis-barcelona-santa-coloma-santa-coloma-de-gramen-jid-121169"
+  ],
+  "first_seen": "2027-01-01",
+  "last_seen": "2027-01-01",
   "status": "New"
  },
  {
@@ -540,6 +562,7 @@
   "luxury": false,
   "group": 3,
   "posted": "2026-12-18T14:41:21+00:00",
+  "place": "",
   "url": "https://careers.accor.com/global/en/job/night-manager-in-the-hoxton-poblenou-barcelona-spain-jid-51027",
   "sources": [
    "sitemap:careers.accor.com"
@@ -564,6 +587,7 @@
   "luxury": false,
   "group": 3,
   "posted": "Wed, 02 Sep 2026 16:36:36",
+  "place": "",
   "url": "https://cataloniahotels.teamtailor.com/jobs/8311592-2-jefe-a-cocina-hotel-catalonia-pl-catalunya",
   "sources": [
    "teamtailor:cataloniahotels"
@@ -588,6 +612,7 @@
   "luxury": false,
   "group": 3,
   "posted": "Thu, 23 Apr 2026 10:15:52",
+  "place": "",
   "url": "https://cataloniahotels.teamtailor.com/jobs/7620692-2-de-cocina",
   "sources": [
    "teamtailor:cataloniahotels"
@@ -612,6 +637,7 @@
   "luxury": false,
   "group": 3,
   "posted": "",
+  "place": "",
   "url": "https://jobs.grupohotusa.com/job/Barcelona-Duty-Manager-Eurostars-Grand-Marina-5-Barcelona-Barc-Barcelona/1378190857/",
   "sources": [
    "sitemap:jobs.grupohotusa.com"
@@ -636,6 +662,7 @@
   "luxury": false,
   "group": 3,
   "posted": "",
+  "place": "",
   "url": "https://jobs.grupohotusa.com/job/Barcelona-Jefea-de-Recepci%C3%B3n-Eurostars-Grand-Marina-5-Apro-Barcelona/1371947957/",
   "sources": [
    "sitemap:jobs.grupohotusa.com"
@@ -660,6 +687,7 @@
   "luxury": false,
   "group": 3,
   "posted": "",
+  "place": "",
   "url": "https://jobs.grupohotusa.com/job/Barcelona-Responsable-de-Compras-Barc-Barcelona/1370785157/",
   "sources": [
    "sitemap:jobs.grupohotusa.com"
@@ -684,12 +712,38 @@
   "luxury": false,
   "group": 3,
   "posted": "",
+  "place": "",
   "url": "https://feelathome.factorial.es/job_posting/people-office-manager-340463",
   "sources": [
    "factorial:feelathome"
   ],
   "links": [
    "https://feelathome.factorial.es/job_posting/people-office-manager-340463"
+  ],
+  "first_seen": "2027-01-01",
+  "last_seen": "2027-01-01",
+  "status": "New"
+ },
+ {
+  "title": "Payroll Manager- Temporal",
+  "company": "Five Guys España",
+  "group_name": "Five Guys España",
+  "city": "Madrid",
+  "level": "Manager",
+  "department": "HR and training",
+  "employer_type": "Restaurant chain",
+  "stars": "not confirmed",
+  "michelin": "not confirmed",
+  "luxury": false,
+  "group": 3,
+  "posted": "Thu, 31 Dec 2026 10:55:37",
+  "place": "",
+  "url": "https://empleo.fiveguys.es/jobs/8957227-payroll-manager-temporal",
+  "sources": [
+   "teamtailor:empleo.fiveguys.es"
+  ],
+  "links": [
+   "https://empleo.fiveguys.es/jobs/8957227-payroll-manager-temporal"
   ],
   "first_seen": "2027-01-01",
   "last_seen": "2027-01-01",
@@ -708,6 +762,7 @@
   "luxury": false,
   "group": 3,
   "posted": "2026-12-26",
+  "place": "",
   "url": "https://careers.fourseasons.com/us/en/job/REQ10395750/Assistant-Director-of-Finance-Four-Seasons-Hotel-Madrid",
   "sources": [
    "sitemap:careers.fourseasons.com"
@@ -732,6 +787,7 @@
   "luxury": false,
   "group": 3,
   "posted": "2026-12-20",
+  "place": "",
   "url": "https://careers.fourseasons.com/us/en/job/REQ10396311/Assistant-Engineering-Manager-Four-Seasons-Hotel-Madrid",
   "sources": [
    "sitemap:careers.fourseasons.com"
@@ -756,6 +812,7 @@
   "luxury": false,
   "group": 3,
   "posted": "",
+  "place": "",
   "url": "https://grupo-gastroadictos.factorial.es/job_posting/encargados-as-y-segundos-as-de-cocina-nueva-apertura-bar-mistela-chamartin-grupo-gastroadictos-308968",
   "sources": [
    "factorial:grupo-gastroadictos"
@@ -780,6 +837,7 @@
   "luxury": false,
   "group": 3,
   "posted": "",
+  "place": "",
   "url": "https://gruponomo.factorial.es/job_posting/jefe-a-de-cocina-cobue-340066",
   "sources": [
    "factorial:gruponomo"
@@ -804,6 +862,7 @@
   "luxury": false,
   "group": 3,
   "posted": "",
+  "place": "",
   "url": "https://gruponomo.factorial.es/job_posting/segundo-jefe-de-cocina-338141",
   "sources": [
    "factorial:gruponomo"
@@ -828,6 +887,7 @@
   "luxury": false,
   "group": 3,
   "posted": "Fri, 06 Nov 2026 11:45:25",
+  "place": "",
   "url": "https://hesperiaworld.teamtailor.com/jobs/8679850-associate-director-of-sales-hyatt-regency-barcelona-tower",
   "sources": [
    "teamtailor:hesperiaworld"
@@ -852,6 +912,7 @@
   "luxury": false,
   "group": 3,
   "posted": "Thu, 17 Dec 2026 15:25:30",
+  "place": "",
   "url": "https://hesperiaworld.teamtailor.com/jobs/8905707-director-a-comercial-director-of-sales-marketing",
   "sources": [
    "teamtailor:hesperiaworld"
@@ -876,6 +937,7 @@
   "luxury": false,
   "group": 3,
   "posted": "Wed, 30 Dec 2026 12:13:46",
+  "place": "",
   "url": "https://hesperiaworld.teamtailor.com/jobs/8954843-guest-relations-manager-hyatt-regency-barcelona-tower",
   "sources": [
    "teamtailor:hesperiaworld"
@@ -901,6 +963,7 @@
   "luxury": false,
   "group": 3,
   "posted": "2026-11-15",
+  "place": "",
   "url": "https://eatout.viterbit.site/segundo-a-de-cocina-restaurante-ribs-la-gavia-lAA7ZuZxOmfj/",
   "sources": [
    "viterbit:eatout"
@@ -925,6 +988,7 @@
   "luxury": false,
   "group": 3,
   "posted": "2026-12-01",
+  "place": "",
   "url": "https://leonardo-hotels.viterbit.site/2o-jefe-de-recepcion-leonardo-royal-hotel-madrid-valdebebas-1p3rNrxR6b5C/",
   "sources": [
    "viterbit:leonardo-hotels"
@@ -949,6 +1013,7 @@
   "luxury": false,
   "group": 3,
   "posted": "2026-05-26",
+  "place": "",
   "url": "https://leonardo-hotels.viterbit.site/room-division-manager-leonardo-royal-hotel-madrid-valdebebas-ZUCnW3cisEIL/",
   "sources": [
    "viterbit:leonardo-hotels"
@@ -973,12 +1038,38 @@
   "luxury": false,
   "group": 3,
   "posted": "2027-01-01T11:43:57.72455",
+  "place": "",
   "url": "https://careers.marriott.com/assistant-front-office-manager-w-barcelona/job/P1-7674830-0",
   "sources": [
    "sitemap:careers.marriott.com"
   ],
   "links": [
    "https://careers.marriott.com/assistant-front-office-manager-w-barcelona/job/P1-7674830-0"
+  ],
+  "first_seen": "2027-01-01",
+  "last_seen": "2027-01-01",
+  "status": "New"
+ },
+ {
+  "title": "Mgr-Sales I - Renaissance Barcelona",
+  "company": "Marriott (W, EDITION, Hotel Arts, Palace, AC...)",
+  "group_name": "Marriott (W, EDITION, Hotel Arts, Palace, AC...)",
+  "city": "Barcelona",
+  "level": "Manager",
+  "department": "Sales and marketing",
+  "employer_type": "Hotel chain",
+  "stars": "not confirmed",
+  "michelin": "not confirmed",
+  "luxury": false,
+  "group": 3,
+  "posted": "2026-12-21T11:52:35.40183",
+  "place": "",
+  "url": "https://careers.marriott.com/mgr-sales-i-renaissance-barcelona/job/P1-7924083-0",
+  "sources": [
+   "sitemap:careers.marriott.com"
+  ],
+  "links": [
+   "https://careers.marriott.com/mgr-sales-i-renaissance-barcelona/job/P1-7924083-0"
   ],
   "first_seen": "2027-01-01",
   "last_seen": "2027-01-01",
@@ -997,6 +1088,7 @@
   "luxury": false,
   "group": 3,
   "posted": "2026-12-21T15:46:49.73257",
+  "place": "",
   "url": "https://careers.marriott.com/travel-industry-sales-manager-the-madrid-edition/job/P1-7991555-0",
   "sources": [
    "sitemap:careers.marriott.com"
@@ -1021,6 +1113,7 @@
   "luxury": false,
   "group": 3,
   "posted": "",
+  "place": "",
   "url": "https://careers.melia.com/job/Madrid-Assistant-Front-Office-Manager-Hotel-Meli%C3%A1-Madrid-Barajas/1457258333/",
   "sources": [
    "sitemap:careers.melia.com"
@@ -1045,6 +1138,7 @@
   "luxury": false,
   "group": 3,
   "posted": "",
+  "place": "",
   "url": "https://careers.melia.com/job/Barcelona-Assistant-Guest-Experience-Manager-Torre-Melina-A-Gran-Melia/1414660433/",
   "sources": [
    "sitemap:careers.melia.com"
@@ -1069,6 +1163,7 @@
   "luxury": false,
   "group": 3,
   "posted": "",
+  "place": "",
   "url": "https://careers.melia.com/job/Madrid-Executive-Chef-Fenix-Gran-Meli%C3%A1/1465550833/",
   "sources": [
    "sitemap:careers.melia.com"
@@ -1093,6 +1188,7 @@
   "luxury": false,
   "group": 3,
   "posted": "",
+  "place": "",
   "url": "https://careers.melia.com/job/Madrid-Executive-Chef-Palacio-de-los-Duques-Gran-Meli%C3%A1/1465548333/",
   "sources": [
    "sitemap:careers.melia.com"
@@ -1117,6 +1213,7 @@
   "luxury": false,
   "group": 3,
   "posted": "",
+  "place": "",
   "url": "https://careers.melia.com/job/Madrid-Head-Chef-Meli%C3%A1-Madrid-Princesa/1459647433/",
   "sources": [
    "sitemap:careers.melia.com"
@@ -1141,6 +1238,7 @@
   "luxury": false,
   "group": 3,
   "posted": "",
+  "place": "",
   "url": "https://careers.melia.com/job/Madrid-SALES-MANAGER-LUXURY-CATALONIA/1467374233/",
   "sources": [
    "sitemap:careers.melia.com"
@@ -1165,6 +1263,7 @@
   "luxury": false,
   "group": 3,
   "posted": "",
+  "place": "",
   "url": "https://careers.melia.com/job/Madrid-Segundo-jefe-de-servicios-t%C3%A9cnicos-Palacio-de-los-Duques-Gran-Meli%C3%A1/1460631233/",
   "sources": [
    "sitemap:careers.melia.com"
@@ -1189,6 +1288,7 @@
   "luxury": false,
   "group": 3,
   "posted": "",
+  "place": "",
   "url": "https://careers.melia.com/job/Madrid-Sous-Chef-F%C3%A9nix-Gran-Meli%C3%A1/1455933033/",
   "sources": [
    "sitemap:careers.melia.com"
@@ -1213,6 +1313,7 @@
   "luxury": false,
   "group": 3,
   "posted": "",
+  "place": "",
   "url": "https://euamcareers.minorhotels.com/job/Madrid-Adjuntoa-a-Responsable-de-Calidad-%28Departamento-housekeeping-Hotels%29-NH-Collection-Eurobuilding/1379273257/",
   "sources": [
    "sitemap:euamcareers.minorhotels.com"
@@ -1237,6 +1338,7 @@
   "luxury": false,
   "group": 3,
   "posted": "",
+  "place": "",
   "url": "https://euamcareers.minorhotels.com/job/Madrid-Adjuntoa-a-Responsable-de-Calidad-NH-Collection-Madrid-Eurobuilding-1/1378886457/",
   "sources": [
    "sitemap:euamcareers.minorhotels.com"
@@ -1261,6 +1363,7 @@
   "luxury": false,
   "group": 3,
   "posted": "",
+  "place": "",
   "url": "https://euamcareers.minorhotels.com/job/Madrid-Area-Director-of-Revenue-Management-Luxury-Minor-Hotels-Europe-&-Americas/1379101957/",
   "sources": [
    "sitemap:euamcareers.minorhotels.com"
@@ -1285,6 +1388,7 @@
   "luxury": false,
   "group": 3,
   "posted": "",
+  "place": "",
   "url": "https://euamcareers.minorhotels.com/job/Madrid-Chief-Engineer-Minor-Hotels-Eu&Am-Madrid-1/1379308257/",
   "sources": [
    "sitemap:euamcareers.minorhotels.com"
@@ -1309,6 +1413,7 @@
   "luxury": false,
   "group": 3,
   "posted": "",
+  "place": "",
   "url": "https://euamcareers.minorhotels.com/job/Madrid-Director-of-Luxury-Sales-%28Spain%29-Minor-Hotels-Eu&Am-Madrid/1376814757/",
   "sources": [
    "sitemap:euamcareers.minorhotels.com"
@@ -1333,6 +1438,7 @@
   "luxury": false,
   "group": 3,
   "posted": "2024-02-13T07:04:03.392Z",
+  "place": "",
   "url": "https://join.com/companies/myspacebarcelona/17033977-director-de-hotel-para-empresa-de-apartamentos-turisticos-barcelona",
   "sources": [
    "join:myspacebarcelona"
@@ -1357,6 +1463,7 @@
   "luxury": false,
   "group": 3,
   "posted": "Thu, 26 Nov 2026 16:19:29",
+  "place": "",
   "url": "https://nomade.teamtailor.com/jobs/8801884-nomade-temple-madrid-front-office-manager",
   "sources": [
    "teamtailor:nomade"
@@ -1380,7 +1487,8 @@
   "michelin": "not confirmed",
   "luxury": false,
   "group": 3,
-  "posted": "2026-12-27",
+  "posted": "2026-12-28",
+  "place": "Grupo Sibuya",
   "url": "https://gruposibuya.viterbit.site/2o-jefe-a-de-cocina-sibuya-pozuelo-9e0mLNzU-XDg/",
   "sources": [
    "viterbit:gruposibuya"
@@ -1405,6 +1513,7 @@
   "luxury": false,
   "group": 3,
   "posted": "2026-12-30",
+  "place": "Grupo Sibuya",
   "url": "https://gruposibuya.viterbit.site/jefe-a-de-cocina-sibuya-padre-damian-YniiXD022R51/",
   "sources": [
    "viterbit:gruposibuya"
@@ -1429,6 +1538,7 @@
   "luxury": false,
   "group": 3,
   "posted": "2026-11-17T03:36:49-05:00",
+  "place": "",
   "url": "https://job-boards.eu.greenhouse.io/sohohouseco/jobs/5039830101",
   "sources": [
    "greenhouse:sohohouseco"
@@ -1453,6 +1563,7 @@
   "luxury": false,
   "group": 3,
   "posted": "2026-11-27T06:35:10-05:00",
+  "place": "",
   "url": "https://job-boards.eu.greenhouse.io/thesocialhub/jobs/5052755101",
   "sources": [
    "greenhouse:thesocialhub"
@@ -1477,6 +1588,7 @@
   "luxury": false,
   "group": 3,
   "posted": "Thu, 03 Dec 2026 15:19:44",
+  "place": "",
   "url": "https://wingspain.teamtailor.com/jobs/8838066-head-of-finance",
   "sources": [
    "teamtailor:wingspain"
@@ -1501,6 +1613,7 @@
   "luxury": false,
   "group": 3,
   "posted": "2026-11-19T12:42:34.46436",
+  "place": "Yurbban Hospitality Group",
   "url": "https://www.careers-page.com/yurbbanhospitalitygroup/job/5W78X4W3",
   "sources": [
    "links:yurbban"
@@ -1525,6 +1638,7 @@
   "luxury": false,
   "group": 3,
   "posted": "2026-12-21T16:25:56.32288",
+  "place": "Yurbban Hospitality Group",
   "url": "https://www.careers-page.com/yurbbanhospitalitygroup/job/RYW3RVV6",
   "sources": [
    "links:yurbban"
@@ -1549,6 +1663,7 @@
   "luxury": false,
   "group": 4,
   "posted": "2026-12-09T12:26:10+00:00",
+  "place": "",
   "url": "https://careers.accor.com/global/en/job/conference-executive-in-sls-barcelona-barcelona-spain-jid-120181",
   "sources": [
    "sitemap:careers.accor.com"
@@ -1573,6 +1688,7 @@
   "luxury": false,
   "group": 4,
   "posted": "2026-12-03T10:35:30+00:00",
+  "place": "",
   "url": "https://careers.accor.com/global/en/job/event-planner-novotel-barcelona-city-in-novotel-barcelona-city-barcelona-spain-jid-41765",
   "sources": [
    "sitemap:careers.accor.com"
@@ -1597,6 +1713,7 @@
   "luxury": false,
   "group": 4,
   "posted": "2026-11-20T11:35:14+00:00",
+  "place": "",
   "url": "https://careers.accor.com/global/en/job/general-ledger-accountant-in-sls-barcelona-barcelona-spain-jid-114794",
   "sources": [
    "sitemap:careers.accor.com"
@@ -1621,6 +1738,7 @@
   "luxury": false,
   "group": 4,
   "posted": "2026-11-30T15:13:37+00:00",
+  "place": "",
   "url": "https://careers.accor.com/global/en/job/luxury-reservation-consultant-full-time-french-speaker-in-barcelona-spain-jid-119163",
   "sources": [
    "sitemap:careers.accor.com"
@@ -1645,6 +1763,7 @@
   "luxury": false,
   "group": 4,
   "posted": "2026-11-30T16:40:54+00:00",
+  "place": "",
   "url": "https://careers.accor.com/global/en/job/luxury-reservation-consultant-full-time-italian-speaker-in-barcelona-spain-jid-119169",
   "sources": [
    "sitemap:careers.accor.com"
@@ -1669,6 +1788,7 @@
   "luxury": false,
   "group": 4,
   "posted": "Fri, 11 Dec 2026 12:14:06",
+  "place": "",
   "url": "https://jobs.bigmammagroup.com/jobs/8872440-junior-assistant-manager-h-m",
   "sources": [
    "teamtailor:jobs.bigmammagroup.com"
@@ -1693,6 +1813,7 @@
   "luxury": false,
   "group": 4,
   "posted": "Tue, 27 Oct 2026 09:33:10",
+  "place": "",
   "url": "https://cataloniahotels.teamtailor.com/jobs/8622044-comercial-rrpp-de-restaurante",
   "sources": [
    "teamtailor:cataloniahotels"
@@ -1717,6 +1838,7 @@
   "luxury": false,
   "group": 4,
   "posted": "Mon, 21 Dec 2026 16:13:31",
+  "place": "",
   "url": "https://cataloniahotels.teamtailor.com/jobs/8925852-comercial-eventos-hotel",
   "sources": [
    "teamtailor:cataloniahotels"
@@ -1742,6 +1864,7 @@
   "luxury": false,
   "group": 4,
   "posted": "Thu, 23 Jul 2026 16:35:18",
+  "place": "",
   "url": "https://cataloniahotels.teamtailor.com/jobs/8116019-gestor-eventos-hotel-media-jornada",
   "sources": [
    "teamtailor:cataloniahotels"
@@ -1775,7 +1898,8 @@
   ],
   "first_seen": "2027-01-01",
   "last_seen": "2027-01-01",
-  "status": "New"
+  "status": "Closed",
+  "closed_on": "2027-01-01"
  },
  {
   "title": "BUSINESS DEVELOPER - MOROCCO AND EGIPT",
@@ -1790,6 +1914,7 @@
   "luxury": false,
   "group": 4,
   "posted": "",
+  "place": "",
   "url": "https://jobs.grupohotusa.com/job/Barcelona-BUSINESS-DEVELOPER-MOROCCO-AND-EGIPT-Apro-Barcelona/1380100657/",
   "sources": [
    "sitemap:jobs.grupohotusa.com"
@@ -1814,6 +1939,7 @@
   "luxury": false,
   "group": 4,
   "posted": "",
+  "place": "",
   "url": "https://jobs.grupohotusa.com/job/Barcelona-Business-Developer-Mercado-Italiano-Apro-Barcelona/1353712357/",
   "sources": [
    "sitemap:jobs.grupohotusa.com"
@@ -1838,6 +1964,7 @@
   "luxury": false,
   "group": 4,
   "posted": "",
+  "place": "",
   "url": "https://jobs.grupohotusa.com/job/Barcelona-COMERCIAL-DESARROLLO-Apro-Barcelona/1356154557/",
   "sources": [
    "sitemap:jobs.grupohotusa.com"
@@ -1862,6 +1989,7 @@
   "luxury": false,
   "group": 4,
   "posted": "",
+  "place": "",
   "url": "https://jobs.grupohotusa.com/job/Madrid-COMERCIAL-NACIONAL-CORPORATE-Apro-Madrid/1356189457/",
   "sources": [
    "sitemap:jobs.grupohotusa.com"
@@ -1886,6 +2014,7 @@
   "luxury": false,
   "group": 4,
   "posted": "",
+  "place": "",
   "url": "https://jobs.grupohotusa.com/job/Barcelona-COMERCIAL-NACIONAL-CORPORATE-%28BCN%29-Apro-Barcelona/1356815257/",
   "sources": [
    "sitemap:jobs.grupohotusa.com"
@@ -1910,6 +2039,7 @@
   "luxury": false,
   "group": 4,
   "posted": "",
+  "place": "",
   "url": "https://jobs.grupohotusa.com/job/Barcelona-COMERCIAL-NACIONAL-MICE-%28BCN%29-Apro-Barcelona/1356192557/",
   "sources": [
    "sitemap:jobs.grupohotusa.com"
@@ -1934,6 +2064,7 @@
   "luxury": false,
   "group": 4,
   "posted": "",
+  "place": "",
   "url": "https://jobs.grupohotusa.com/job/Barcelona-Comercial-Desarrollo-KeyPartners-Barc-Barcelona/1359718957/",
   "sources": [
    "sitemap:jobs.grupohotusa.com"
@@ -1958,6 +2089,7 @@
   "luxury": false,
   "group": 4,
   "posted": "",
+  "place": "",
   "url": "https://jobs.grupohotusa.com/job/Barcelona-Comercial-Nacional-Corporativo-%28Sevilla%29-Apro-Barcelona/1373722357/",
   "sources": [
    "sitemap:jobs.grupohotusa.com"
@@ -1982,6 +2114,7 @@
   "luxury": false,
   "group": 4,
   "posted": "",
+  "place": "",
   "url": "https://jobs.grupohotusa.com/job/Barcelona-Coordinadora-de-Grupos-Eurostars-Grand-Marina-5-Barc-Barcelona/1375862757/",
   "sources": [
    "sitemap:jobs.grupohotusa.com"
@@ -2015,7 +2148,8 @@
   ],
   "first_seen": "2027-01-01",
   "last_seen": "2027-01-01",
-  "status": "New"
+  "status": "Closed",
+  "closed_on": "2027-01-01"
  },
  {
   "title": "Hotel Revenue MICE - Madrid",
@@ -2030,6 +2164,7 @@
   "luxury": false,
   "group": 4,
   "posted": "",
+  "place": "",
   "url": "https://jobs.grupohotusa.com/job/Madrid-Hotel-Revenue-MICE-Madrid-Madr-Madrid/810356302/",
   "sources": [
    "sitemap:jobs.grupohotusa.com"
@@ -2063,7 +2198,8 @@
   ],
   "first_seen": "2027-01-01",
   "last_seen": "2027-01-01",
-  "status": "New"
+  "status": "Closed",
+  "closed_on": "2027-01-01"
  },
  {
   "title": "Night Audit Eurostars Hotel Company - Barcelona",
@@ -2087,7 +2223,8 @@
   ],
   "first_seen": "2027-01-01",
   "last_seen": "2027-01-01",
-  "status": "New"
+  "status": "Closed",
+  "closed_on": "2027-01-01"
  },
  {
   "title": "PROJECT MANAGER",
@@ -2102,6 +2239,7 @@
   "luxury": false,
   "group": 4,
   "posted": "",
+  "place": "",
   "url": "https://jobs.grupohotusa.com/job/Barcelona-PROJECT-MANAGER-Apro-Barcelona/1366542957/",
   "sources": [
    "sitemap:jobs.grupohotusa.com"
@@ -2126,6 +2264,7 @@
   "luxury": false,
   "group": 4,
   "posted": "",
+  "place": "",
   "url": "https://jobs.grupohotusa.com/job/Barcelona-PROJECT-MANAGER-OBRAS-Apro-Barcelona/1363598657/",
   "sources": [
    "sitemap:jobs.grupohotusa.com"
@@ -2150,6 +2289,7 @@
   "luxury": false,
   "group": 4,
   "posted": "",
+  "place": "",
   "url": "https://jobs.grupohotusa.com/job/Madrid-Project-Manager-Expansi%C3%B3n-y-Aperturas-Apro-Madrid/1378387057/",
   "sources": [
    "sitemap:jobs.grupohotusa.com"
@@ -2174,6 +2314,7 @@
   "luxury": false,
   "group": 4,
   "posted": "",
+  "place": "",
   "url": "https://jobs.grupohotusa.com/job/Barcelona-Una-Especialista-de-Subvenciones-Apro-Barcelona/1378246157/",
   "sources": [
    "sitemap:jobs.grupohotusa.com"
@@ -2207,7 +2348,8 @@
   ],
   "first_seen": "2027-01-01",
   "last_seen": "2027-01-01",
-  "status": "New"
+  "status": "Closed",
+  "closed_on": "2027-01-01"
  },
  {
   "title": "Encargado/a de Turno - BARCELONA",
@@ -2222,6 +2364,7 @@
   "luxury": false,
   "group": 4,
   "posted": "Mon, 14 Dec 2026 14:57:37",
+  "place": "",
   "url": "https://empleo.fiveguys.es/jobs/8883588-encargado-a-de-turno-barcelona",
   "sources": [
    "teamtailor:empleo.fiveguys.es"
@@ -2246,6 +2389,7 @@
   "luxury": false,
   "group": 4,
   "posted": "Tue, 06 Oct 2026 17:09:20",
+  "place": "",
   "url": "https://empleo.fiveguys.es/jobs/8507358-encargado-a-de-turno-de-restaurante-madrid",
   "sources": [
    "teamtailor:empleo.fiveguys.es"
@@ -2270,6 +2414,7 @@
   "luxury": false,
   "group": 4,
   "posted": "Mon, 16 Nov 2026 13:00:06",
+  "place": "",
   "url": "https://empleo.fiveguys.es/jobs/8747726-encargado-a-de-turno-de-restaurante-pozuelo",
   "sources": [
    "teamtailor:empleo.fiveguys.es"
@@ -2294,6 +2439,7 @@
   "luxury": false,
   "group": 4,
   "posted": "Fri, 04 Dec 2026 09:51:29",
+  "place": "",
   "url": "https://empleo.fiveguys.es/jobs/8840990-talent-partner",
   "sources": [
    "teamtailor:empleo.fiveguys.es"
@@ -2318,6 +2464,7 @@
   "luxury": false,
   "group": 4,
   "posted": "2026-12-28",
+  "place": "",
   "url": "https://careers.fourseasons.com/us/en/job/REQ10399094/Banquet-Chef-Four-Seasons-Hotel-Madrid",
   "sources": [
    "sitemap:careers.fourseasons.com"
@@ -2342,6 +2489,7 @@
   "luxury": false,
   "group": 4,
   "posted": "2026-12-28",
+  "place": "",
   "url": "https://careers.fourseasons.com/us/en/job/REQ10401509/Revenue-Analyst-Four-Seasons-Hotel-Madrid",
   "sources": [
    "sitemap:careers.fourseasons.com"
@@ -2366,12 +2514,38 @@
   "luxury": false,
   "group": 4,
   "posted": "",
+  "place": "",
   "url": "https://gruprv.factorial.es/job_posting/revenue-analyst-331829",
   "sources": [
    "factorial:gruprv"
   ],
   "links": [
    "https://gruprv.factorial.es/job_posting/revenue-analyst-331829"
+  ],
+  "first_seen": "2027-01-01",
+  "last_seen": "2027-01-01",
+  "status": "New"
+ },
+ {
+  "title": "Pizzero 40h",
+  "company": "Grupo Tragaluz",
+  "group_name": "Grupo Tragaluz",
+  "city": "Madrid",
+  "level": "To review",
+  "department": "F&B and restaurants",
+  "employer_type": "Restaurant group",
+  "stars": "not confirmed",
+  "michelin": "not confirmed",
+  "luxury": false,
+  "group": 4,
+  "posted": "",
+  "place": "",
+  "url": "https://grupo-tragaluz.careers.ats.bizneo.cloud/jobs/pizzero-40h-04347c77-0346-4161-9306-0d1468494937",
+  "sources": [
+   "links:tragaluz"
+  ],
+  "links": [
+   "https://grupo-tragaluz.careers.ats.bizneo.cloud/jobs/pizzero-40h-04347c77-0346-4161-9306-0d1468494937"
   ],
   "first_seen": "2027-01-01",
   "last_seen": "2027-01-01",
@@ -2390,6 +2564,7 @@
   "luxury": false,
   "group": 4,
   "posted": "Wed, 02 Dec 2026 16:34:52",
+  "place": "",
   "url": "https://hesperiaworld.teamtailor.com/jobs/8832344-cost-controller-hyatt-regency-barcelona-tower",
   "sources": [
    "teamtailor:hesperiaworld"
@@ -2414,6 +2589,7 @@
   "luxury": false,
   "group": 4,
   "posted": "2026-12-02",
+  "place": "",
   "url": "https://eatout.viterbit.site/encargado-de-turno-pans-company-sitges-barcelona-f6G5pnl1ckpc/",
   "sources": [
    "viterbit:eatout"
@@ -2438,6 +2614,7 @@
   "luxury": false,
   "group": 4,
   "posted": "2026-12-11",
+  "place": "",
   "url": "https://leonardo-hotels.viterbit.site/comercial-nyx-madrid-DAr6T_OZwnLR/",
   "sources": [
    "viterbit:leonardo-hotels"
@@ -2462,6 +2639,7 @@
   "luxury": false,
   "group": 4,
   "posted": "2026-05-26",
+  "place": "",
   "url": "https://leonardo-hotels.viterbit.site/coordinador-a-de-eventos-leonardo-royal-hotel-madrid-valdebebas-HJVEWT9i8HFW/",
   "sources": [
    "viterbit:leonardo-hotels"
@@ -2486,6 +2664,7 @@
   "luxury": false,
   "group": 4,
   "posted": "2026-11-26",
+  "place": "",
   "url": "https://leonardo-hotels.viterbit.site/generalista-rr-hh-QXeAJ8WUoVlc/",
   "sources": [
    "viterbit:leonardo-hotels"
@@ -2510,6 +2689,7 @@
   "luxury": false,
   "group": 4,
   "posted": "Thu, 15 Oct 2026 12:21:27",
+  "place": "",
   "url": "https://alliron.teamtailor.com/jobs/8551102-breakfast-operations-assistant-18-horas-semana",
   "sources": [
    "teamtailor:alliron"
@@ -2543,7 +2723,8 @@
   ],
   "first_seen": "2027-01-01",
   "last_seen": "2027-01-01",
-  "status": "New"
+  "status": "Closed",
+  "closed_on": "2027-01-01"
  },
  {
   "title": "Catering Sales Coordinator - The Madrid EDITION",
@@ -2558,6 +2739,7 @@
   "luxury": false,
   "group": 4,
   "posted": "2026-12-21T11:52:20.61907",
+  "place": "",
   "url": "https://careers.marriott.com/catering-sales-coordinator-the-madrid-edition/job/P1-7991343-0",
   "sources": [
    "sitemap:careers.marriott.com"
@@ -2591,7 +2773,8 @@
   ],
   "first_seen": "2027-01-01",
   "last_seen": "2027-01-01",
-  "status": "New"
+  "status": "Closed",
+  "closed_on": "2027-01-01"
  },
  {
   "title": "Guest Experience Expert - Renaissance Barcelona",
@@ -2606,6 +2789,7 @@
   "luxury": false,
   "group": 4,
   "posted": "2026-12-31T11:46:51.43990",
+  "place": "",
   "url": "https://careers.marriott.com/guest-experience-expert-renaissance-barcelona/job/P1-8047623-0",
   "sources": [
    "sitemap:careers.marriott.com"
@@ -2630,36 +2814,13 @@
   "luxury": false,
   "group": 4,
   "posted": "2026-12-28T19:44:00.94603",
+  "place": "",
   "url": "https://careers.marriott.com/maintenance-hotel-arts-barcelona/job/P1-8031434-0",
   "sources": [
    "sitemap:careers.marriott.com"
   ],
   "links": [
    "https://careers.marriott.com/maintenance-hotel-arts-barcelona/job/P1-8031434-0"
-  ],
-  "first_seen": "2027-01-01",
-  "last_seen": "2027-01-01",
-  "status": "New"
- },
- {
-  "title": "Mgr-Sales I - Renaissance Barcelona",
-  "company": "Marriott (W, EDITION, Hotel Arts, Palace, AC...)",
-  "group_name": "Marriott (W, EDITION, Hotel Arts, Palace, AC...)",
-  "city": "Barcelona",
-  "level": "To review",
-  "department": "Sales and marketing",
-  "employer_type": "Hotel chain",
-  "stars": "not confirmed",
-  "michelin": "not confirmed",
-  "luxury": false,
-  "group": 4,
-  "posted": "2026-12-21T11:52:35.40183",
-  "url": "https://careers.marriott.com/mgr-sales-i-renaissance-barcelona/job/P1-7924083-0",
-  "sources": [
-   "sitemap:careers.marriott.com"
-  ],
-  "links": [
-   "https://careers.marriott.com/mgr-sales-i-renaissance-barcelona/job/P1-7924083-0"
   ],
   "first_seen": "2027-01-01",
   "last_seen": "2027-01-01",
@@ -2678,6 +2839,7 @@
   "luxury": false,
   "group": 4,
   "posted": "2026-12-21T11:52:26.24303",
+  "place": "",
   "url": "https://careers.marriott.com/sales-executive-renaissance-barcelona/job/P1-7923999-0",
   "sources": [
    "sitemap:careers.marriott.com"
@@ -2702,6 +2864,7 @@
   "luxury": false,
   "group": 4,
   "posted": "2026-12-15T19:43:00.93040",
+  "place": "",
   "url": "https://careers.marriott.com/w-insider-coordinator-guest-relations-w-barcelona/job/P1-7955083-0",
   "sources": [
    "sitemap:careers.marriott.com"
@@ -2726,6 +2889,7 @@
   "luxury": false,
   "group": 4,
   "posted": "",
+  "place": "",
   "url": "https://careers.melia.com/job/Barcelona-Concierge-Torre-Melina-A-Gran-Meli%C3%A1-Hotel/1370975433/",
   "sources": [
    "sitemap:careers.melia.com"
@@ -2750,6 +2914,7 @@
   "luxury": false,
   "group": 4,
   "posted": "",
+  "place": "",
   "url": "https://careers.melia.com/job/Madrid-Customer-Experience-Area-Madrid/1422180033/",
   "sources": [
    "sitemap:careers.melia.com"
@@ -2774,6 +2939,7 @@
   "luxury": false,
   "group": 4,
   "posted": "",
+  "place": "",
   "url": "https://careers.melia.com/job/Madrid-Groups-and-Events-Coordinator-Innside-Valdebebas/1463555833/",
   "sources": [
    "sitemap:careers.melia.com"
@@ -2807,7 +2973,8 @@
   ],
   "first_seen": "2027-01-01",
   "last_seen": "2027-01-01",
-  "status": "New"
+  "status": "Closed",
+  "closed_on": "2027-01-01"
  },
  {
   "title": "Payroll Coordinator - Centro de Operaciones de Madrid",
@@ -2815,13 +2982,14 @@
   "group_name": "Meliá (Gran Meliá, ME, Meliá, INNSiDE)",
   "city": "Madrid",
   "level": "To review",
-  "department": "Operations and general management",
+  "department": "HR and training",
   "employer_type": "Hotel chain",
   "stars": "not confirmed",
   "michelin": "not confirmed",
   "luxury": false,
   "group": 4,
   "posted": "",
+  "place": "",
   "url": "https://careers.melia.com/job/Madrid-Payroll-Coordinator-Centro-de-Operaciones-de-Madrid/1468982733/",
   "sources": [
    "sitemap:careers.melia.com"
@@ -2846,6 +3014,7 @@
   "luxury": false,
   "group": 4,
   "posted": "",
+  "place": "",
   "url": "https://careers.melia.com/job/Madrid-SALES-ADVISOR-CLUB-BY-MELIA-CASA-DE-LAS-ARTES/1462589833/",
   "sources": [
    "sitemap:careers.melia.com"
@@ -2879,7 +3048,8 @@
   ],
   "first_seen": "2027-01-01",
   "last_seen": "2027-01-01",
-  "status": "New"
+  "status": "Closed",
+  "closed_on": "2027-01-01"
  },
  {
   "title": "Architect Staff - Minor Hotels Eu&Am - Madrid",
@@ -2894,6 +3064,7 @@
   "luxury": false,
   "group": 4,
   "posted": "",
+  "place": "",
   "url": "https://euamcareers.minorhotels.com/job/Madrid-Architect-Staff-Minor-Hotels-Eu&Am-Madrid/1374228557/",
   "sources": [
    "sitemap:euamcareers.minorhotels.com"
@@ -2918,6 +3089,7 @@
   "luxury": false,
   "group": 4,
   "posted": "",
+  "place": "",
   "url": "https://euamcareers.minorhotels.com/job/Madrid-Coordinator-CRO-Madrid/1353002757/",
   "sources": [
    "sitemap:euamcareers.minorhotels.com"
@@ -2942,6 +3114,7 @@
   "luxury": false,
   "group": 4,
   "posted": "",
+  "place": "",
   "url": "https://euamcareers.minorhotels.com/job/Barcelona-F&B-Cluster-Marketing-&-Communication-Minor-Hotels-Barcelona/1375007457/",
   "sources": [
    "sitemap:euamcareers.minorhotels.com"
@@ -2966,6 +3139,7 @@
   "luxury": false,
   "group": 4,
   "posted": "",
+  "place": "",
   "url": "https://euamcareers.minorhotels.com/job/Madrid-Luxury-Hotel-Reservations-Specialist-Madrid/1375278357/",
   "sources": [
    "sitemap:euamcareers.minorhotels.com"
@@ -2990,6 +3164,7 @@
   "luxury": false,
   "group": 4,
   "posted": "",
+  "place": "",
   "url": "https://euamcareers.minorhotels.com/job/Madrid-Marketing-Automation-Specialist-Minor-Hotels-Eu&Am-Madrid/1379952257/",
   "sources": [
    "sitemap:euamcareers.minorhotels.com"
@@ -3014,6 +3189,7 @@
   "luxury": false,
   "group": 4,
   "posted": "",
+  "place": "",
   "url": "https://euamcareers.minorhotels.com/job/Madrid-Proactive-Sales-Executive-NH-Collection-Madrid-Eurobuilding/1380049757/",
   "sources": [
    "sitemap:euamcareers.minorhotels.com"
@@ -3038,6 +3214,7 @@
   "luxury": false,
   "group": 4,
   "posted": "",
+  "place": "",
   "url": "https://euamcareers.minorhotels.com/job/Barcelona-Regional-Financial-Controller-%28Hotels%29-Operational-Finance-Regional-Office-Barcelona/1379887357/",
   "sources": [
    "sitemap:euamcareers.minorhotels.com"
@@ -3062,6 +3239,7 @@
   "luxury": false,
   "group": 4,
   "posted": "",
+  "place": "",
   "url": "https://euamcareers.minorhotels.com/job/Madrid-Trainer-CRO-Madrid/1378682457/",
   "sources": [
    "sitemap:euamcareers.minorhotels.com"
@@ -3086,6 +3264,7 @@
   "luxury": false,
   "group": 4,
   "posted": "2026-12-28",
+  "place": "Grupo Sibuya",
   "url": "https://gruposibuya.viterbit.site/responsable-de-turno-sibuya-pozuelo-Liw_6a152HRk/",
   "sources": [
    "viterbit:gruposibuya"
@@ -3110,6 +3289,7 @@
   "luxury": false,
   "group": 4,
   "posted": "2026-12-15",
+  "place": "",
   "url": "https://tierra-burritos.viterbit.site/encargado-a-de-turno-tierra-burrito-pozuelo-UlC2WLLIPAxJ/",
   "sources": [
    "viterbit:tierra-burritos"
@@ -3134,6 +3314,7 @@
   "luxury": false,
   "group": 4,
   "posted": "2026-12-21",
+  "place": "",
   "url": "https://tierra-burritos.viterbit.site/encargado-a-de-turno-tierra-burrito-la-moraleja-b_DV89-0Df2k/",
   "sources": [
    "viterbit:tierra-burritos"
@@ -3158,6 +3339,7 @@
   "luxury": false,
   "group": 4,
   "posted": "2026-07-10T11:49:38+00:00",
+  "place": "",
   "url": "https://urban-input-group-sl.jobs.personio.com/job/2707797",
   "sources": [
    "personio:urban-input-group-sl"
@@ -3182,6 +3364,7 @@
   "luxury": false,
   "group": 4,
   "posted": "Fri, 23 Jan 2026 20:02:20",
+  "place": "",
   "url": "https://wingspain.teamtailor.com/jobs/7108302-encargado-de-turno-barcelona",
   "sources": [
    "teamtailor:wingspain"
@@ -3206,6 +3389,7 @@
   "luxury": false,
   "group": 4,
   "posted": "Mon, 24 Nov 2025 13:38:20",
+  "place": "",
   "url": "https://wingspain.teamtailor.com/jobs/6831168-responsable-de-turno-madrid",
   "sources": [
    "teamtailor:wingspain"
@@ -3230,6 +3414,7 @@
   "luxury": false,
   "group": 4,
   "posted": "Tue, 20 Jan 2026 17:52:35",
+  "place": "",
   "url": "https://wingspain.teamtailor.com/jobs/7084569-responsable-de-turno-madrugadas-madrid",
   "sources": [
    "teamtailor:wingspain"
@@ -3254,6 +3439,7 @@
   "luxury": false,
   "group": 4,
   "posted": "Tue, 10 Nov 2026 12:47:23",
+  "place": "",
   "url": "https://careers.unicohotels.com/jobs/8697468-mice-sales-specialist-cluster",
   "sources": [
    "teamtailor:careers.unicohotels.com"
@@ -3278,6 +3464,7 @@
   "luxury": false,
   "group": 4,
   "posted": "Thu, 24 Dec 2026 11:06:36",
+  "place": "",
   "url": "https://careers.unicohotels.com/jobs/8944061-project-manager-jefe-a-de-proyectos",
   "sources": [
    "teamtailor:careers.unicohotels.com"

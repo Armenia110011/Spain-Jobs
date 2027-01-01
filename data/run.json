@@ -1,19 +1,13 @@
 {
- "finished": "2027-01-01 16:04",
+ "finished": "2027-01-01 16:06",
  "started_by": "push",
- "connected": 45,
+ "connected": 46,
  "failed": [
   {
    "name": "Barceló Hotel Group",
    "source": "sitemap:barcelo.wd3.myworkdayjobs.com",
    "error": "the site would not show its rules for bots today (answer 429)",
    "blocked": true
-  },
-  {
-   "name": "Grupo Tragaluz",
-   "source": "links:tragaluz",
-   "error": "ValueError: 1 of 1 job pages could not be understood",
-   "blocked": false
   }
  ],
  "check_yourself": [
@@ -125,25 +119,26 @@
   "factorial:enrique-tomas": 14,
   "factorial:superchulo-hosteleria-s-l": 0,
   "recruitee:odysseyhotelgroup": 39,
-  "sitemap:careers.marriott.com": 12,
+  "sitemap:careers.marriott.com": 10,
   "sitemap:careers.accor.com": 10,
-  "sitemap:careers.melia.com": 23,
-  "sitemap:jobs.grupohotusa.com": 38,
+  "sitemap:careers.melia.com": 22,
+  "sitemap:jobs.grupohotusa.com": 34,
   "teamtailor:careers.unicohotels.com": 6,
   "teamtailor:jobs.bigmammagroup.com": 78,
   "teamtailor:empleo.fiveguys.es": 21,
   "teamtailor:alliron": 5,
-  "sitemap:jobs.clubmetropolitan.com": 1,
+  "sitemap:jobs.clubmetropolitan.com": 0,
   "links:yurbban": 20,
+  "links:tragaluz": 1,
   "links:evenia": 4
  },
- "open": 137,
- "new": 137,
- "closed_today": 0,
+ "open": 129,
+ "new": 129,
+ "closed_today": 10,
  "groups": {
   "Best match": 5,
-  "Other F&B management": 13,
-  "All other departments": 46,
-  "To review": 73
+  "Other F&B management": 12,
+  "All other departments": 48,
+  "To review": 64
  }
 }

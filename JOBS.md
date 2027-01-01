@@ -1,6 +1,6 @@
 # Hospitality management jobs: Madrid and Barcelona
 
-Last run: 2027-01-01 16:04 (Madrid time). **137 open jobs**, 137 new today. Employers connected: 45. Failed today: 2. Check yourself: 12.
+Last run: 2027-01-01 16:06 (Madrid time). **129 open jobs**, 129 new today. Employers connected: 46. Failed today: 1. Check yourself: 12.
 
 Tap a title to open the page where you apply. Stars and Michelin: not confirmed unless shown.
 
@@ -17,14 +17,12 @@ Tap a title to open the page where you apply. Stars and Michelin: not confirmed 
 - [MR PORTER - Assistant Manager](https://careers.the-entouragegroup.com/o/mr-porter-assistant-manager-2)  
   The Entourage Group · Barcelona · Assistant manager · F&B and restaurants · **NEW**
 
-## Other F&B management (13)
+## Other F&B management (12)
 
 - [Jefe/a de Bares](https://cataloniahotels.teamtailor.com/jobs/8948118-jefe-a-de-bares)  
   Catalonia Hotels & Resorts · Barcelona · Head of department · Bars · **NEW**
 - [Maitre](https://cataloniahotels.teamtailor.com/jobs/8573188-maitre)  
   Catalonia Hotels & Resorts · Madrid + Barcelona · Head of department · F&B and restaurants · **NEW**
-- [Payroll Manager- Temporal](https://empleo.fiveguys.es/jobs/8957227-payroll-manager-temporal)  
-  Five Guys España · Madrid · Manager · F&B and restaurants · **NEW**
 - [Encargado/a de restaurante Ribs Alcalá Magna](https://eatout.viterbit.site/encargado-a-de-restaurante-ribs-alcala-magna-kriSD4rnyzBB/)  
   Ibersol (Ribs, Pans & Company) · Madrid · Manager · F&B and restaurants · **NEW**
 - [Food and Beverage Manager (Restaurants and Bar)- W Barcelona](https://careers.marriott.com/food-and-beverage-manager-restaurants-and-bar-w-barcelona/job/P1-7674797-0)  
@@ -46,7 +44,7 @@ Tap a title to open the page where you apply. Stars and Michelin: not confirmed 
 - [Gerente/a de restaurante - Tierra Burrito](https://tierra-burritos.viterbit.site/gerente-a-de-restaurante-tierra-burrito-12XYptWbdI0V/)  
   Tierra Burrito · Madrid · Manager · F&B and restaurants · **NEW**
 
-## All other departments (46)
+## All other departments (48)
 
 - [Assistant Chief Engineer](https://careers.accor.com/global/en/job/assistant-chief-engineer-in-the-hoxton-poblenou-barcelona-spain-jid-116197)  
   Accor (Sofitel, SLS, Hoxton, Novotel...) · Barcelona · Director · Other · **NEW**
@@ -54,8 +52,8 @@ Tap a title to open the page where you apply. Stars and Michelin: not confirmed 
   Accor (Sofitel, SLS, Hoxton, Novotel...) · Barcelona · Manager · Sales and marketing · **NEW**
 - [Head Chef](https://careers.accor.com/global/en/job/head-chef-in-the-hoxton-poblenou-barcelona-spain-jid-121510)  
   Accor (Sofitel, SLS, Hoxton, Novotel...) · Barcelona · Head of department · Kitchen · **NEW**
-- [Jefe de RecepciÃ³n](https://careers.accor.com/global/en/job/jefe-de-recepcion-in-ibis-barcelona-santa-coloma-santa-coloma-de-gramen-jid-121169)  
-  Accor (Sofitel, SLS, Hoxton, Novotel...) · Barcelona · Head of department · Other · **NEW**
+- [Jefe de Recepción](https://careers.accor.com/global/en/job/jefe-de-recepcion-in-ibis-barcelona-santa-coloma-santa-coloma-de-gramen-jid-121169)  
+  Accor (Sofitel, SLS, Hoxton, Novotel...) · Barcelona · Head of department · Front office and guest relations · **NEW**
 - [Night Manager](https://careers.accor.com/global/en/job/night-manager-in-the-hoxton-poblenou-barcelona-spain-jid-51027)  
   Accor (Sofitel, SLS, Hoxton, Novotel...) · Barcelona · Assistant manager · Front office and guest relations · **NEW**
 - [2º Jefe/a Cocina (Hotel Catalonia PL CATALUNYA)](https://cataloniahotels.teamtailor.com/jobs/8311592-2-jefe-a-cocina-hotel-catalonia-pl-catalunya)  
@@ -70,6 +68,8 @@ Tap a title to open the page where you apply. Stars and Michelin: not confirmed 
   Eurostars / Grupo Hotusa · Barcelona · Manager · Finance · **NEW**
 - [People & Office Manager](https://feelathome.factorial.es/job_posting/people-office-manager-340463)  
   Feelathome · Barcelona · Manager · HR and training · **NEW**
+- [Payroll Manager- Temporal](https://empleo.fiveguys.es/jobs/8957227-payroll-manager-temporal)  
+  Five Guys España · Madrid · Manager · HR and training · **NEW**
 - [Assistant Director of Finance- Four Seasons Hotel Madrid](https://careers.fourseasons.com/us/en/job/REQ10395750/Assistant-Director-of-Finance-Four-Seasons-Hotel-Madrid)  
   Four Seasons · Madrid · Assistant manager · Finance · **NEW**
 - [Assistant Engineering Manager- Four Seasons Hotel Madrid](https://careers.fourseasons.com/us/en/job/REQ10396311/Assistant-Engineering-Manager-Four-Seasons-Hotel-Madrid)  
@@ -94,6 +94,8 @@ Tap a title to open the page where you apply. Stars and Michelin: not confirmed 
   Leonardo Hotels · Madrid · Manager · Rooms · **NEW**
 - [Assistant Front Office Manager- W Barcelona](https://careers.marriott.com/assistant-front-office-manager-w-barcelona/job/P1-7674830-0)  
   Marriott (W, EDITION, Hotel Arts, Palace, AC...) · Barcelona · Assistant manager · Front office and guest relations · **NEW**
+- [Mgr-Sales I - Renaissance Barcelona](https://careers.marriott.com/mgr-sales-i-renaissance-barcelona/job/P1-7924083-0)  
+  Marriott (W, EDITION, Hotel Arts, Palace, AC...) · Barcelona · Manager · Sales and marketing · **NEW**
 - [Travel Industry Sales Manager - The Madrid EDITION](https://careers.marriott.com/travel-industry-sales-manager-the-madrid-edition/job/P1-7991555-0)  
   Marriott (W, EDITION, Hotel Arts, Palace, AC...) · Madrid · Manager · Sales and marketing · **NEW**
 - [Assistant Front Office Manager- Hotel Meliá Madrid Barajas](https://careers.melia.com/job/Madrid-Assistant-Front-Office-Manager-Hotel-Meli%C3%A1-Madrid-Barajas/1457258333/)  
@@ -141,7 +143,7 @@ Tap a title to open the page where you apply. Stars and Michelin: not confirmed 
 - [Responsable de mantenimiento Colectia Iberia (Barcelona o Sevilla)](https://www.careers-page.com/yurbbanhospitalitygroup/job/RYW3RVV6)  
   Yurbban Hospitality · Barcelona · Manager · Engineering and quality · **NEW**
 
-## To review (73)
+## To review (64)
 
 - [Conference Executive](https://careers.accor.com/global/en/job/conference-executive-in-sls-barcelona-barcelona-spain-jid-120181)  
   Accor (Sofitel, SLS, Hoxton, Novotel...) · Barcelona · To review · Other · **NEW**
@@ -161,8 +163,6 @@ Tap a title to open the page where you apply. Stars and Michelin: not confirmed 
   Catalonia Hotels & Resorts · Barcelona · To review · Events and banqueting · **NEW**
 - [Gestor Eventos hotel (media jornada)](https://cataloniahotels.teamtailor.com/jobs/8116019-gestor-eventos-hotel-media-jornada)  
   Catalonia Hotels & Resorts · Barcelona · To review · Events and banqueting · **NEW**
-- [Abogado de Expansión](https://jobs.grupohotusa.com/job/Barcelona-Abogado-de-Expansi%C3%B3n-Apro-Barcelona/1366534857/)  
-  Eurostars / Grupo Hotusa · Barcelona · To review · Other · **NEW**
 - [BUSINESS DEVELOPER - MOROCCO AND EGIPT](https://jobs.grupohotusa.com/job/Barcelona-BUSINESS-DEVELOPER-MOROCCO-AND-EGIPT-Apro-Barcelona/1380100657/)  
   Eurostars / Grupo Hotusa · Barcelona · To review · Other · **NEW**
 - [Business Developer - Mercado Italiano](https://jobs.grupohotusa.com/job/Barcelona-Business-Developer-Mercado-Italiano-Apro-Barcelona/1353712357/)  
@@ -181,14 +181,8 @@ Tap a title to open the page where you apply. Stars and Michelin: not confirmed 
   Eurostars / Grupo Hotusa · Barcelona · To review · Sales and marketing · **NEW**
 - [Coordinador/a de Grupos - Eurostars Grand Marina 5\*](https://jobs.grupohotusa.com/job/Barcelona-Coordinadora-de-Grupos-Eurostars-Grand-Marina-5-Barc-Barcelona/1375862757/)  
   Eurostars / Grupo Hotusa · Barcelona · To review · Other · **NEW**
-- [DELINEANTE INTERIORSTA JUNIOR](https://jobs.grupohotusa.com/job/Barcelona-DELINEANTE-INTERIORSTA-JUNIOR-Apro-Barcelona/1378592057/)  
-  Eurostars / Grupo Hotusa · Barcelona · To review · Other · **NEW**
 - [Hotel Revenue MICE - Madrid](https://jobs.grupohotusa.com/job/Madrid-Hotel-Revenue-MICE-Madrid-Madr-Madrid/810356302/)  
   Eurostars / Grupo Hotusa · Madrid · To review · Events and banqueting · **NEW**
-- [INTERIORISTA SENIOR](https://jobs.grupohotusa.com/job/Barcelona-INTERIORISTA-SENIOR-Apro-Barcelona/1374050457/)  
-  Eurostars / Grupo Hotusa · Barcelona · To review · Other · **NEW**
-- [Night Audit Eurostars Hotel Company - Barcelona](https://jobs.grupohotusa.com/job/Barcelona-Night-Audit-Eurostars-Hotel-Company-Barcelona-Barc-Barcelona/1376578157/)  
-  Eurostars / Grupo Hotusa · Barcelona · To review · Operations and general management · **NEW**
 - [PROJECT MANAGER](https://jobs.grupohotusa.com/job/Barcelona-PROJECT-MANAGER-Apro-Barcelona/1366542957/)  
   Eurostars / Grupo Hotusa · Barcelona · To review · Other · **NEW**
 - [PROJECT MANAGER OBRAS](https://jobs.grupohotusa.com/job/Barcelona-PROJECT-MANAGER-OBRAS-Apro-Barcelona/1363598657/)  
@@ -197,8 +191,6 @@ Tap a title to open the page where you apply. Stars and Michelin: not confirmed 
   Eurostars / Grupo Hotusa · Madrid · To review · Other · **NEW**
 - [Un/a Especialista de Subvenciones](https://jobs.grupohotusa.com/job/Barcelona-Una-Especialista-de-Subvenciones-Apro-Barcelona/1378246157/)  
   Eurostars / Grupo Hotusa · Barcelona · To review · Other · **NEW**
-- [¿Quieres trabajar con nosotros? Aplica aquí](https://trabajaconnosotros.eveniahotels.com/jobs/unete-al-equipo-6fbda145-2ec5-40b8-a7f7-4ee1bedbfce5)  
-  Evenia Hotels · Barcelona · To review · Other · **NEW**
 - [Encargado/a de Turno - BARCELONA](https://empleo.fiveguys.es/jobs/8883588-encargado-a-de-turno-barcelona)  
   Five Guys España · Barcelona · To review · F&B and restaurants · **NEW**
 - [Encargado/a de turno de Restaurante - MADRID](https://empleo.fiveguys.es/jobs/8507358-encargado-a-de-turno-de-restaurante-madrid)  
@@ -213,6 +205,8 @@ Tap a title to open the page where you apply. Stars and Michelin: not confirmed 
   Four Seasons · Madrid · To review · Revenue and reservations · **NEW**
 - [Revenue Analyst](https://gruprv.factorial.es/job_posting/revenue-analyst-331829)  
   Grup RV · Barcelona · To review · Revenue and reservations · **NEW**
+- [Pizzero 40h](https://grupo-tragaluz.careers.ats.bizneo.cloud/jobs/pizzero-40h-04347c77-0346-4161-9306-0d1468494937)  
+  Grupo Tragaluz · Madrid · To review · F&B and restaurants · **NEW**
 - [Cost Controller - Hyatt Regency Barcelona Tower](https://hesperiaworld.teamtailor.com/jobs/8832344-cost-controller-hyatt-regency-barcelona-tower)  
   Hesperia World · Barcelona · To review · Finance · **NEW**
 - [Encargado de Turno Pans&Company Sitges, Barcelona](https://eatout.viterbit.site/encargado-de-turno-pans-company-sitges-barcelona-f6G5pnl1ckpc/)  
@@ -225,18 +219,12 @@ Tap a title to open the page where you apply. Stars and Michelin: not confirmed 
   Leonardo Hotels · Barcelona · To review · Other · **NEW**
 - [Breakfast Operations Assistant 18 horas/semana](https://alliron.teamtailor.com/jobs/8551102-breakfast-operations-assistant-18-horas-semana)  
   Líbere Hospitality · Madrid · To review · F&B and restaurants · **NEW**
-- [Ambassador (Bellhop) - W Barcelona](https://careers.marriott.com/ambassador-bellhop-w-barcelona/job/P1-7796006-0)  
-  Marriott (W, EDITION, Hotel Arts, Palace, AC...) · Barcelona · To review · Other · **NEW**
 - [Catering Sales Coordinator - The Madrid EDITION](https://careers.marriott.com/catering-sales-coordinator-the-madrid-edition/job/P1-7991343-0)  
   Marriott (W, EDITION, Hotel Arts, Palace, AC...) · Madrid · To review · Events and banqueting · **NEW**
-- [Florist - Hotel Arts Barcelona](https://careers.marriott.com/florist-hotel-arts-barcelona/job/P1-7880960-0)  
-  Marriott (W, EDITION, Hotel Arts, Palace, AC...) · Barcelona · To review · Operations and general management · **NEW**
 - [Guest Experience Expert - Renaissance Barcelona](https://careers.marriott.com/guest-experience-expert-renaissance-barcelona/job/P1-8047623-0)  
   Marriott (W, EDITION, Hotel Arts, Palace, AC...) · Barcelona · To review · Front office and guest relations · **NEW**
 - [Maintenance - Hotel Arts Barcelona](https://careers.marriott.com/maintenance-hotel-arts-barcelona/job/P1-8031434-0)  
   Marriott (W, EDITION, Hotel Arts, Palace, AC...) · Barcelona · To review · Engineering and quality · **NEW**
-- [Mgr-Sales I - Renaissance Barcelona](https://careers.marriott.com/mgr-sales-i-renaissance-barcelona/job/P1-7924083-0)  
-  Marriott (W, EDITION, Hotel Arts, Palace, AC...) · Barcelona · To review · Sales and marketing · **NEW**
 - [Sales Executive - Renaissance Barcelona](https://careers.marriott.com/sales-executive-renaissance-barcelona/job/P1-7923999-0)  
   Marriott (W, EDITION, Hotel Arts, Palace, AC...) · Barcelona · To review · Sales and marketing · **NEW**
 - [W Insider Coordinator (Guest relations) - W Barcelona](https://careers.marriott.com/w-insider-coordinator-guest-relations-w-barcelona/job/P1-7955083-0)  
@@ -247,14 +235,10 @@ Tap a title to open the page where you apply. Stars and Michelin: not confirmed 
   Meliá (Gran Meliá, ME, Meliá, INNSiDE) · Madrid · To review · Other · **NEW**
 - [Groups and Events Coordinator - Innside Valdebebas](https://careers.melia.com/job/Madrid-Groups-and-Events-Coordinator-Innside-Valdebebas/1463555833/)  
   Meliá (Gran Meliá, ME, Meliá, INNSiDE) · Madrid · To review · Events and banqueting · **NEW**
-- [Housekeeper - Meliá Castilla](https://careers.melia.com/job/Madrid-Housekeeper-Meli%C3%A1-Castilla/1444222333/)  
-  Meliá (Gran Meliá, ME, Meliá, INNSiDE) · Madrid · To review · Housekeeping · **NEW**
 - [Payroll Coordinator - Centro de Operaciones de Madrid](https://careers.melia.com/job/Madrid-Payroll-Coordinator-Centro-de-Operaciones-de-Madrid/1468982733/)  
-  Meliá (Gran Meliá, ME, Meliá, INNSiDE) · Madrid · To review · Operations and general management · **NEW**
+  Meliá (Gran Meliá, ME, Meliá, INNSiDE) · Madrid · To review · HR and training · **NEW**
 - [SALES ADVISOR - CLUB BY MELIA CASA DE LAS ARTES](https://careers.melia.com/job/Madrid-SALES-ADVISOR-CLUB-BY-MELIA-CASA-DE-LAS-ARTES/1462589833/)  
   Meliá (Gran Meliá, ME, Meliá, INNSiDE) · Madrid · To review · Sales and marketing · **NEW**
-- [Fisioterapeuta](https://jobs.clubmetropolitan.com/oferta/fisioterapeuta-metropolitan-barcelona/)  
-  Metropolitan clubs · Barcelona · To review · Other · **NEW**
 - [Architect Staff - Minor Hotels Eu&Am - Madrid](https://euamcareers.minorhotels.com/job/Madrid-Architect-Staff-Minor-Hotels-Eu&Am-Madrid/1374228557/)  
   Minor Hotels (NH, Anantara, Tivoli) · Madrid · To review · Other · **NEW**
 - [Coordinator CRO Madrid](https://euamcareers.minorhotels.com/job/Madrid-Coordinator-CRO-Madrid/1353002757/)  
@@ -293,7 +277,6 @@ Tap a title to open the page where you apply. Stars and Michelin: not confirmed 
 ## Failed today (their jobs are not closed)
 
 - Barceló Hotel Group: the site would not show its rules for bots today (answer 429)
-- Grupo Tragaluz: ValueError: 1 of 1 job pages could not be understood
 
 ## Check yourself
 
