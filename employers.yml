@@ -29,7 +29,7 @@
 - {name: "My Space Barcelona", type: "Serviced apartments", read: join, id: myspacebarcelona}
 - {name: "Mandarin Oriental", type: "Hotel chain", check_yourself: "https://careers.mandarinoriental.com", why: "the site refuses to show its rules for bots, so the bot stays out"}
 - {name: "Minor Hotels (NH, Anantara, Tivoli)", type: "Hotel chain", read: sitemap, id: euamcareers.minorhotels.com}
-- {name: "Barceló Hotel Group", type: "Hotel chain", read: sitemap, id: barcelo.wd3.myworkdayjobs.com}
+- {name: "Barceló Hotel Group", type: "Hotel chain", check_yourself: "https://barcelo.wd3.myworkdayjobs.com/es/Barcelo_Careers", why: "the site refuses the bot"}
 - {name: "Four Seasons", type: "Hotel chain", read: sitemap, id: careers.fourseasons.com, map: "https://careers.fourseasons.com/us/en/sitemap_index.xml"}
 - {name: "Leonardo Hotels", type: "Hotel chain", read: viterbit, id: leonardo-hotels}
 - {name: "Sercotel", type: "Hotel chain", read: viterbit, id: sercotel}
@@ -72,8 +72,8 @@
 - {name: "Azotea Grupo", type: "Restaurant group", check_yourself: "https://azoteagrupo.epreselec.com", why: "the page is protected by a CAPTCHA"}
 - {name: "Sodexo", type: "Catering and events", check_yourself: "https://sodexo.epreselec.com", why: "the page is protected by a CAPTCHA"}
 - {name: "Nobu Hotel Barcelona", type: "Hotel", check_yourself: "https://barcelona.nobuhotels.com/careers/", why: "a fixed page the bot has not been set up for; it may be out of date"}
-- {name: "Grupo El Paraguas (Amazónico, Ten Con Ten)", type: "Restaurant group", read: sitemap, id: elparaguas.wd103.myworkdayjobs.com}
-- {name: "Meininger Hotels", type: "Hotel chain", read: sitemap, id: meiningerhotels.wd103.myworkdayjobs.com}
+- {name: "Grupo El Paraguas (Amazónico, Ten Con Ten)", type: "Restaurant group", check_yourself: "https://elparaguas.wd103.myworkdayjobs.com/es/External_Career_Site", why: "the site refuses the bot"}
+- {name: "Meininger Hotels", type: "Hotel chain", check_yourself: "https://www.meininger-hotels.com/en/career/", why: "its job system refuses the bot"}
 - {name: "Evok (Brach Madrid)", type: "Hotel", read: teamtailor, id: recrutement.evokcollection.com}
 - {name: "Bob W", type: "Serviced apartments", read: teamtailor, id: careers.bobw.co}
 - {name: "Taberna del Volapié", type: "Restaurant chain", read: viterbit, id: unete-al-equipo.tabernadelvolapie.com}
@@ -81,4 +81,8 @@
 - {name: "StreetXO", type: "Restaurant", read: links, id: streetxo, page: "https://streetxo.jobsxo.com/jobs", pages: 3, pattern: "/jobs/[a-z0-9-]+$", simple: true}
 - {name: "Hotel Ópera and Hotel Meninas", type: "Hotel", read: factorial, id: hotelopera}
 - {name: "LetsGo Company (Medias Puri)", type: "Nightlife and entertainment", read: factorial, id: letsgo-company}
-- {name: "Caterina", type: "Restaurant", read: join, id: caterina}
+- {name: "Caterina", type: "Serviced apartments", read: join, id: caterina}
+- {name: "Grupo ConFuego (Ôven, Pizzart, SteakBurger)", type: "Restaurant group", read: links, id: confuego, page: "https://empleo.confuego.es/ofertas-de-trabajo/", pattern: "/ofertas-trabajo/[a-z0-9-]+/?$", simple: true}
+- {name: "Ohla Hotels", type: "Hotel", check_yourself: "https://www.ohlaboutiquehotels.com/es/trabaja-con-nosotros/", why: "the jobs load inside the page, where the bot cannot see them"}
+- {name: "La Martinuca", type: "Restaurant", check_yourself: "https://www.lamartinuca.com/trabaja-con-nosotros/", why: "the jobs load inside the page, where the bot cannot see them"}
+- {name: "Lamucca Company (La Pescadería)", type: "Restaurant group", check_yourself: "https://www.lamuccacompany.com/trabaja-con-nosotros/", why: "its jobs have no separate pages to link to"}
