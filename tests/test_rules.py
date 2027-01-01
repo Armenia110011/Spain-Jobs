@@ -93,3 +93,10 @@ def test_alert_email():
     assert [(j["title"], j["company"], j["city"], j["url"][-1]) for j in found] == [("Assistant Restaurant Manager", "Hotel Uno", "Madrid", "1"), ("Jefe/a de Sala", "Casa Tres", "Barcelona", "3")]
     box = lock(dict(jobs={"a": 1}), "a long test password")
     assert unlock(box, "a long test password") == dict(jobs={"a": 1}) and "jobs" not in str(box)
+
+
+def test_hidden_mark_in_robots(monkeypatch):
+    from bot import net
+    class R: status_code, text = 200, "\ufeffUser-agent: *\nDisallow: /"
+    monkeypatch.setattr(net, "_raw", lambda u: R())
+    assert not net.robots("https://marked.example/").can_fetch(net.UA, "https://marked.example/jobs")

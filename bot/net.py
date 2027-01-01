@@ -52,7 +52,8 @@ def robots(url):
         elif r.status_code >= 400 or "<html" in r.text[:300].lower():
             rp.allow_all = True         # no robots.txt published
         else:
-            rp.parse(r.text.splitlines())
+            r.encoding = "utf-8"
+            rp.parse(r.text.lstrip("\ufeff\u00ef\u00bb\u00bf").splitlines())      # a hidden mark at the start would make us miss the first rule
         _robots[base] = rp
     return _robots[base]
 

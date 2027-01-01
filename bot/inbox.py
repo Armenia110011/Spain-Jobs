@@ -3,14 +3,19 @@ Opens the mailbox read-only and looks only at messages from the job websites lis
 Results are private: they are saved locked with APP_PASSWORD (docs/private.json) and only counts are printed."""
 import base64, email, email.policy, html, imaplib, json, os, re
 from datetime import datetime, timedelta
+from urllib.parse import urljoin
 from email.utils import parsedate_to_datetime
 from zoneinfo import ZoneInfo
+from . import net
 from .rules import norm, has, city, level, department, group
 
 FILE = "docs/private.json"
 ROUNDS = 600_000
 SENDERS = {"linkedin.com": "LinkedIn", "indeed.com": "Indeed", "turijobs.com": "Turijobs", "infojobs.net": "InfoJobs", "hosco.com": "Hosco", "hosteleo.com": "Hosteleo", "jobtoday.com": "Job Today", "jooble.org": "Jooble", "jobleads.com": "JobLeads",
            "infoempleo.com": "Infoempleo", "catererglobal.com": "Caterer Global", "randstad.es": "Randstad", "glassdoor.com": "Glassdoor", "talent.com": "Talent.com", "adzuna.es": "Adzuna", "adzuna.com": "Adzuna", "jobrapido.com": "Jobrapido", "google.com": "Google job alert"}
+# job websites whose rules allow reading for personal use: shown only in the locked part of the app. {address: (name, city if the whole page is about one)}
+PAGES = {"https://www.michaelpage.es/jobs/turismo-y-hosteleria": ("Michael Page", ""), "https://www.pageexecutive.com/jobs/travel-leisure-hospitality/spain": ("Page Executive", ""),
+         "https://www.gastroempleo.com/": ("Gastroempleo", ""), "https://www.gastroempleo.com/ofertas/en/29/barcelona-cataluna-espana/": ("Gastroempleo", "Barcelona")}
 SKIP = r"unsubscribe|darse de baja|cancelar|ver tod|see all|view all|all jobs|preferenc|settings|ajustes|privacy|privacidad|help|ayuda|premium|app store|google play|perfil|profile|alerta|job alert|similar"
 
 
@@ -37,10 +42,10 @@ def words(x):
     return re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]*>", " ", x)).replace("\u200c", "").replace("\u034f", "")).strip(" ·-–|\u00ad")
 
 
-def jobs_in(body, subject, cfg):
+def jobs_in(body, subject, cfg, base=""):
     """Every link whose text is a wanted job title, with the company and place written just after it."""
     body = re.sub(r"(?is)<(script|style|head)\b.*?</\1>|<!--.*?-->", " ", body)
-    links = [(m.start(), m.end(), html.unescape(m.group(1)), words(m.group(2))) for m in re.finditer(r"(?is)<a\b[^>]*href=[\"']([^\"']+)[\"'][^>]*>(.*?)</a>", body)]
+    links = [(m.start(), m.end(), urljoin(base, html.unescape(m.group(1))), words(m.group(2))) for m in re.finditer(r"(?is)<a\b[^>]*href=[\"']([^\"']+)[\"'][^>]*>(.*?)</a>", body)]
     out = {}
     for n, (start, end, url, text) in enumerate(links):
         title = re.split(r" [·|] ", text)[0].strip()
@@ -86,13 +91,39 @@ def messages(host, user, password, days):
             pass
 
 
+def everything(cfg, user, password, days, now):
+    """(website, time, jobs) from the personal-use pages and then from the alert emails."""
+    for url, (name, where) in PAGES.items():
+        try:
+            r = net.get(url)
+            found = jobs_in(r.text, where, cfg, r.url)
+            print(f"{name}: {len(found)} wanted jobs")
+            yield name, now, [dict(j, company=name if j["company"] == "Company not shown" else j["company"]) for j in found]
+        except Exception as x:
+            print(f"{name}: not read ({type(x).__name__})")
+    if not (user and password):
+        return print("Alert emails: not set up yet")
+    mails = 0
+    try:
+        for name, msg in messages(os.environ.get("MAIL_HOST", "").strip() or "imap.gmail.com", user, password, days):
+            mails += 1
+            try:
+                found, sent = jobs_in(body_of(msg), str(msg["subject"] or ""), cfg), parsedate_to_datetime(str(msg["date"])).astimezone(ZoneInfo("Europe/Madrid"))
+            except Exception:
+                continue
+            yield name, sent, found
+        print(f"Alert emails: {mails} read")
+    except Exception as x:
+        print("Alert emails: the mailbox could not be read:", type(x).__name__)
+
+
 def update(cfg, public):
     """Returns new private jobs for the phone alert. public: jobs already shown from company sites."""
     user, password, lockword = (os.environ.get(k, "").strip() for k in ("MAIL_USER", "MAIL_PASSWORD", "APP_PASSWORD"))
-    if not (user and password and lockword):
-        return print("Alert emails: not set up yet")
+    if not lockword:
+        return print("Private area: not set up yet")
     if len(lockword) < 12:
-        return print("Alert emails: APP_PASSWORD must have at least 12 characters")
+        return print("Private area: APP_PASSWORD must have at least 12 characters")
     now = datetime.now(ZoneInfo("Europe/Madrid"))
     old, first = {}, not os.path.exists(FILE)
     if not first:
@@ -101,27 +132,18 @@ def update(cfg, public):
         except Exception:
             print("Alert emails: the password was changed, starting a new list")
             first = True
-    have, count, mails = {(norm(j["title"]), norm(j["company"])) for j in public}, 0, 0
-    try:
-        for name, msg in messages(os.environ.get("MAIL_HOST", "").strip() or "imap.gmail.com", user, password, 14 if first else 3):
-            mails += 1
-            try:
-                found, sent = jobs_in(body_of(msg), str(msg["subject"] or ""), cfg), parsedate_to_datetime(str(msg["date"])).astimezone(ZoneInfo("Europe/Madrid"))
-            except Exception:
+    have, count = {(norm(j["title"]), norm(j["company"])) for j in public}, 0
+    for name, when, found in everything(cfg, user, password, 14 if first else 3, now):
+        for j in found:
+            if (norm(j["title"]), norm(j["company"])) in have:
                 continue
-            for j in found:
-                if (norm(j["title"]), norm(j["company"])) in have:
-                    continue
-                k = "|".join((norm(j["title"]), norm(j["company"]), j["city"]))
-                day = sent.strftime("%Y-%m-%d")
-                if k not in old:
-                    old[k] = dict(j, source=name, first_seen=day, last_seen=day, found_at=sent.strftime("%Y-%m-%d %H:%M"), status="New", **({} if first or j["group"] not in cfg["notify_groups"] else {"alert": True}))
-                    count += 1
-                elif day > old[k]["last_seen"]:
-                    old[k].update(last_seen=day, url=j["url"])
-    except Exception as x:
-        return print("Alert emails: the mailbox could not be read:", type(x).__name__)
-    print(f"Alert emails: {mails} read, {count} new jobs, {len(old)} in the private list")
+            k, day = "|".join((norm(j["title"]), norm(j["company"]), j["city"])), when.strftime("%Y-%m-%d")
+            if k not in old:
+                old[k] = dict(j, source=name, first_seen=day, last_seen=day, found_at=when.strftime("%Y-%m-%d %H:%M"), status="New", **({} if first or j["group"] not in cfg["notify_groups"] else {"alert": True}))
+                count += 1
+            elif day > old[k]["last_seen"]:
+                old[k].update(last_seen=day, url=j["url"])
+    print(f"Private area: {count} new jobs, {len(old)} in the list")
     fresh = sum(bool(j.pop("alert", False)) for j in old.values())
     if count or first:
         json.dump(lock(dict(jobs=old, updated=now.strftime("%Y-%m-%d %H:%M")), lockword), open(FILE, "w"))
