@@ -475,31 +475,6 @@
   "status": "New"
  },
  {
-  "title": "Head Chef",
-  "company": "Accor (Sofitel, SLS, Hoxton, Novotel...)",
-  "group_name": "Accor (Sofitel, SLS, Hoxton, Novotel...)",
-  "city": "Barcelona",
-  "level": "Head of department",
-  "department": "Kitchen",
-  "employer_type": "Hotel chain",
-  "stars": "not confirmed",
-  "michelin": "not confirmed",
-  "luxury": false,
-  "group": 3,
-  "posted": "2026-12-23T11:03:58+00:00",
-  "place": "The Hoxton Poblenou",
-  "url": "https://careers.accor.com/global/en/job/head-chef-in-the-hoxton-poblenou-barcelona-spain-jid-121510",
-  "sources": [
-   "sitemap:careers.accor.com"
-  ],
-  "links": [
-   "https://careers.accor.com/global/en/job/head-chef-in-the-hoxton-poblenou-barcelona-spain-jid-121510"
-  ],
-  "first_seen": "2027-01-01",
-  "last_seen": "2027-01-01",
-  "status": "New"
- },
- {
   "title": "Jefe de Recepción",
   "company": "Accor (Sofitel, SLS, Hoxton, Novotel...)",
   "group_name": "Accor (Sofitel, SLS, Hoxton, Novotel...)",
@@ -544,56 +519,6 @@
   ],
   "links": [
    "https://careers.accor.com/global/en/job/night-manager-in-the-hoxton-poblenou-barcelona-spain-jid-51027"
-  ],
-  "first_seen": "2027-01-01",
-  "last_seen": "2027-01-01",
-  "status": "New"
- },
- {
-  "title": "2º Jefe/a Cocina (Hotel Catalonia PL CATALUNYA)",
-  "company": "Catalonia Hotels & Resorts",
-  "group_name": "Catalonia Hotels & Resorts",
-  "city": "Barcelona",
-  "level": "Assistant manager",
-  "department": "Kitchen",
-  "employer_type": "Hotel chain",
-  "stars": "not confirmed",
-  "michelin": "not confirmed",
-  "luxury": false,
-  "group": 3,
-  "posted": "Wed, 02 Sep 2026 16:36:36",
-  "place": "",
-  "url": "https://cataloniahotels.teamtailor.com/jobs/8311592-2-jefe-a-cocina-hotel-catalonia-pl-catalunya",
-  "sources": [
-   "teamtailor:cataloniahotels"
-  ],
-  "links": [
-   "https://cataloniahotels.teamtailor.com/jobs/8311592-2-jefe-a-cocina-hotel-catalonia-pl-catalunya"
-  ],
-  "first_seen": "2027-01-01",
-  "last_seen": "2027-01-01",
-  "status": "New"
- },
- {
-  "title": "2º de Cocina",
-  "company": "Catalonia Hotels & Resorts",
-  "group_name": "Catalonia Hotels & Resorts",
-  "city": "Barcelona",
-  "level": "Assistant manager",
-  "department": "Kitchen",
-  "employer_type": "Hotel chain",
-  "stars": "not confirmed",
-  "michelin": "not confirmed",
-  "luxury": false,
-  "group": 3,
-  "posted": "Thu, 23 Apr 2026 10:15:52",
-  "place": "",
-  "url": "https://cataloniahotels.teamtailor.com/jobs/7620692-2-de-cocina",
-  "sources": [
-   "teamtailor:cataloniahotels"
-  ],
-  "links": [
-   "https://cataloniahotels.teamtailor.com/jobs/7620692-2-de-cocina"
   ],
   "first_seen": "2027-01-01",
   "last_seen": "2027-01-01",
@@ -775,81 +700,6 @@
   "status": "New"
  },
  {
-  "title": "ENCARGADOS/AS Y SEGUNDOS/AS DE COCINA- NUEVA APERTURA BAR MISTELA CHAMARTIN- GRUPO GASTROADICTOS",
-  "company": "Grupo Gastroadictos",
-  "group_name": "Grupo Gastroadictos",
-  "city": "Madrid",
-  "level": "Assistant manager",
-  "department": "Kitchen",
-  "employer_type": "Restaurant group",
-  "stars": "not confirmed",
-  "michelin": "not confirmed",
-  "luxury": false,
-  "group": 3,
-  "posted": "",
-  "place": "",
-  "url": "https://grupo-gastroadictos.factorial.es/job_posting/encargados-as-y-segundos-as-de-cocina-nueva-apertura-bar-mistela-chamartin-grupo-gastroadictos-308968",
-  "sources": [
-   "factorial:grupo-gastroadictos"
-  ],
-  "links": [
-   "https://grupo-gastroadictos.factorial.es/job_posting/encargados-as-y-segundos-as-de-cocina-nueva-apertura-bar-mistela-chamartin-grupo-gastroadictos-308968"
-  ],
-  "first_seen": "2027-01-01",
-  "last_seen": "2027-01-01",
-  "status": "New"
- },
- {
-  "title": "Jefe/a de cocina - Cobue",
-  "company": "Grupo Nomo",
-  "group_name": "Grupo Nomo",
-  "city": "Madrid",
-  "level": "Head of department",
-  "department": "Kitchen",
-  "employer_type": "Restaurant group",
-  "stars": "not confirmed",
-  "michelin": "not confirmed",
-  "luxury": false,
-  "group": 3,
-  "posted": "",
-  "place": "",
-  "url": "https://gruponomo.factorial.es/job_posting/jefe-a-de-cocina-cobue-340066",
-  "sources": [
-   "factorial:gruponomo"
-  ],
-  "links": [
-   "https://gruponomo.factorial.es/job_posting/jefe-a-de-cocina-cobue-340066"
-  ],
-  "first_seen": "2027-01-01",
-  "last_seen": "2027-01-01",
-  "status": "New"
- },
- {
-  "title": "Segundo Jefe de cocina",
-  "company": "Grupo Nomo",
-  "group_name": "Grupo Nomo",
-  "city": "Barcelona",
-  "level": "Assistant manager",
-  "department": "Kitchen",
-  "employer_type": "Restaurant group",
-  "stars": "not confirmed",
-  "michelin": "not confirmed",
-  "luxury": false,
-  "group": 3,
-  "posted": "",
-  "place": "",
-  "url": "https://gruponomo.factorial.es/job_posting/segundo-jefe-de-cocina-338141",
-  "sources": [
-   "factorial:gruponomo"
-  ],
-  "links": [
-   "https://gruponomo.factorial.es/job_posting/segundo-jefe-de-cocina-338141"
-  ],
-  "first_seen": "2027-01-01",
-  "last_seen": "2027-01-01",
-  "status": "New"
- },
- {
   "title": "Associate Director of Sales - Hyatt Regency Barcelona Tower",
   "company": "Hesperia World",
   "group_name": "Hesperia World",
@@ -920,31 +770,6 @@
   "links": [
    "https://hesperiaworld.teamtailor.com/jobs/8954843-guest-relations-manager-hyatt-regency-barcelona-tower",
    "https://hesperiaworld.teamtailor.com/jobs/8671111-guest-relations-manager-hyatt-regency-barcelona-tower"
-  ],
-  "first_seen": "2027-01-01",
-  "last_seen": "2027-01-01",
-  "status": "New"
- },
- {
-  "title": "Segundo/a de Cocina - Restaurante RIBS La Gavia",
-  "company": "Ibersol (Ribs, Pans & Company)",
-  "group_name": "Ibersol (Ribs, Pans & Company)",
-  "city": "Madrid",
-  "level": "Assistant manager",
-  "department": "Kitchen",
-  "employer_type": "Restaurant chain",
-  "stars": "not confirmed",
-  "michelin": "not confirmed",
-  "luxury": false,
-  "group": 3,
-  "posted": "2026-11-15",
-  "place": "",
-  "url": "https://eatout.viterbit.site/segundo-a-de-cocina-restaurante-ribs-la-gavia-lAA7ZuZxOmfj/",
-  "sources": [
-   "viterbit:eatout"
-  ],
-  "links": [
-   "https://eatout.viterbit.site/segundo-a-de-cocina-restaurante-ribs-la-gavia-lAA7ZuZxOmfj/"
   ],
   "first_seen": "2027-01-01",
   "last_seen": "2027-01-01",
@@ -1126,81 +951,6 @@
   "status": "New"
  },
  {
-  "title": "Executive Chef - Fenix Gran Meliá",
-  "company": "Meliá (Gran Meliá, ME, Meliá, INNSiDE)",
-  "group_name": "Meliá (Gran Meliá, ME, Meliá, INNSiDE)",
-  "city": "Madrid",
-  "level": "Head of department",
-  "department": "Kitchen",
-  "employer_type": "Hotel chain",
-  "stars": "not confirmed",
-  "michelin": "not confirmed",
-  "luxury": false,
-  "group": 3,
-  "posted": "",
-  "place": "",
-  "url": "https://careers.melia.com/job/Madrid-Executive-Chef-Fenix-Gran-Meli%C3%A1/1465550833/",
-  "sources": [
-   "sitemap:careers.melia.com"
-  ],
-  "links": [
-   "https://careers.melia.com/job/Madrid-Executive-Chef-Fenix-Gran-Meli%C3%A1/1465550833/"
-  ],
-  "first_seen": "2027-01-01",
-  "last_seen": "2027-01-01",
-  "status": "New"
- },
- {
-  "title": "Executive Chef - Palacio de los Duques Gran Meliá",
-  "company": "Meliá (Gran Meliá, ME, Meliá, INNSiDE)",
-  "group_name": "Meliá (Gran Meliá, ME, Meliá, INNSiDE)",
-  "city": "Madrid",
-  "level": "Head of department",
-  "department": "Kitchen",
-  "employer_type": "Hotel chain",
-  "stars": "not confirmed",
-  "michelin": "not confirmed",
-  "luxury": false,
-  "group": 3,
-  "posted": "",
-  "place": "",
-  "url": "https://careers.melia.com/job/Madrid-Executive-Chef-Palacio-de-los-Duques-Gran-Meli%C3%A1/1465548333/",
-  "sources": [
-   "sitemap:careers.melia.com"
-  ],
-  "links": [
-   "https://careers.melia.com/job/Madrid-Executive-Chef-Palacio-de-los-Duques-Gran-Meli%C3%A1/1465548333/"
-  ],
-  "first_seen": "2027-01-01",
-  "last_seen": "2027-01-01",
-  "status": "New"
- },
- {
-  "title": "Head Chef - Meliá Madrid Princesa",
-  "company": "Meliá (Gran Meliá, ME, Meliá, INNSiDE)",
-  "group_name": "Meliá (Gran Meliá, ME, Meliá, INNSiDE)",
-  "city": "Madrid",
-  "level": "Head of department",
-  "department": "Kitchen",
-  "employer_type": "Hotel chain",
-  "stars": "not confirmed",
-  "michelin": "not confirmed",
-  "luxury": false,
-  "group": 3,
-  "posted": "",
-  "place": "",
-  "url": "https://careers.melia.com/job/Madrid-Head-Chef-Meli%C3%A1-Madrid-Princesa/1459647433/",
-  "sources": [
-   "sitemap:careers.melia.com"
-  ],
-  "links": [
-   "https://careers.melia.com/job/Madrid-Head-Chef-Meli%C3%A1-Madrid-Princesa/1459647433/"
-  ],
-  "first_seen": "2027-01-01",
-  "last_seen": "2027-01-01",
-  "status": "New"
- },
- {
   "title": "SALES MANAGER LUXURY CATALONIA",
   "company": "Meliá (Gran Meliá, ME, Meliá, INNSiDE)",
   "group_name": "Meliá (Gran Meliá, ME, Meliá, INNSiDE)",
@@ -1245,31 +995,6 @@
   ],
   "links": [
    "https://careers.melia.com/job/Madrid-Segundo-jefe-de-servicios-t%C3%A9cnicos-Palacio-de-los-Duques-Gran-Meli%C3%A1/1460631233/"
-  ],
-  "first_seen": "2027-01-01",
-  "last_seen": "2027-01-01",
-  "status": "New"
- },
- {
-  "title": "Sous Chef - Fénix Gran Meliá",
-  "company": "Meliá (Gran Meliá, ME, Meliá, INNSiDE)",
-  "group_name": "Meliá (Gran Meliá, ME, Meliá, INNSiDE)",
-  "city": "Madrid",
-  "level": "Assistant manager",
-  "department": "Kitchen",
-  "employer_type": "Hotel chain",
-  "stars": "not confirmed",
-  "michelin": "not confirmed",
-  "luxury": false,
-  "group": 3,
-  "posted": "",
-  "place": "",
-  "url": "https://careers.melia.com/job/Madrid-Sous-Chef-F%C3%A9nix-Gran-Meli%C3%A1/1455933033/",
-  "sources": [
-   "sitemap:careers.melia.com"
-  ],
-  "links": [
-   "https://careers.melia.com/job/Madrid-Sous-Chef-F%C3%A9nix-Gran-Meli%C3%A1/1455933033/"
   ],
   "first_seen": "2027-01-01",
   "last_seen": "2027-01-01",
@@ -1451,56 +1176,6 @@
   "status": "New"
  },
  {
-  "title": "2º Jefe/a de Cocina | Sibuya Pozuelo",
-  "company": "Sibuya",
-  "group_name": "Sibuya",
-  "city": "Madrid",
-  "level": "Assistant manager",
-  "department": "Kitchen",
-  "employer_type": "Restaurant chain",
-  "stars": "not confirmed",
-  "michelin": "not confirmed",
-  "luxury": false,
-  "group": 3,
-  "posted": "2026-12-28",
-  "place": "Grupo Sibuya",
-  "url": "https://gruposibuya.viterbit.site/2o-jefe-a-de-cocina-sibuya-pozuelo-9e0mLNzU-XDg/",
-  "sources": [
-   "viterbit:gruposibuya"
-  ],
-  "links": [
-   "https://gruposibuya.viterbit.site/2o-jefe-a-de-cocina-sibuya-pozuelo-9e0mLNzU-XDg/"
-  ],
-  "first_seen": "2027-01-01",
-  "last_seen": "2027-01-01",
-  "status": "New"
- },
- {
-  "title": "Jefe/a de Cocina | Sibuya Padre Damián",
-  "company": "Sibuya",
-  "group_name": "Sibuya",
-  "city": "Madrid",
-  "level": "Head of department",
-  "department": "Kitchen",
-  "employer_type": "Restaurant chain",
-  "stars": "not confirmed",
-  "michelin": "not confirmed",
-  "luxury": false,
-  "group": 3,
-  "posted": "2026-12-30",
-  "place": "Grupo Sibuya",
-  "url": "https://gruposibuya.viterbit.site/jefe-a-de-cocina-sibuya-padre-damian-YniiXD022R51/",
-  "sources": [
-   "viterbit:gruposibuya"
-  ],
-  "links": [
-   "https://gruposibuya.viterbit.site/jefe-a-de-cocina-sibuya-padre-damian-YniiXD022R51/"
-  ],
-  "first_seen": "2027-01-01",
-  "last_seen": "2027-01-01",
-  "status": "New"
- },
- {
   "title": "Membership Manager",
   "company": "Soho House",
   "group_name": "Soho House",
@@ -1520,31 +1195,6 @@
   ],
   "links": [
    "https://job-boards.eu.greenhouse.io/sohohouseco/jobs/5039830101"
-  ],
-  "first_seen": "2027-01-01",
-  "last_seen": "2027-01-01",
-  "status": "New"
- },
- {
-  "title": "Head Chef Rooftop",
-  "company": "The Social Hub",
-  "group_name": "The Social Hub",
-  "city": "Barcelona",
-  "level": "Head of department",
-  "department": "Kitchen",
-  "employer_type": "Lifestyle",
-  "stars": "not confirmed",
-  "michelin": "not confirmed",
-  "luxury": false,
-  "group": 3,
-  "posted": "2026-11-27T06:35:10-05:00",
-  "place": "",
-  "url": "https://job-boards.eu.greenhouse.io/thesocialhub/jobs/5052755101",
-  "sources": [
-   "greenhouse:thesocialhub"
-  ],
-  "links": [
-   "https://job-boards.eu.greenhouse.io/thesocialhub/jobs/5052755101"
   ],
   "first_seen": "2027-01-01",
   "last_seen": "2027-01-01",
@@ -2302,31 +1952,6 @@
   "status": "New"
  },
  {
-  "title": "Banquet Chef - Four Seasons Hotel Madrid",
-  "company": "Four Seasons",
-  "group_name": "Four Seasons",
-  "city": "Madrid",
-  "level": "To review",
-  "department": "Kitchen",
-  "employer_type": "Hotel chain",
-  "stars": "not confirmed",
-  "michelin": "not confirmed",
-  "luxury": false,
-  "group": 4,
-  "posted": "2026-12-28",
-  "place": "",
-  "url": "https://careers.fourseasons.com/us/en/job/REQ10399094/Banquet-Chef-Four-Seasons-Hotel-Madrid",
-  "sources": [
-   "sitemap:careers.fourseasons.com"
-  ],
-  "links": [
-   "https://careers.fourseasons.com/us/en/job/REQ10399094/Banquet-Chef-Four-Seasons-Hotel-Madrid"
-  ],
-  "first_seen": "2027-01-01",
-  "last_seen": "2027-01-01",
-  "status": "New"
- },
- {
   "title": "Revenue Analyst- Four Seasons Hotel Madrid",
   "company": "Four Seasons",
   "group_name": "Four Seasons",
@@ -2371,31 +1996,6 @@
   ],
   "links": [
    "https://gruprv.factorial.es/job_posting/revenue-analyst-331829"
-  ],
-  "first_seen": "2027-01-01",
-  "last_seen": "2027-01-01",
-  "status": "New"
- },
- {
-  "title": "Pizzero 40h",
-  "company": "Grupo Tragaluz",
-  "group_name": "Grupo Tragaluz",
-  "city": "Madrid",
-  "level": "To review",
-  "department": "F&B and restaurants",
-  "employer_type": "Restaurant group",
-  "stars": "not confirmed",
-  "michelin": "not confirmed",
-  "luxury": false,
-  "group": 4,
-  "posted": "",
-  "place": "",
-  "url": "https://grupo-tragaluz.careers.ats.bizneo.cloud/jobs/pizzero-40h-04347c77-0346-4161-9306-0d1468494937",
-  "sources": [
-   "links:tragaluz"
-  ],
-  "links": [
-   "https://grupo-tragaluz.careers.ats.bizneo.cloud/jobs/pizzero-40h-04347c77-0346-4161-9306-0d1468494937"
   ],
   "first_seen": "2027-01-01",
   "last_seen": "2027-01-01",

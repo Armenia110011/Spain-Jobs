@@ -1,6 +1,6 @@
 # Hospitality management jobs: Madrid and Barcelona
 
-Last run: 2027-01-01 16:08 (Madrid time). **129 open jobs**, 129 new today. Employers connected: 46. Failed today: 1. Check yourself: 12.
+Last run: 2027-01-01 16:11 (Madrid time). **113 open jobs**, 113 new today. Employers connected: 46. Failed today: 1. Check yourself: 12.
 
 Tap a title to open the page where you apply. Stars and Michelin: not confirmed unless shown.
 
@@ -44,22 +44,16 @@ Tap a title to open the page where you apply. Stars and Michelin: not confirmed 
 - [Gerente/a de restaurante - Tierra Burrito](https://tierra-burritos.viterbit.site/gerente-a-de-restaurante-tierra-burrito-12XYptWbdI0V/)  
   Tierra Burrito · Madrid · Manager · F&B and restaurants · **NEW**
 
-## All other departments (48)
+## All other departments (34)
 
 - [Assistant Chief Engineer](https://careers.accor.com/global/en/job/assistant-chief-engineer-in-the-hoxton-poblenou-barcelona-spain-jid-116197)  
   Accor (Sofitel, SLS, Hoxton, Novotel...) · Barcelona · Director · Other · **NEW**
 - [Brand & PR Manager](https://careers.accor.com/global/en/job/brand-and-pr-manager-in-the-hoxton-poblenou-barcelona-spain-jid-117067)  
   Accor (Sofitel, SLS, Hoxton, Novotel...) · Barcelona · Manager · Sales and marketing · **NEW**
-- [Head Chef](https://careers.accor.com/global/en/job/head-chef-in-the-hoxton-poblenou-barcelona-spain-jid-121510)  
-  Accor (Sofitel, SLS, Hoxton, Novotel...) · Barcelona · Head of department · Kitchen · **NEW**
 - [Jefe de Recepción](https://careers.accor.com/global/en/job/jefe-de-recepcion-in-ibis-barcelona-santa-coloma-santa-coloma-de-gramen-jid-121169)  
   Accor (Sofitel, SLS, Hoxton, Novotel...) · Barcelona · Head of department · Front office and guest relations · **NEW**
 - [Night Manager](https://careers.accor.com/global/en/job/night-manager-in-the-hoxton-poblenou-barcelona-spain-jid-51027)  
   Accor (Sofitel, SLS, Hoxton, Novotel...) · Barcelona · Assistant manager · Front office and guest relations · **NEW**
-- [2º Jefe/a Cocina (Hotel Catalonia PL CATALUNYA)](https://cataloniahotels.teamtailor.com/jobs/8311592-2-jefe-a-cocina-hotel-catalonia-pl-catalunya)  
-  Catalonia Hotels & Resorts · Barcelona · Assistant manager · Kitchen · **NEW**
-- [2º de Cocina](https://cataloniahotels.teamtailor.com/jobs/7620692-2-de-cocina)  
-  Catalonia Hotels & Resorts · Barcelona · Assistant manager · Kitchen · **NEW**
 - [Duty Manager Eurostars Grand Marina 5\* - Barcelona](https://jobs.grupohotusa.com/job/Barcelona-Duty-Manager-Eurostars-Grand-Marina-5-Barcelona-Barc-Barcelona/1378190857/)  
   Eurostars / Grupo Hotusa · Barcelona · Assistant manager · Front office and guest relations · **NEW**
 - [Jefe/a de Recepción - Eurostars Grand Marina 5\*](https://jobs.grupohotusa.com/job/Barcelona-Jefea-de-Recepci%C3%B3n-Eurostars-Grand-Marina-5-Apro-Barcelona/1371947957/)  
@@ -74,20 +68,12 @@ Tap a title to open the page where you apply. Stars and Michelin: not confirmed 
   Four Seasons · Madrid · Assistant manager · Finance · **NEW**
 - [Assistant Engineering Manager- Four Seasons Hotel Madrid](https://careers.fourseasons.com/us/en/job/REQ10396311/Assistant-Engineering-Manager-Four-Seasons-Hotel-Madrid)  
   Four Seasons · Madrid · Assistant manager · Engineering and quality · **NEW**
-- [ENCARGADOS/AS Y SEGUNDOS/AS DE COCINA- NUEVA APERTURA BAR MISTELA CHAMARTIN- GRUPO GASTROADICTOS](https://grupo-gastroadictos.factorial.es/job_posting/encargados-as-y-segundos-as-de-cocina-nueva-apertura-bar-mistela-chamartin-grupo-gastroadictos-308968)  
-  Grupo Gastroadictos · Madrid · Assistant manager · Kitchen · **NEW**
-- [Jefe/a de cocina - Cobue](https://gruponomo.factorial.es/job_posting/jefe-a-de-cocina-cobue-340066)  
-  Grupo Nomo · Madrid · Head of department · Kitchen · **NEW**
-- [Segundo Jefe de cocina](https://gruponomo.factorial.es/job_posting/segundo-jefe-de-cocina-338141)  
-  Grupo Nomo · Barcelona · Assistant manager · Kitchen · **NEW**
 - [Associate Director of Sales - Hyatt Regency Barcelona Tower](https://hesperiaworld.teamtailor.com/jobs/8679850-associate-director-of-sales-hyatt-regency-barcelona-tower)  
   Hesperia World · Barcelona · Director · Sales and marketing · **NEW**
 - [Director/a Comercial \| Director of Sales & Marketing](https://hesperiaworld.teamtailor.com/jobs/8905707-director-a-comercial-director-of-sales-marketing)  
   Hesperia World · Barcelona · Director · Sales and marketing · **NEW**
 - [Guest Relations Manager - Hyatt Regency Barcelona Tower](https://hesperiaworld.teamtailor.com/jobs/8954843-guest-relations-manager-hyatt-regency-barcelona-tower)  
   Hesperia World · Barcelona · Manager · Front office and guest relations · **NEW**
-- [Segundo/a de Cocina - Restaurante RIBS La Gavia](https://eatout.viterbit.site/segundo-a-de-cocina-restaurante-ribs-la-gavia-lAA7ZuZxOmfj/)  
-  Ibersol (Ribs, Pans & Company) · Madrid · Assistant manager · Kitchen · **NEW**
 - [2º Jefe de Recepción - Leonardo Royal Hotel Madrid Valdebebas](https://leonardo-hotels.viterbit.site/2o-jefe-de-recepcion-leonardo-royal-hotel-madrid-valdebebas-1p3rNrxR6b5C/)  
   Leonardo Hotels · Madrid · Assistant manager · Front office and guest relations · **NEW**
 - [Room Division Manager - Leonardo Royal Hotel Madrid Valdebebas](https://leonardo-hotels.viterbit.site/room-division-manager-leonardo-royal-hotel-madrid-valdebebas-ZUCnW3cisEIL/)  
@@ -102,18 +88,10 @@ Tap a title to open the page where you apply. Stars and Michelin: not confirmed 
   Meliá (Gran Meliá, ME, Meliá, INNSiDE) · Madrid · Assistant manager · Front office and guest relations · **NEW**
 - [Assistant Guest Experience Manager - Torre Melina A Gran Melia](https://careers.melia.com/job/Barcelona-Assistant-Guest-Experience-Manager-Torre-Melina-A-Gran-Melia/1414660433/)  
   Meliá (Gran Meliá, ME, Meliá, INNSiDE) · Barcelona · Assistant manager · Front office and guest relations · **NEW**
-- [Executive Chef - Fenix Gran Meliá](https://careers.melia.com/job/Madrid-Executive-Chef-Fenix-Gran-Meli%C3%A1/1465550833/)  
-  Meliá (Gran Meliá, ME, Meliá, INNSiDE) · Madrid · Head of department · Kitchen · **NEW**
-- [Executive Chef - Palacio de los Duques Gran Meliá](https://careers.melia.com/job/Madrid-Executive-Chef-Palacio-de-los-Duques-Gran-Meli%C3%A1/1465548333/)  
-  Meliá (Gran Meliá, ME, Meliá, INNSiDE) · Madrid · Head of department · Kitchen · **NEW**
-- [Head Chef - Meliá Madrid Princesa](https://careers.melia.com/job/Madrid-Head-Chef-Meli%C3%A1-Madrid-Princesa/1459647433/)  
-  Meliá (Gran Meliá, ME, Meliá, INNSiDE) · Madrid · Head of department · Kitchen · **NEW**
 - [SALES MANAGER LUXURY CATALONIA](https://careers.melia.com/job/Madrid-SALES-MANAGER-LUXURY-CATALONIA/1467374233/)  
   Meliá (Gran Meliá, ME, Meliá, INNSiDE) · Madrid · Manager · Sales and marketing · **NEW**
 - [Segundo jefe de servicios técnicos - Palacio de los Duques Gran Meliá](https://careers.melia.com/job/Madrid-Segundo-jefe-de-servicios-t%C3%A9cnicos-Palacio-de-los-Duques-Gran-Meli%C3%A1/1460631233/)  
   Meliá (Gran Meliá, ME, Meliá, INNSiDE) · Madrid · Assistant manager · Other · **NEW**
-- [Sous Chef - Fénix Gran Meliá](https://careers.melia.com/job/Madrid-Sous-Chef-F%C3%A9nix-Gran-Meli%C3%A1/1455933033/)  
-  Meliá (Gran Meliá, ME, Meliá, INNSiDE) · Madrid · Assistant manager · Kitchen · **NEW**
 - [Adjunto/a a Responsable de Calidad (Departamento housekeeping Hotels)- NH Collection Eurobuilding](https://euamcareers.minorhotels.com/job/Madrid-Adjuntoa-a-Responsable-de-Calidad-%28Departamento-housekeeping-Hotels%29-NH-Collection-Eurobuilding/1379273257/)  
   Minor Hotels (NH, Anantara, Tivoli) · Madrid · Assistant manager · Housekeeping · **NEW**
 - [Adjunto/a a Responsable de Calidad - NH Collection Madrid Eurobuilding 1](https://euamcareers.minorhotels.com/job/Madrid-Adjuntoa-a-Responsable-de-Calidad-NH-Collection-Madrid-Eurobuilding-1/1378886457/)  
@@ -128,14 +106,8 @@ Tap a title to open the page where you apply. Stars and Michelin: not confirmed 
   My Space Barcelona · Barcelona · General manager · Operations and general management · **NEW**
 - [Nômade Temple Madrid - Front Office Manager](https://nomade.teamtailor.com/jobs/8801884-nomade-temple-madrid-front-office-manager)  
   Nômade · Madrid · Manager · Front office and guest relations · **NEW**
-- [2º Jefe/a de Cocina \| Sibuya Pozuelo](https://gruposibuya.viterbit.site/2o-jefe-a-de-cocina-sibuya-pozuelo-9e0mLNzU-XDg/)  
-  Sibuya · Madrid · Assistant manager · Kitchen · **NEW**
-- [Jefe/a de Cocina \| Sibuya Padre Damián](https://gruposibuya.viterbit.site/jefe-a-de-cocina-sibuya-padre-damian-YniiXD022R51/)  
-  Sibuya · Madrid · Head of department · Kitchen · **NEW**
 - [Membership Manager](https://job-boards.eu.greenhouse.io/sohohouseco/jobs/5039830101)  
   Soho House · Barcelona · Manager · Sales and marketing · **NEW**
-- [Head Chef Rooftop](https://job-boards.eu.greenhouse.io/thesocialhub/jobs/5052755101)  
-  The Social Hub · Barcelona · Head of department · Kitchen · **NEW**
 - [Head of Finance](https://wingspain.teamtailor.com/jobs/8838066-head-of-finance)  
   Wingstop España · Madrid · Head of department · Finance · **NEW**
 - [Assistant Front Office Manager - Barcelona](https://www.careers-page.com/yurbbanhospitalitygroup/job/5W78X4W3)  
@@ -143,7 +115,7 @@ Tap a title to open the page where you apply. Stars and Michelin: not confirmed 
 - [Responsable de mantenimiento Colectia Iberia (Barcelona o Sevilla)](https://www.careers-page.com/yurbbanhospitalitygroup/job/RYW3RVV6)  
   Yurbban Hospitality · Barcelona · Manager · Engineering and quality · **NEW**
 
-## To review (64)
+## To review (62)
 
 - [Conference Executive](https://careers.accor.com/global/en/job/conference-executive-in-sls-barcelona-barcelona-spain-jid-120181)  
   Accor (Sofitel, SLS, Hoxton, Novotel...) · Barcelona · To review · Other · **NEW**
@@ -199,14 +171,10 @@ Tap a title to open the page where you apply. Stars and Michelin: not confirmed 
   Five Guys España · Madrid · To review · F&B and restaurants · **NEW**
 - [Talent Partner](https://empleo.fiveguys.es/jobs/8840990-talent-partner)  
   Five Guys España · Barcelona · To review · HR and training · **NEW**
-- [Banquet Chef - Four Seasons Hotel Madrid](https://careers.fourseasons.com/us/en/job/REQ10399094/Banquet-Chef-Four-Seasons-Hotel-Madrid)  
-  Four Seasons · Madrid · To review · Kitchen · **NEW**
 - [Revenue Analyst- Four Seasons Hotel Madrid](https://careers.fourseasons.com/us/en/job/REQ10401509/Revenue-Analyst-Four-Seasons-Hotel-Madrid)  
   Four Seasons · Madrid · To review · Revenue and reservations · **NEW**
 - [Revenue Analyst](https://gruprv.factorial.es/job_posting/revenue-analyst-331829)  
   Grup RV · Barcelona · To review · Revenue and reservations · **NEW**
-- [Pizzero 40h](https://grupo-tragaluz.careers.ats.bizneo.cloud/jobs/pizzero-40h-04347c77-0346-4161-9306-0d1468494937)  
-  Grupo Tragaluz · Madrid · To review · F&B and restaurants · **NEW**
 - [Cost Controller - Hyatt Regency Barcelona Tower](https://hesperiaworld.teamtailor.com/jobs/8832344-cost-controller-hyatt-regency-barcelona-tower)  
   Hesperia World · Barcelona · To review · Finance · **NEW**
 - [Encargado de Turno Pans&Company Sitges, Barcelona](https://eatout.viterbit.site/encargado-de-turno-pans-company-sitges-barcelona-f6G5pnl1ckpc/)  

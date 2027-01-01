@@ -1,5 +1,5 @@
 {
- "finished": "2027-01-01 16:08",
+ "finished": "2027-01-01 16:11",
  "started_by": "push",
  "connected": 46,
  "failed": [
@@ -132,13 +132,13 @@
   "links:tragaluz": 1,
   "links:evenia": 4
  },
- "open": 129,
- "new": 129,
+ "open": 113,
+ "new": 113,
  "closed_today": 0,
  "groups": {
   "Best match": 5,
   "Other F&B management": 12,
-  "All other departments": 48,
-  "To review": 64
+  "All other departments": 34,
+  "To review": 62
  }
 }
