@@ -2,11 +2,14 @@
 {title, location, url, posted, employer?}. Any problem raises, so jobs are never wrongly closed."""
 import gzip, html, json, os, re
 import xml.etree.ElementTree as ET
+from datetime import date
 from urllib.parse import urljoin, urlsplit, unquote
 from . import net
 from .rules import level, norm
 
-MAX_PAGES = 120     # most job pages opened for one employer in one run
+MAX_PAGES = 120     # most new job pages opened for one employer in one run
+PAGES = {}          # job pages already read, so they are not opened again on every run
+TODAY = date.today()
 
 
 def clean(t):
@@ -111,33 +114,43 @@ def where(p):
     return ", ".join(str(x) for x in out if x)
 
 
+def understand(u, text, simple):
+    """Turn one job page into a job. simple: plain sites with no JobPosting label, so use the page heading."""
+    p = next(postings(text), None)
+    if p:
+        org = p.get("hiringOrganization")
+        return job(p.get("title"), where(p), u, str(p.get("datePosted") or ""), place=str(org.get("name") or "") if isinstance(org, dict) else "")
+    path = unquote(urlsplit(u).path).replace("-", " ")
+    t = re.search(r'itemprop="title"[^>]*>([^<]+)', text)
+    if t:                       # older label style: the city is in the page address
+        return job(t.group(1), path, u)
+    h1 = re.search(r"<h1[^>]*>(.*?)</h1>", text, re.S) or re.search(r"<title>[^<|]*\|([^<]+)</title>", text)
+    if simple and h1:
+        city = re.findall(r">\s*(Madrid|Barcelona)\s*<", text)[:1]
+        return job(re.sub("<.*?>", " ", h1.group(1)), ", ".join([path] + city), u)
+
+
 def details(urls, simple=False):
-    """Open each job page and read its JobPosting label. simple: plain sites with no label, so use the page heading."""
-    if len(urls) > MAX_PAGES:
+    """Read every job page not already remembered."""
+    known = {u: PAGES[u] for u in urls if u in PAGES and (TODAY - date.fromisoformat(PAGES[u]["read"])).days < 7}
+    if len(urls) - len(known) > MAX_PAGES:
         raise ValueError(f"{len(urls)} job pages, more than the safety limit")
-    out, missing = [], 0
+    out, missing = [known[u]["job"] for u in urls if u in known], 0
     for u in urls:
+        if u in known:
+            continue
         try:
             text = net.get(u).text
         except net.requests.HTTPError as e:
             if e.response.status_code in (404, 410):
                 continue
             raise
-        p = next(postings(text), None)
-        t = re.search(r'itemprop="title"[^>]*>([^<]+)', text)
-        if not p and t:             # older label style: the city is in the page address
-            out.append(job(t.group(1), unquote(urlsplit(u).path).replace("-", " "), u))
-            continue
-        h1 = re.search(r"<h1[^>]*>(.*?)</h1>", text, re.S) or re.search(r"<title>[^<|]*\|([^<]+)</title>", text)
-        if not p and simple and h1:
-            city = re.findall(r">\s*(Madrid|Barcelona)\s*<", text)[:1]
-            out.append(job(re.sub("<.*?>", " ", h1.group(1)), ", ".join([unquote(urlsplit(u).path).replace("-", " ")] + city), u))
-            continue
-        if not p:
+        j = understand(u, text, simple)
+        if not j:
             missing += 1
             continue
-        org = p.get("hiringOrganization")
-        out.append(job(p.get("title"), where(p), u, str(p.get("datePosted") or ""), place=str(org.get("name") or "") if isinstance(org, dict) else ""))
+        PAGES[u] = dict(read=TODAY.isoformat(), job=j)
+        out.append(j)
     if missing:
         raise ValueError(f"{missing} of {len(urls)} job pages could not be understood")
     return out
@@ -179,7 +192,7 @@ def join(i, _):
     return linked(f"https://join.com/companies/{i}", rf"/companies/{i}/\d+-")
 
 
-def read_maps(todo):
+def read_maps(todo, only=""):
     """All page addresses listed in a site map (and the maps it points to)."""
     urls, read, todo = set(), 0, list(todo)
     while todo:
@@ -190,7 +203,7 @@ def read_maps(todo):
         root = ET.fromstring(gzip.decompress(r.content) if r.content[:2] == b"\x1f\x8b" else r.content)
         locs = [e.text.strip() for e in root.iter() if e.tag.split("}")[-1] == "loc" and e.text]
         if root.tag.endswith("sitemapindex"):
-            todo += locs
+            todo += [l for l in locs if re.search(only, l)]
         else:
             urls |= set(locs)
     return urls
@@ -214,7 +227,7 @@ def sitemap(i, cfg):
     """Big careers sites: read the site's own map, open only Madrid/Barcelona pages that are not junior jobs."""
     start = cfg["employer"].get("map")
     todo = [start] if start else [t for t in (net.robots(f"https://{i}/").site_maps() or [f"https://{i}/sitemap.xml"]) if urlsplit(t).netloc == i]
-    urls = {u for u in read_maps(todo) if re.search(r"/jobs?/|/oferta/", u) and re.search("madrid|barcelona" + cfg["employer"].get("also", ""), norm(unquote(u)))}
+    urls = {u for u in read_maps(todo, cfg["employer"].get("only", "")) if re.search(r"/jobs?/|/oferta/", u) and re.search("madrid|barcelona" + cfg["employer"].get("also", ""), norm(unquote(u)))}
     if not urls:
         raise ValueError("site map lists no Madrid or Barcelona job pages the bot can recognise")
     return details(not_junior(one_language(urls), cfg), cfg["employer"].get("simple"))
@@ -227,25 +240,27 @@ def viterbit(i, cfg):
 
 
 def adzuna(_, cfg):
-    app, key = os.environ.get("ADZUNA_APP_ID"), os.environ.get("ADZUNA_APP_KEY")
-    out, c = {}, cfg["adzuna"]
-    for city in ("Madrid", "Barcelona"):
-        for q in c["searches"]:
-            for page in range(1, c["pages_per_search"] + 1):
-                try:
-                    r = net.requests.get(f"https://api.adzuna.com/v1/api/jobs/es/search/{page}", timeout=30, params=dict(
-                        app_id=app, app_key=key, where=city, distance=10, what=q, max_days_old=c["days_old"], results_per_page=50))
-                    status = r.status_code
-                except net.requests.RequestException as e:
-                    raise ValueError(f"Adzuna: {type(e).__name__}") from None   # never print the address: it holds the key
-                if status != 200:
-                    raise ValueError(f"Adzuna answered {status}")
-                net.time.sleep(2.5)
-                res = r.json()["results"]
-                for j in res:
-                    out[j["id"]] = job(re.sub("<.*?>", "", j["title"]), ", ".join(j["location"]["area"][::-1]), j["redirect_url"], j["created"], j["company"].get("display_name"))
-                if len(res) < 50:
-                    break
+    """Every hour: just the newest hospitality ads. Once a day: the full list of searches."""
+    c, out = cfg["adzuna"], {}
+    if cfg["adzuna_full"]:
+        plan = [(city, dict(what=q, max_days_old=c["days_old"]), c["pages_per_search"]) for city in cfg["cities"] for q in c["searches"]]
+    else:
+        plan = [(city, dict(category="hospitality-catering-jobs", max_days_old=2, sort_by="date"), 1) for city in cfg["cities"]]
+    for city, extra, pages in plan:
+        for page in range(1, pages + 1):
+            try:
+                r = net.requests.get(f"https://api.adzuna.com/v1/api/jobs/es/search/{page}", timeout=30, params=dict(
+                    app_id=os.environ["ADZUNA_APP_ID"], app_key=os.environ["ADZUNA_APP_KEY"], where=city, distance=10, results_per_page=50, **extra))
+            except net.requests.RequestException as e:
+                raise ValueError(f"Adzuna: {type(e).__name__}") from None   # never print the address: it holds the key
+            if r.status_code != 200:
+                raise ValueError(f"Adzuna answered {r.status_code}")
+            net.time.sleep(2.5)
+            res = r.json()["results"]
+            for j in res:
+                out[j["id"]] = job(re.sub("<.*?>", "", j["title"]), ", ".join(j["location"]["area"][::-1]), j["redirect_url"], j["created"], j["company"].get("display_name"))
+            if len(res) < 50:
+                break
     return list(out.values())
 
 

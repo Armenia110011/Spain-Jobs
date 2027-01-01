@@ -1,7 +1,9 @@
-name: Daily job search
+name: Job search
 on:
   schedule:
-    - cron: "50 11 * * *"        # 11:50, so results are ready around 12:00
+    - cron: "7,37 7-22 * * *"     # every 30 minutes, 7:07 to 22:37
+      timezone: "Europe/Madrid"
+    - cron: "7 1,4 * * *"         # twice during the night
       timezone: "Europe/Madrid"
   workflow_dispatch:
   push:
@@ -25,11 +27,12 @@ jobs:
         env:
           ADZUNA_APP_ID: ${{ secrets.ADZUNA_APP_ID }}
           ADZUNA_APP_KEY: ${{ secrets.ADZUNA_APP_KEY }}
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
         run: python -m bot.run
       - name: Save results
         run: |
           git config user.name "job-bot"
           git config user.email "job-bot@users.noreply.github.com"
           git add data docs JOBS.md
-          git commit -m "Daily job search results" || exit 0
+          git commit -m "Job search results" || exit 0
           git pull --rebase && git push

@@ -4,7 +4,7 @@ from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime
 from zoneinfo import ZoneInfo
 import yaml
-from . import sources
+from . import notify, sources
 from .net import Blocked
 from .rules import norm, city, level, department, group
 
@@ -34,8 +34,9 @@ def place(r, e):
     return "" if not p or len(p) > 60 or norm(p) in norm(r["title"] + " " + e["name"]) else p
 
 
-def merge(old, results, cfg, today):
-    """old: {key: job}. Returns the new {key: job} and the list of sources that failed."""
+def merge(old, results, cfg, today, known=None, clock=""):
+    """old: {key: job}. Returns the new {key: job} and the list of sources that failed.
+    known: sources read before. A newly connected employer does not set off alerts for all its old jobs."""
     found, ok, failed = {}, set(), []
     for e, raw, err, blocked in results:
         sid = f"{e['read']}:{e['id']}"
@@ -43,7 +44,7 @@ def merge(old, results, cfg, today):
         if not err and not raw and had >= 3:
             err = "suddenly empty; jobs kept open until checked again"
         if err:
-            failed.append(dict(name=e["name"], source=sid, error=err, blocked=blocked))
+            failed.append(dict(name=e["name"], source=sid, error=err, blocked=blocked, tried=today))
             continue
         ok.add(sid)
         for r in raw:
@@ -72,6 +73,12 @@ def merge(old, results, cfg, today):
         fresh = not o or o["status"] == "Closed"
         j["first_seen"] = today if fresh else o["first_seen"]
         j["last_seen"] = today
+        if o and not fresh:
+            j.update({k2: o[k2] for k2 in ("found_at", "alert") if k2 in o})
+        elif known is not None and any(s in known for s in j["sources"]):
+            j["found_at"] = f"{today} {clock}"
+            if j["group"] in cfg["notify_groups"]:
+                j["alert"] = True
         j["status"] = "New" if j["first_seen"] == today else "Open"
         out[k] = j
     for k, o in old.items():
@@ -117,7 +124,7 @@ def listing(jobs, run):
 
 def page(jobs, run, market):
     """The phone page. Everything it needs is inside one file."""
-    keep = ("title", "place", "company", "city", "level", "department", "group", "url", "status", "first_seen")
+    keep = ("title", "place", "company", "city", "level", "department", "group", "url", "status", "first_seen", "found_at")
     data = dict(jobs=[{k: j.get(k, "") for k in keep} for j in sorted(jobs, key=order) if j["status"] != "Closed"], finished=run["finished"],
                 check=[dict(name=e["name"], url=e["check_yourself"], why=e["why"]) for e in run["check_yourself"]]
                 + [dict(name=f["name"], url="https://" + f["source"].split(":", 1)[1], why="could not be read today: " + f["error"]) for f in run["failed"] if f["blocked"]], missing=market, groups=GROUPS)
@@ -136,18 +143,36 @@ def main():
     old = {}
     if os.path.exists("data/jobs.json"):
         old = {key(j["company"], j["title"], j["city"]): j for j in json.load(open("data/jobs.json"))}
+    before = json.load(open("data/run.json")) if os.path.exists("data/run.json") else {}
+    cfg["adzuna_full"] = now.hour >= 11 and before.get("adzuna_full") != today
+    if now.hour == before.get("adzuna_hour") and not cfg["adzuna_full"]:
+        employers = [e for e in employers if e["read"] != "adzuna"]         # once an hour is enough
+    if os.path.exists("data/pages.json"):
+        sources.PAGES.update(json.load(open("data/pages.json")))
+    resting = {f["source"]: f for f in before.get("failed", []) if f["blocked"] and f.get("tried") == today}   # said no today: ask again tomorrow
+
+    def one(e):
+        f = resting.get(f"{e['read']}:{e['id']}")
+        return (e, [], f["error"], True) if f else read(e, cfg)
     with ThreadPoolExecutor(12) as ex:
-        results = list(ex.map(lambda e: read(e, cfg), employers))
+        results = list(ex.map(one, employers))
     for e, raw, err, _ in results:
         print(f"{e['name']:<36}{err or str(len(raw)) + ' jobs read'}")
-    merged, failed = merge(old, results, cfg, today)
+    known = set(before.get("known", [])) | set(before.get("read", {}))
+    merged, failed = merge(old, results, cfg, today, known, now.strftime("%H:%M"))
+    notify.deliver(merged.values())
     jobs = sorted(merged.values(), key=order)
     run = dict(finished=datetime.now(ZoneInfo("Europe/Madrid")).strftime("%Y-%m-%d %H:%M"), started_by=os.environ.get("GITHUB_EVENT_NAME", "manual"),
-               connected=len(employers) - len(failed), failed=failed, check_yourself=manual, read={f"{e['read']}:{e['id']}": len(r) for e, r, x, _ in results if not x},
+               connected=len(employers) - len(failed), failed=failed, check_yourself=manual, known=sorted(known | {f"{e['read']}:{e['id']}" for e, _, x, _ in results if not x}), read={f"{e['read']}:{e['id']}": len(r) for e, r, x, _ in results if not x},
                open=sum(j["status"] != "Closed" for j in jobs), new=sum(j["status"] == "New" for j in jobs),
                closed_today=sum(j.get("closed_on") == today and j["status"] == "Closed" for j in jobs),
                groups={GROUPS[g]: sum(j["group"] == g and j["status"] != "Closed" for j in jobs) for g in GROUPS})
+    ran = next((x for e, _, x, _ in results if e["read"] == "adzuna"), "skipped")
+    run["adzuna_hour"] = now.hour if ran != "skipped" else before.get("adzuna_hour")
+    run["adzuna_full"] = today if cfg["adzuna_full"] and ran is None else before.get("adzuna_full")
     os.makedirs("data", exist_ok=True)
+    day = sources.TODAY
+    json.dump({u: p for u, p in sorted(sources.PAGES.items()) if (day - day.fromisoformat(p["read"])).days < 8}, open("data/pages.json", "w"), ensure_ascii=False, indent=0)
     json.dump(jobs, open("data/jobs.json", "w"), ensure_ascii=False, indent=1)
     json.dump(run, open("data/run.json", "w"), ensure_ascii=False, indent=1)
     with open("data/history.csv", "a") as f:

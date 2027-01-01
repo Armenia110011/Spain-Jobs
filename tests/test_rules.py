@@ -54,3 +54,21 @@ def test_no_kitchen():
          ("Head Chef", "2º Jefe/a de Cocina", "Sous Chef", "Banquet Chef", "F&B Manager", "Banquet Manager", "Jefe de Sala")]
     a, _ = merge({}, [(e, r, None, False)], C, "2027-01-01")
     assert {j["title"] for j in a.values()} == {"F&B Manager", "Banquet Manager", "Jefe de Sala"}
+
+
+def test_alerts_only_for_really_new_jobs(monkeypatch):
+    from bot import notify
+    e = dict(name="H", read="x", id="h", type="Hotel")
+    r = lambda t: dict(title=t, location="Madrid", url=t, posted="", employer=None)
+    a, _ = merge({}, [(e, [r("Restaurant Manager")], None, False)], C, "2027-01-01", set(), "09:00")
+    assert not any(j.get("alert") for j in a.values())                      # first time this employer is read
+    b, _ = merge(a, [(e, [r("Restaurant Manager"), r("Bar Manager"), r("Concierge")], None, False)], C, "2027-01-02", {"x:h"}, "10:07")
+    assert [j["title"] for j in b.values() if j.get("alert")] == ["Bar Manager"]
+    sent = []
+    monkeypatch.setenv("NTFY_TOPIC", "t")
+    monkeypatch.setattr(notify, "send", lambda topic, jobs: False)
+    notify.deliver(b.values())
+    c, _ = merge(b, [(e, [r("Restaurant Manager"), r("Bar Manager")], None, False)], C, "2027-01-02", {"x:h"}, "10:37")
+    monkeypatch.setattr(notify, "send", lambda topic, jobs: sent.extend(jobs) or True)
+    notify.deliver(c.values()); notify.deliver(c.values())
+    assert [j["title"] for j in sent] == ["Bar Manager"] and next(iter(sent))["found_at"] == "2027-01-02 10:07"

@@ -44,7 +44,7 @@
 - {name: "ILUNION Hotels", type: "Hotel chain", check_yourself: "https://ilunion.epreselec.com/Ofertas/Ofertas.aspx", why: "the page is protected by a CAPTCHA"}
 - {name: "Compass Group", type: "Catering and events", check_yourself: "https://compassgroup.epreselec.com/Ofertas/Ofertas.aspx", why: "the page is protected by a CAPTCHA"}
 - {name: "Hilton", type: "Hotel chain", check_yourself: "https://jobs.hilton.com", why: "its site map does not list the jobs"}
-- {name: "Marriott (W, EDITION, Hotel Arts, Palace, AC...)", type: "Hotel chain", read: sitemap, id: careers.marriott.com, also: "|hotel arts"}
+- {name: "Marriott (W, EDITION, Hotel Arts, Palace, AC...)", type: "Hotel chain", read: sitemap, id: careers.marriott.com, only: "-(en|es)\\.xml", also: "|hotel arts"}
 - {name: "Accor (Sofitel, SLS, Hoxton, Novotel...)", type: "Hotel chain", read: sitemap, id: careers.accor.com, map: "https://careers.accor.com/vacanciessitemap.xml"}
 - {name: "Meliá (Gran Meliá, ME, Meliá, INNSiDE)", type: "Hotel chain", read: sitemap, id: careers.melia.com}
 - {name: "Eurostars / Grupo Hotusa", type: "Hotel chain", read: sitemap, id: jobs.grupohotusa.com}

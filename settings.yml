@@ -1,5 +1,5 @@
 # ---- SETTINGS: everything you may want to change is in this file ----
-# The run time lives in .github/workflows/daily.yml (GitHub only reads it there).
+# How often it runs lives in .github/workflows/daily.yml (GitHub only reads it there).
 
 cities:
   Madrid: [madrid, alcobendas, pozuelo de alarcon, las rozas, majadahonda, barajas, san sebastian de los reyes]
@@ -51,11 +51,13 @@ departments:           # first match wins
   Rooms: [rooms, room division, alojamiento]
   Operations and general management: [general manager, operations, operaciones, hotel manager, hotel, pre-opening, preopening, opening, club, gerente, encargado, director general, area manager]
 
+notify_groups: [1, 2, 3]         # phone alerts: 1 best match, 2 other F&B, 3 other departments, 4 to review
+
 hide_departments: [Kitchen]      # never shown
 
 fnb_departments: [F&B and restaurants, Bars, Events and banqueting]
 
 adzuna:
   days_old: 30
-  pages_per_search: 2
+  pages_per_search: 1
   searches: [subdirector restaurante, maitre, jefe sala, encargado restaurante, gerente restaurante, director hotel, subdirector hotel, jefe recepcion, gobernanta, jefe cocina, restaurant manager, hotel manager, "food beverage manager", jefe eventos hotel, revenue manager hotel]
