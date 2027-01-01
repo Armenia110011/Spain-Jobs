@@ -7,15 +7,12 @@ import requests
 from . import net
 
 BOARDS = {
-    "Hosteleo": ("https://hosteleo.com/es/trabajo-madrid", ""), "Hosco": ("https://www.hosco.com/en/jobs", ""), "Job Today": ("https://jobtoday.com/es/trabajos-hosteleria/madrid", ""),
-    "Necesito Camarero": ("https://www.necesitocamarero.com/", ""), "Iberempleos": ("https://www.iberempleos.es/ofertas-empleo/hosteleria/madrid", ""), "Gastroempleo": ("https://www.gastroempleo.com/", ""),
-    "Shifty": ("https://shifty.es/empleo", ""), "Qtal Hosteleria": ("https://qtalhosteleria.com/", ""), "Hotelcareer": ("https://www.hotelcareer.com/", ""), "Caterer Global": ("https://www.catererglobal.com/", ""),
-    "Harri (Zuma)": ("https://harri.com/Zuma-Madrid", ""), "Europe Language Jobs": ("https://www.europelanguagejobs.com/", ""), "Careerjet": ("https://www.careerjet.es/partners/api", ""), "Jooble": ("https://jooble.org/api/about", ""),
-    "Feina Activa": ("https://feinaactiva.gencat.cat/", ""), "Empleate (SEPE)": ("https://www.empleate.gob.es/empleo/", ""), "Barcelona Activa": ("https://treball.barcelonactiva.cat/", ""), "EURES": ("https://europa.eu/eures/portal/jv-se/search", ""),
-    "Jobgether": ("https://jobgether.com/developers", ""), "Arbeitnow": ("https://www.arbeitnow.com/api/job-board-api", ""), "Tecnoempleo Hosteltur": ("https://www.hosteltur.com/empleo", ""), "Infoempleo": ("https://www.infoempleo.com/trabajo/area-de-empresa_hosteleria-turismo/", ""),
-    "Les Roches / EHL board": ("https://www.hospitalityonline.com/", ""), "HotelJobs": ("https://www.hoteljobs.es/", ""), "Sagardi": ("https://ofertas.gruposagardi.com/", ""), "Trabajo.org": ("https://es.trabajo.org/", ""), "Randstad": ("https://www.randstad.es/candidatos/ofertas-empleo/e-hosteleria/", ""),
+    "Hosteleo": ("https://hosteleo.com/es/trabajo-madrid", ""), "Hosteleo legal": ("https://hosteleo.com/", ""), "Necesito Camarero": ("https://www.necesitocamarero.com/legal/aviso-legal", ""),
+    "Necesito Camarero terms": ("https://www.necesitocamarero.com/legal/terminos", ""), "Feina Activa": ("https://feinaactiva.gencat.cat/web/guest/avis-legal", ""), "Gencat legal": ("https://web.gencat.cat/ca/menu-ajuda/ajuda/avis_legal/", ""),
+    "EURES legal": ("https://europa.eu/eures/portal/legal-notice", ""), "EU legal": ("https://commission.europa.eu/legal-notice_en", ""), "Job Today terms": ("https://jobtoday.com/es/terms", ""),
+    "Arbeitnow": ("https://www.arbeitnow.com/terms", ""), "Europe Language Jobs": ("https://www.europelanguagejobs.com/eulangjobs/legal-conditions", ""), "Caterer Global": ("https://www.catererglobal.com/terms-and-conditions", ""),
 }
-WORDS = r"robot|scrap|crawl|spider|automat|extracci|data mining|minería|reproducc|uso personal|personal use"
+WORDS = r"robot|scrap|crawl|spider|automat|extracci|data mining|minería|reproducc|uso personal|personal use|reutili|re-use|reuse"
 
 
 def check(item):
@@ -33,9 +30,13 @@ def check(item):
             return out
         p = requests.get(url, headers={"User-Agent": net.UA}, timeout=20)
         out["page_answer"] = p.status_code
+        own = re.sub(r"\s+", " ", re.sub(r"<.*?>", " ", re.sub(r"<(script|style).*?</\1>", " ", p.text, flags=re.S)))
+        out["size"] = len(own)
+        out.setdefault("terms", {})["this page"] = [own[max(0, m.start() - 130):m.end() + 200] for m in list(re.finditer(WORDS, own, re.I))[:5]]
+        out["ld"] = p.text.count("JobPosting")
         links = [urljoin(p.url, html.unescape(h)) for h, t in re.findall(r'<a[^>]+href="([^"]+)"[^>]*>(.*?)</a>', p.text, re.S)
-                 if re.search(r"terms|condicion|aviso.?legal|legal|términos|terminos", h + t, re.I)]
-        for l in list(dict.fromkeys(links))[:2]:
+                 if re.search(r"terms|condicion|aviso.?legal|legal|términos|terminos", h, re.I) and not re.search(r"trabajo/|jefe|director", h)]
+        for l in list(dict.fromkeys(links))[-3:]:
             if not rp.can_fetch(net.UA, l):
                 continue
             t = re.sub(r"\s+", " ", re.sub(r"<.*?>", " ", re.sub(r"<(script|style).*?</\1>", " ", requests.get(l, headers={"User-Agent": net.UA}, timeout=20).text, flags=re.S)))
