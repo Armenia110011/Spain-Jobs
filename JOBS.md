@@ -1,6 +1,6 @@
 # Hospitality management jobs: Madrid and Barcelona
 
-Last run: 2027-01-01 20:46 (Madrid time). **105 open jobs**, 105 new today. Employers connected: 92. Failed today: 0. Check yourself: 24.
+Last run: 2027-01-01 20:48 (Madrid time). **105 open jobs**, 105 new today. Employers connected: 91. Failed today: 1. Check yourself: 24.
 
 Tap a title to open the page where you apply. Stars and Michelin: not confirmed unless shown.
 
@@ -229,6 +229,9 @@ Tap a title to open the page where you apply. Stars and Michelin: not confirmed 
 - [Customer Experience Area Madrid](https://careers.melia.com/job/Madrid-Customer-Experience-Area-Madrid/1422180033/)  
   Meliá (Gran Meliá, ME, Meliá, INNSiDE) · Madrid · To review · Other · **NEW**
 
+## Failed today (their jobs are not closed)
+
+- Omicron Hotels: apply.workable.com refused the bot (429)
 
 ## Check yourself
 

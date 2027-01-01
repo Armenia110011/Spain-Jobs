@@ -1,8 +1,16 @@
 {
- "finished": "2027-01-01 20:46",
- "started_by": "workflow_dispatch",
- "connected": 92,
- "failed": [],
+ "finished": "2027-01-01 20:48",
+ "started_by": "push",
+ "connected": 91,
+ "failed": [
+  {
+   "name": "Omicron Hotels",
+   "source": "workable:omicron-hotels",
+   "error": "apply.workable.com refused the bot (429)",
+   "blocked": true,
+   "tried": "2027-01-01"
+  }
+ ],
  "check_yourself": [
   {
    "name": "Radisson Hotel Group",
@@ -574,7 +582,6 @@
   "teamtailor:wingspain": 8,
   "recruitee:theentouragegroup": 100,
   "personio:urban-input-group-sl": 1,
-  "workable:omicron-hotels": 6,
   "factorial:ehogroup": 10,
   "factorial:grupoequo": 0,
   "factorial:gruprv": 11,
