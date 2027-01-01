@@ -1,10 +1,10 @@
 # Hospitality management jobs: Madrid and Barcelona
 
-Last run: 2027-01-01 16:40 (Madrid time). **78 open jobs**, 78 new today. Employers connected: 47. Failed today: 1. Check yourself: 12.
+Last run: 2027-01-01 16:40 (Madrid time). **66 open jobs**, 66 new today. Employers connected: 47. Failed today: 1. Check yourself: 12.
 
 Tap a title to open the page where you apply. Stars and Michelin: not confirmed unless shown.
 
-## Best match (13)
+## Best match (12)
 
 - [SUBGERENTE DE RESTAURANTE - MADRID](https://empleo.fiveguys.es/jobs/8303805-subgerente-de-restaurante-madrid)  
   Five Guys España · Madrid · Manager · F&B and restaurants · **NEW**
@@ -28,8 +28,6 @@ Tap a title to open the page where you apply. Stars and Michelin: not confirmed 
   Meliá (Gran Meliá, ME, Meliá, INNSiDE) · Madrid · Assistant manager · Front office and guest relations · **NEW**
 - [Assistant Guest Experience Manager - Torre Melina A Gran Melia](https://careers.melia.com/job/Barcelona-Assistant-Guest-Experience-Manager-Torre-Melina-A-Gran-Melia/1414660433/)  
   Meliá (Gran Meliá, ME, Meliá, INNSiDE) · Barcelona · Assistant manager · Front office and guest relations · **NEW**
-- [Segundo jefe de servicios técnicos - Palacio de los Duques Gran Meliá](https://careers.melia.com/job/Madrid-Segundo-jefe-de-servicios-t%C3%A9cnicos-Palacio-de-los-Duques-Gran-Meli%C3%A1/1460631233/)  
-  Meliá (Gran Meliá, ME, Meliá, INNSiDE) · Madrid · Assistant manager · Other · **NEW**
 - [Assistant Front Office Manager - Barcelona](https://www.careers-page.com/yurbbanhospitalitygroup/job/5W78X4W3)  
   Yurbban Hospitality · Barcelona · Assistant manager · Front office and guest relations · **NEW**
 
@@ -124,7 +122,7 @@ Tap a title to open the page where you apply. Stars and Michelin: not confirmed 
 - [Jefe/a de Sector](https://careers.unicohotels.com/jobs/8824887-jefe-a-de-sector)  
   Único Hotels · Madrid · Supervisor · Other · **NEW**
 
-## To review (24)
+## To review (13)
 
 - [Event Planner - Novotel Barcelona City](https://careers.accor.com/global/en/job/event-planner-novotel-barcelona-city-in-novotel-barcelona-city-barcelona-spain-jid-41765)  
   Accor (Sofitel, SLS, Hoxton, Novotel...) · Barcelona · To review · Events and banqueting · **NEW**
@@ -140,24 +138,8 @@ Tap a title to open the page where you apply. Stars and Michelin: not confirmed 
   Meliá (Gran Meliá, ME, Meliá, INNSiDE) · Madrid · To review · Events and banqueting · **NEW**
 - [Conference Executive](https://careers.accor.com/global/en/job/conference-executive-in-sls-barcelona-barcelona-spain-jid-120181)  
   Accor (Sofitel, SLS, Hoxton, Novotel...) · Barcelona · To review · Other · **NEW**
-- [General Ledger Accountant](https://careers.accor.com/global/en/job/general-ledger-accountant-in-sls-barcelona-barcelona-spain-jid-114794)  
-  Accor (Sofitel, SLS, Hoxton, Novotel...) · Barcelona · To review · Other · **NEW**
-- [BUSINESS DEVELOPER - MOROCCO AND EGIPT](https://jobs.grupohotusa.com/job/Barcelona-BUSINESS-DEVELOPER-MOROCCO-AND-EGIPT-Apro-Barcelona/1380100657/)  
-  Eurostars / Grupo Hotusa · Barcelona · To review · Other · **NEW**
-- [Business Developer - Mercado Italiano](https://jobs.grupohotusa.com/job/Barcelona-Business-Developer-Mercado-Italiano-Apro-Barcelona/1353712357/)  
-  Eurostars / Grupo Hotusa · Barcelona · To review · Other · **NEW**
 - [Coordinador/a de Grupos - Eurostars Grand Marina 5\*](https://jobs.grupohotusa.com/job/Barcelona-Coordinadora-de-Grupos-Eurostars-Grand-Marina-5-Barc-Barcelona/1375862757/)  
   Eurostars / Grupo Hotusa · Barcelona · To review · Other · **NEW**
-- [PROJECT MANAGER](https://jobs.grupohotusa.com/job/Barcelona-PROJECT-MANAGER-Apro-Barcelona/1366542957/)  
-  Eurostars / Grupo Hotusa · Barcelona · To review · Other · **NEW**
-- [PROJECT MANAGER OBRAS](https://jobs.grupohotusa.com/job/Barcelona-PROJECT-MANAGER-OBRAS-Apro-Barcelona/1363598657/)  
-  Eurostars / Grupo Hotusa · Barcelona · To review · Other · **NEW**
-- [Project Manager Expansión y Aperturas](https://jobs.grupohotusa.com/job/Madrid-Project-Manager-Expansi%C3%B3n-y-Aperturas-Apro-Madrid/1378387057/)  
-  Eurostars / Grupo Hotusa · Madrid · To review · Other · **NEW**
-- [Un/a Especialista de Subvenciones](https://jobs.grupohotusa.com/job/Barcelona-Una-Especialista-de-Subvenciones-Apro-Barcelona/1378246157/)  
-  Eurostars / Grupo Hotusa · Barcelona · To review · Other · **NEW**
-- [Generalista RR.HH](https://leonardo-hotels.viterbit.site/generalista-rr-hh-QXeAJ8WUoVlc/)  
-  Leonardo Hotels · Barcelona · To review · Other · **NEW**
 - [Guest Experience Expert - Renaissance Barcelona](https://careers.marriott.com/guest-experience-expert-renaissance-barcelona/job/P1-8047623-0)  
   Marriott (W, EDITION, Hotel Arts, Palace, AC...) · Barcelona · To review · Front office and guest relations · **NEW**
 - [W Insider Coordinator (Guest relations) - W Barcelona](https://careers.marriott.com/w-insider-coordinator-guest-relations-w-barcelona/job/P1-7955083-0)  
@@ -166,14 +148,8 @@ Tap a title to open the page where you apply. Stars and Michelin: not confirmed 
   Meliá (Gran Meliá, ME, Meliá, INNSiDE) · Barcelona · To review · Front office and guest relations · **NEW**
 - [Customer Experience Area Madrid](https://careers.melia.com/job/Madrid-Customer-Experience-Area-Madrid/1422180033/)  
   Meliá (Gran Meliá, ME, Meliá, INNSiDE) · Madrid · To review · Other · **NEW**
-- [Coordinator CRO Madrid](https://euamcareers.minorhotels.com/job/Madrid-Coordinator-CRO-Madrid/1353002757/)  
-  Minor Hotels (NH, Anantara, Tivoli) · Madrid · To review · Other · **NEW**
-- [Trainer CRO Madrid](https://euamcareers.minorhotels.com/job/Madrid-Trainer-CRO-Madrid/1378682457/)  
-  Minor Hotels (NH, Anantara, Tivoli) · Madrid · To review · Other · **NEW**
 - [Junior Development Manager Support (Hospitality / Hotels)](https://urban-input-group-sl.jobs.personio.com/job/2707797)  
   Urban Input Group · Barcelona · To review · Other · **NEW**
-- [Project Manager \| Jefe/a de Proyectos](https://careers.unicohotels.com/jobs/8944061-project-manager-jefe-a-de-proyectos)  
-  Único Hotels · Barcelona · To review · Other · **NEW**
 
 ## Failed today (their jobs are not closed)
 
