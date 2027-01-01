@@ -1,6 +1,6 @@
 # Hospitality management jobs: Madrid and Barcelona
 
-Last run: 2027-01-01 18:16 (Madrid time). **71 open jobs**, 71 new today. Employers connected: 51. Failed today: 1. Check yourself: 20.
+Last run: 2027-01-01 18:23 (Madrid time). **72 open jobs**, 72 new today. Employers connected: 59. Failed today: 3. Check yourself: 20.
 
 Tap a title to open the page where you apply. Stars and Michelin: not confirmed unless shown.
 
@@ -132,7 +132,7 @@ Tap a title to open the page where you apply. Stars and Michelin: not confirmed 
 - [Jefe/a de Sector](https://careers.unicohotels.com/jobs/8824887-jefe-a-de-sector)  
   Único Hotels · Madrid · Supervisor · Other · **NEW**
 
-## To review (13)
+## To review (14)
 
 - [Event Planner - Novotel Barcelona City](https://careers.accor.com/global/en/job/event-planner-novotel-barcelona-city-in-novotel-barcelona-city-barcelona-spain-jid-41765)  
   Accor (Sofitel, SLS, Hoxton, Novotel...) · Barcelona · To review · Events and banqueting · **NEW**
@@ -140,6 +140,8 @@ Tap a title to open the page where you apply. Stars and Michelin: not confirmed 
   Big Mamma · Madrid · To review · F&B and restaurants · **NEW**
 - [Gestor Eventos hotel (media jornada)](https://cataloniahotels.teamtailor.com/jobs/8116019-gestor-eventos-hotel-media-jornada)  
   Catalonia Hotels & Resorts · Barcelona · To review · Events and banqueting · **NEW**
+- [Gestor/a de Apartamentos Corporativos Madrid](https://join.com/companies/caterina/17032938-gestor-a-de-apartamentos-corporativos-madrid)  
+  Caterina · Madrid · To review · F&B and restaurants · **NEW**
 - [Coordinador/a de Eventos - Leonardo Royal Hotel Madrid Valdebebas](https://leonardo-hotels.viterbit.site/coordinador-a-de-eventos-leonardo-royal-hotel-madrid-valdebebas-HJVEWT9i8HFW/)  
   Leonardo Hotels · Madrid · To review · Events and banqueting · **NEW**
 - [Breakfast Operations Assistant 18 horas/semana](https://alliron.teamtailor.com/jobs/8551102-breakfast-operations-assistant-18-horas-semana)  
@@ -164,6 +166,8 @@ Tap a title to open the page where you apply. Stars and Michelin: not confirmed 
 ## Failed today (their jobs are not closed)
 
 - Barceló Hotel Group: barcelo.wd3.myworkdayjobs.com refused the bot (429)
+- Grupo El Paraguas (Amazónico, Ten Con Ten): the site would not show its rules for bots today (answer 429)
+- Meininger Hotels: meiningerhotels.wd103.myworkdayjobs.com refused the bot (429)
 
 ## Check yourself
 

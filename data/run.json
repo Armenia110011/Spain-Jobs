@@ -1,12 +1,26 @@
 {
- "finished": "2027-01-01 18:16",
+ "finished": "2027-01-01 18:23",
  "started_by": "push",
- "connected": 51,
+ "connected": 59,
  "failed": [
   {
    "name": "Barceló Hotel Group",
    "source": "sitemap:barcelo.wd3.myworkdayjobs.com",
    "error": "barcelo.wd3.myworkdayjobs.com refused the bot (429)",
+   "blocked": true,
+   "tried": "2027-01-01"
+  },
+  {
+   "name": "Grupo El Paraguas (Amazónico, Ten Con Ten)",
+   "source": "sitemap:elparaguas.wd103.myworkdayjobs.com",
+   "error": "the site would not show its rules for bots today (answer 429)",
+   "blocked": true,
+   "tried": "2027-01-01"
+  },
+  {
+   "name": "Meininger Hotels",
+   "source": "sitemap:meiningerhotels.wd103.myworkdayjobs.com",
+   "error": "meiningerhotels.wd103.myworkdayjobs.com refused the bot (429)",
    "blocked": true,
    "tried": "2027-01-01"
   }
@@ -143,17 +157,22 @@
   "factorial:gruponomo",
   "factorial:gruporestalia",
   "factorial:gruprv",
+  "factorial:hotelopera",
   "factorial:leroomservice",
+  "factorial:letsgo-company",
   "factorial:roc-hotels",
   "factorial:seaside-collection",
   "factorial:superchulo-hosteleria-s-l",
   "factorial:teresacarlesflaxandkale",
   "greenhouse:sohohouseco",
   "greenhouse:thesocialhub",
+  "join:caterina",
   "join:myspacebarcelona",
+  "links:diverxo",
   "links:evenia",
   "links:sagardi",
   "links:sirhotels",
+  "links:streetxo",
   "links:tragaluz",
   "links:yurbban",
   "personio:urban-input-group-sl",
@@ -167,6 +186,7 @@
   "sitemap:jobs.clubmetropolitan.com",
   "sitemap:jobs.grupohotusa.com",
   "teamtailor:alliron",
+  "teamtailor:careers.bobw.co",
   "teamtailor:careers.unicohotels.com",
   "teamtailor:cataloniahotels",
   "teamtailor:empleo.fiveguys.es",
@@ -174,6 +194,7 @@
   "teamtailor:hesperiaworld",
   "teamtailor:jobs.bigmammagroup.com",
   "teamtailor:nomade",
+  "teamtailor:recrutement.evokcollection.com",
   "teamtailor:wingspain",
   "viterbit:eatout",
   "viterbit:goiko",
@@ -184,6 +205,7 @@
   "viterbit:sercotel",
   "viterbit:tierra-burritos",
   "viterbit:unete-al-equipo.lateral.com",
+  "viterbit:unete-al-equipo.tabernadelvolapie.com",
   "workable:omicron-hotels"
  ],
  "read": {
@@ -237,17 +259,25 @@
   "viterbit:unete-al-equipo.lateral.com": 8,
   "viterbit:jobs.artiemhotels.com": 2,
   "links:sirhotels": 3,
-  "links:evenia": 3
+  "links:evenia": 3,
+  "teamtailor:recrutement.evokcollection.com": 37,
+  "teamtailor:careers.bobw.co": 5,
+  "viterbit:unete-al-equipo.tabernadelvolapie.com": 0,
+  "links:diverxo": 0,
+  "links:streetxo": 0,
+  "factorial:hotelopera": 0,
+  "factorial:letsgo-company": 0,
+  "join:caterina": 2
  },
- "open": 71,
- "new": 71,
+ "open": 72,
+ "new": 72,
  "closed_today": 0,
  "groups": {
   "Best match": 13,
   "F&B management": 14,
   "Front office and operations": 7,
   "Supervisor jobs": 24,
-  "To review": 13
+  "To review": 14
  },
  "adzuna_hour": null,
  "adzuna_full": null

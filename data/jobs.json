@@ -926,6 +926,31 @@
   "status": "New"
  },
  {
+  "title": "Gestor/a de Apartamentos Corporativos Madrid",
+  "company": "Caterina",
+  "group_name": "Caterina",
+  "city": "Madrid",
+  "level": "To review",
+  "department": "F&B and restaurants",
+  "employer_type": "Restaurant",
+  "stars": "not confirmed",
+  "michelin": "not confirmed",
+  "luxury": false,
+  "group": 4,
+  "posted": "2026-05-08T05:54:18.309Z",
+  "place": "Caterina Property Management",
+  "url": "https://join.com/companies/caterina/17032938-gestor-a-de-apartamentos-corporativos-madrid",
+  "sources": [
+   "join:caterina"
+  ],
+  "links": [
+   "https://join.com/companies/caterina/17032938-gestor-a-de-apartamentos-corporativos-madrid"
+  ],
+  "first_seen": "2027-01-01",
+  "last_seen": "2027-01-01",
+  "status": "New"
+ },
+ {
   "title": "Coordinador/a de Eventos - Leonardo Royal Hotel Madrid Valdebebas",
   "company": "Leonardo Hotels",
   "group_name": "Leonardo Hotels",
