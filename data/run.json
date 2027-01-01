@@ -1,7 +1,7 @@
 {
- "finished": "2027-01-01 19:13",
+ "finished": "2027-01-01 19:17",
  "started_by": "push",
- "connected": 72,
+ "connected": 73,
  "failed": [],
  "check_yourself": [
   {
@@ -147,6 +147,12 @@
    "type": "Restaurant group",
    "check_yourself": "https://www.lamuccacompany.com/trabaja-con-nosotros/",
    "why": "its jobs have no separate pages to link to"
+  },
+  {
+   "name": "Sodexo",
+   "type": "Catering and events",
+   "check_yourself": "https://sodexo.epreselec.com",
+   "why": "the page is protected by a CAPTCHA"
   }
  ],
  "known": [
@@ -172,6 +178,7 @@
   "greenhouse:thesocialhub",
   "join:caterina",
   "join:myspacebarcelona",
+  "links:companium",
   "links:confuego",
   "links:diverxo",
   "links:evenia",
@@ -495,14 +502,18 @@
   "viterbit:casinogranmadrid",
   "viterbit:company",
   "viterbit:eatout",
+  "viterbit:empleabilidad-ett",
   "viterbit:foodbox",
   "viterbit:goiko",
+  "viterbit:grupo-360-recursos-humanos-ett",
   "viterbit:grupobarbillon",
+  "viterbit:grupoconstant",
   "viterbit:gruposibuya",
   "viterbit:jobs.artiemhotels.com",
   "viterbit:lamartinuca",
   "viterbit:leonardo-hotels",
   "viterbit:lifegourmetcatering",
+  "viterbit:montaner",
   "viterbit:pierre-vacances",
   "viterbit:sercotel",
   "viterbit:sodexo",
@@ -602,20 +613,25 @@
   "viterbit:lifegourmetcatering": 3,
   "viterbit:lamartinuca": 6,
   "viterbit:casinogranmadrid": 3,
+  "viterbit:grupoconstant": 111,
+  "viterbit:montaner": 4,
   "viterbit:pierre-vacances": 7,
+  "viterbit:empleabilidad-ett": 23,
+  "viterbit:grupo-360-recursos-humanos-ett": 10,
   "viterbit:vinccihoteles": 0,
   "factorial:sofitel": 0,
-  "factorial:museodeljamon": 0
+  "factorial:museodeljamon": 0,
+  "links:companium": 28
  },
- "open": 131,
- "new": 131,
+ "open": 86,
+ "new": 86,
  "closed_today": 0,
  "groups": {
   "Best match": 13,
-  "F&B management": 28,
-  "Front office and operations": 10,
+  "F&B management": 25,
+  "Front office and operations": 8,
   "Supervisor jobs": 24,
-  "To review": 56
+  "To review": 16
  },
  "adzuna_hour": null,
  "adzuna_full": null

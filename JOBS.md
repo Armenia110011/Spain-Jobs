@@ -1,6 +1,6 @@
 # Hospitality management jobs: Madrid and Barcelona
 
-Last run: 2027-01-01 19:13 (Madrid time). **131 open jobs**, 131 new today. Employers connected: 72. Failed today: 3. Check yourself: 24.
+Last run: 2027-01-01 19:17 (Madrid time). **86 open jobs**, 86 new today. Employers connected: 73. Failed today: 0. Check yourself: 25.
 
 Tap a title to open the page where you apply. Stars and Michelin: not confirmed unless shown.
 
@@ -33,22 +33,16 @@ Tap a title to open the page where you apply. Stars and Michelin: not confirmed 
 - [Assistant Front Office Manager - Barcelona](https://www.careers-page.com/yurbbanhospitalitygroup/job/5W78X4W3)  
   Yurbban Hospitality · Barcelona · Assistant manager · Front office and guest relations · **NEW**
 
-## F&B management (28)
+## F&B management (25)
 
 - [Jefe/a de Bares](https://cataloniahotels.teamtailor.com/jobs/8948118-jefe-a-de-bares)  
   Catalonia Hotels & Resorts · Barcelona · Head of department · Bars · **NEW**
 - [Maitre](https://cataloniahotels.teamtailor.com/jobs/8573188-maitre)  
   Catalonia Hotels & Resorts · Madrid + Barcelona · Head of department · F&B and restaurants · **NEW**
-- [MAITRE](https://empleabilidad-ett.viterbit.site/maitre-5aORwdMBgk8M/)  
-  Empleabilidad ETT · Madrid · Head of department · F&B and restaurants · **NEW**
 - [Director/a de Local](https://www.restaurantegreens.com/trabaja-con-nosotros/)  
   Green's · Barcelona · Director · F&B and restaurants · **NEW**
 - [Maître / Responsable de Sala – Restaurante de Alta Gastronomía (Madrid)](https://www.empleo.montaner.com/maitre-responsable-de-sala-restaurante-de-alta-gastronomia-madrid-Ozje1ZvW628C/)  
   Grup Montaner · Madrid · Head of department · F&B and restaurants · **NEW**
-- [Project & Event Manager Senior - Sector públic](https://www.empleo.montaner.com/project-event-manager-senior-sector-public-zi09j3_oBgQH/)  
-  Grup Montaner · Barcelona · Manager · Events and banqueting · **NEW**
-- [Responsable de F&B Todo Incluido](https://www.empleo.montaner.com/responsable-de-f-b-todo-incluido-FMA4DFqAOF40/)  
-  Grup Montaner · Barcelona · Manager · F&B and restaurants · **NEW**
 - [Jefe de sala / encargados](https://empleo.confuego.es/ofertas-trabajo/jefe-de-sala-encargados-oven/)  
   Grupo ConFuego (Ôven, Pizzart, SteakBurger) · Madrid · Head of department · F&B and restaurants · **NEW**
 - [Maitre de restaurante](https://ofertas.gruposagardi.com/jobs/maitre-de-restaurante)  
@@ -92,7 +86,7 @@ Tap a title to open the page where you apply. Stars and Michelin: not confirmed 
 - [Gerente/a de restaurante - Tierra Burrito](https://tierra-burritos.viterbit.site/gerente-a-de-restaurante-tierra-burrito-12XYptWbdI0V/)  
   Tierra Burrito · Madrid · Manager · F&B and restaurants · **NEW**
 
-## Front office and operations (10)
+## Front office and operations (8)
 
 - [Jefe de Recepción](https://careers.accor.com/global/en/job/jefe-de-recepcion-in-ibis-barcelona-santa-coloma-santa-coloma-de-gramen-jid-121169)  
   Accor (Sofitel, SLS, Hoxton, Novotel...) · Barcelona · Head of department · Front office and guest relations · **NEW**
@@ -100,10 +94,6 @@ Tap a title to open the page where you apply. Stars and Michelin: not confirmed 
   Almanac · Barcelona · General manager · Operations and general management · **NEW**
 - [Jefe/a de Recepción - Eurostars Grand Marina 5\*](https://jobs.grupohotusa.com/job/Barcelona-Jefea-de-Recepci%C3%B3n-Eurostars-Grand-Marina-5-Apro-Barcelona/1371947957/)  
   Eurostars / Grupo Hotusa · Barcelona · Head of department · Front office and guest relations · **NEW**
-- [Encargado/a de Producción](https://www.empleo.montaner.com/encargado-a-de-produccion-QjLagdmOnwUT/)  
-  Grup Montaner · Barcelona · Manager · Operations and general management · **NEW**
-- [Encargado/a de Producción · Sector cárnico](https://www.empleo.montaner.com/encargado-a-de-produccion-sector-carnico-4YiaPU6jMWRu/)  
-  Grup Montaner · Barcelona · Manager · Operations and general management · **NEW**
 - [Guest Relations Manager - Hyatt Regency Barcelona Tower](https://hesperiaworld.teamtailor.com/jobs/8954843-guest-relations-manager-hyatt-regency-barcelona-tower)  
   Hesperia World · Barcelona · Manager · Front office and guest relations · **NEW**
 - [Room Division Manager - Leonardo Royal Hotel Madrid Valdebebas](https://leonardo-hotels.viterbit.site/room-division-manager-leonardo-royal-hotel-madrid-valdebebas-ZUCnW3cisEIL/)  
@@ -166,7 +156,7 @@ Tap a title to open the page where you apply. Stars and Michelin: not confirmed 
 - [Jefe/a de Sector](https://careers.unicohotels.com/jobs/8824887-jefe-a-de-sector)  
   Único Hotels · Madrid · Supervisor · Other · **NEW**
 
-## To review (56)
+## To review (16)
 
 - [Event Planner - Novotel Barcelona City](https://careers.accor.com/global/en/job/event-planner-novotel-barcelona-city-in-novotel-barcelona-city-barcelona-spain-jid-41765)  
   Accor (Sofitel, SLS, Hoxton, Novotel...) · Barcelona · To review · Events and banqueting · **NEW**
@@ -188,84 +178,8 @@ Tap a title to open the page where you apply. Stars and Michelin: not confirmed 
   Casino Gran Madrid · Madrid · To review · Other · **NEW**
 - [Gestor/a de Apartamentos Corporativos Madrid](https://join.com/companies/caterina/17032938-gestor-a-de-apartamentos-corporativos-madrid)  
   Caterina · Madrid · To review · Other · **NEW**
-- [CONDUCTOR / ASISTENTE DE VIA](https://empleabilidad-ett.viterbit.site/conductor-asistente-de-via-xOcYHDP21SHK/)  
-  Empleabilidad ETT · Madrid · To review · Other · **NEW**
-- [OFICIALES DE 1RA - ESPECIALIDAD FONTANERO](https://empleabilidad-ett.viterbit.site/oficiales-de-1ra-especialidad-fontanero-LnMn2TxgQFxo/)  
-  Empleabilidad ETT · Madrid · To review · Other · **NEW**
-- [PEON DE LA CONSTRUCCIÓN](https://empleabilidad-ett.viterbit.site/peon-de-la-construccion-DUSukcwLcrkQ/)  
-  Empleabilidad ETT · Madrid · To review · Other · **NEW**
-- [Sumiller - Barrio Salamanca, Madrid.](https://empleabilidad-ett.viterbit.site/sumiller-barrio-salamanca-madrid-bvcMdBw7iPbC/)  
-  Empleabilidad ETT · Madrid · To review · Other · **NEW**
 - [Coordinador/a de Grupos - Eurostars Grand Marina 5\*](https://jobs.grupohotusa.com/job/Barcelona-Coordinadora-de-Grupos-Eurostars-Grand-Marina-5-Barc-Barcelona/1375862757/)  
   Eurostars / Grupo Hotusa · Barcelona · To review · Other · **NEW**
-- [CONDUCTOR /A PARA SECTOR DE MENSAJERIA](https://www.empleo.montaner.com/conductor-a-para-sector-de-mensajeria-8KnLIGnsC9VE/)  
-  Grup Montaner · Barcelona · To review · Other · **NEW**
-- [COORDINADOR/A DE EXPEDICIONES Y OPERACIONES LOGÍSTICAS](https://www.empleo.montaner.com/coordinador-a-de-expediciones-y-operaciones-logisticas-L3fJEXmAdexy/)  
-  Grup Montaner · Barcelona · To review · Operations and general management · **NEW**
-- [Cajero/a - reponedor/a](https://www.empleo.montaner.com/cajero-a-reponedor-a-JNw8qAS6KRfi/)  
-  Grup Montaner · Barcelona · To review · Other · **NEW**
-- [Carretillero/a de Fin de Semana en San Fernando de Henares](https://www.empleo.montaner.com/carretillero-a-de-fin-de-semana-en-san-fernando-de-henares-DmseX2PEHKXk/)  
-  Grup Montaner · Madrid · To review · Other · **NEW**
-- [Comptable (Substitució Maternitat)](https://www.empleo.montaner.com/comptable-substitucio-maternitat-sGZ6VaRylDVw/)  
-  Grup Montaner · Barcelona · To review · Other · **NEW**
-- [Coordinador/a de Producción y Montajes](https://www.empleo.montaner.com/coordinador-a-de-produccion-y-montajes-0ZHJlesXkJN7/)  
-  Grup Montaner · Madrid · To review · Other · **NEW**
-- [Coordinador/a de Servicios](https://www.empleo.montaner.com/coordinador-a-de-servicios-E5eNYpMjmsW1/)  
-  Grup Montaner · Barcelona · To review · Other · **NEW**
-- [Coordinador/a de personal](https://www.empleo.montaner.com/coordinador-a-de-personal-wKZDFi6fjmr4/)  
-  Grup Montaner · Barcelona · To review · Other · **NEW**
-- [Coordinador/a de personal – Sector industrial](https://www.empleo.montaner.com/coordinador-a-de-personal-sector-industrial-QD0ZlJtiMyLp/)  
-  Grup Montaner · Barcelona · To review · Other · **NEW**
-- [DELINEANT DE LA CONSTRUCCIÓ SECTOR METALL](https://www.empleo.montaner.com/delineant-de-la-construccio-sector-metall-6BLTvqqqHBUz/)  
-  Grup Montaner · Barcelona · To review · Other · **NEW**
-- [Diseñador/a Retail y Espacios Efímeros \| SketchUp + Adobe](https://www.empleo.montaner.com/disenador-a-retail-y-espacios-efimeros-sketchup-adobe-L2KiZpTv68Nh/)  
-  Grup Montaner · Madrid · To review · Other · **NEW**
-- [Fileteado y corte de pescado](https://www.empleo.montaner.com/fileteado-y-corte-de-pescado-gy5LJHzUqEk7/)  
-  Grup Montaner · Barcelona · To review · Other · **NEW**
-- [MANIPULADOR/A PARA EMPRESA CARNICA](https://www.empleo.montaner.com/manipulador-a-para-empresa-carnica-weapvHq01Hri/)  
-  Grup Montaner · Barcelona · To review · Other · **NEW**
-- [Manipulador/a de cableado y montaje](https://www.empleo.montaner.com/manipulador-a-de-cableado-y-montaje-YtS5VaTPP5ZH/)  
-  Grup Montaner · Barcelona · To review · Other · **NEW**
-- [Manipulador/a para Empresa Cárnica de Pollos!](https://www.empleo.montaner.com/manipulador-a-para-empresa-carnica-de-pollos-puLn9bcK0VRp/)  
-  Grup Montaner · Barcelona · To review · Other · **NEW**
-- [OPERARIO DE ACONDICIONAMIENTO](https://www.empleo.montaner.com/operario-de-acondicionamiento-lGAv4NCC1obe/)  
-  Grup Montaner · Barcelona · To review · Other · **NEW**
-- [OPERARIO DE PRODUCCION (SECTOR CARNICO-RETAIL)](https://www.empleo.montaner.com/operario-de-produccion-sector-carnico-retail-T9gpvk6uqV4I/)  
-  Grup Montaner · Madrid · To review · Other · **NEW**
-- [OPERARIO DE PRODUCCION PARA CAMPAÑAS (SECTOR CARNICO-RETAIL)](https://www.empleo.montaner.com/operario-de-produccion-para-campanas-sector-carnico-retail-xXo57GuLPteL/)  
-  Grup Montaner · Madrid · To review · Other · **NEW**
-- [OPERARIO VINILADOR/A PARA DISPONIBILIDAD INMEDIATA](https://www.empleo.montaner.com/operario-vinilador-a-para-disponibilidad-inmediata-kXnr1eyRTBku/)  
-  Grup Montaner · Madrid · To review · Other · **NEW**
-- [OPERARIO/A AJUSTADOR/A DE MÁQUINA INDUSTRIAL](https://www.empleo.montaner.com/operario-a-ajustador-a-de-maquina-industrial-BajpmsKXiXz3/)  
-  Grup Montaner · Barcelona · To review · Other · **NEW**
-- [OPERARIO/A DE PLEGADORA – SECTOR METAL (SEVA)](https://www.empleo.montaner.com/operario-a-de-plegadora-sector-metal-seva-ewlGjumbRzZi/)  
-  Grup Montaner · Barcelona · To review · Other · **NEW**
-- [OPERARIO/A DE PRODUCCION-SECTOR ALIMENTACION](https://www.empleo.montaner.com/operario-a-de-produccion-sector-alimentacion-byvKSvuwSNiZ/)  
-  Grup Montaner · Madrid · To review · Other · **NEW**
-- [OPERARIO/A DE PRODUCCIÓN – INDUSTRIA (VIC Y TORELLÓ)](https://www.empleo.montaner.com/operario-a-de-produccion-industria-vic-y-torello-Ydxidxdv1l4D/)  
-  Grup Montaner · Barcelona · To review · Other · **NEW**
-- [OPERARIO/A DE TALLER Y MONTAJES-INCORPORACION INMEDIATA](https://www.empleo.montaner.com/operario-a-de-taller-y-montajes-incorporacion-inmediata-2fbIappRTqXc/)  
-  Grup Montaner · Madrid · To review · Other · **NEW**
-- [OPERARIS/ES DE PRODUCCIÓ I MOSSO/A DE MAGATZEM](https://www.empleo.montaner.com/operaris-es-de-produccio-i-mosso-a-de-magatzem-Lbc0TxR3isTP/)  
-  Grup Montaner · Barcelona · To review · Other · **NEW**
-- [Operario/a automoción](https://www.empleo.montaner.com/operario-a-automocion-AV_fJxQhVddo/)  
-  Grup Montaner · Barcelona · To review · Other · **NEW**
-- [Operario/a con discapacidad para empresa cárnica en Barcelona](https://www.empleo.montaner.com/operario-a-con-discapacidad-para-empresa-carnica-en-barcelona-ofyuxSWInFvi/)  
-  Grup Montaner · Barcelona · To review · Other · **NEW**
-- [Operario/a de plegado](https://www.empleo.montaner.com/operario-a-de-plegado-y2P5nGG-hE74/)  
-  Grup Montaner · Barcelona · To review · Other · **NEW**
-- [Operario/a textil preparación de pedidos con PDA](https://www.empleo.montaner.com/operario-a-textil-preparacion-de-pedidos-con-pda-Wh3V_iBMS4zE/)  
-  Grup Montaner · Barcelona · To review · Other · **NEW**
-- [Pescadero/a](https://www.empleo.montaner.com/pescadero-a-0JA0Rq_g0-7o/)  
-  Grup Montaner · Barcelona · To review · Other · **NEW**
-- [Product Design Lead - Líder de Diseño Industrial](https://www.empleo.montaner.com/product-design-lead-lider-de-diseno-industrial-3cbdUwW8fTib/)  
-  Grup Montaner · Madrid · To review · Other · **NEW**
-- [Responsable de Oficina Técnica - Sector construcción](https://www.empleo.montaner.com/responsable-de-oficina-tecnica-sector-construccion-6cHogZ_04pL5/)  
-  Grup Montaner · Barcelona · Manager · Other · **NEW**
-- [Conductor/a de autobús](https://company.viterbit.site/conductor-a-de-autobus-HMZZ40ar1HI5/)  
-  Landy Company · Madrid · To review · Other · **NEW**
-- [Vendedor de tienda](https://company.viterbit.site/vendedor-de-tienda-yIXLzzreIrhr/)  
-  Landy Company · Madrid · To review · Other · **NEW**
 - [Guest Experience Expert - Renaissance Barcelona](https://careers.marriott.com/guest-experience-expert-renaissance-barcelona/job/P1-8047623-0)  
   Marriott (W, EDITION, Hotel Arts, Palace, AC...) · Barcelona · To review · Front office and guest relations · **NEW**
 - [W Insider Coordinator (Guest relations) - W Barcelona](https://careers.marriott.com/w-insider-coordinator-guest-relations-w-barcelona/job/P1-7955083-0)  
@@ -274,18 +188,9 @@ Tap a title to open the page where you apply. Stars and Michelin: not confirmed 
   Meliá (Gran Meliá, ME, Meliá, INNSiDE) · Barcelona · To review · Front office and guest relations · **NEW**
 - [Customer Experience Area Madrid](https://careers.melia.com/job/Madrid-Customer-Experience-Area-Madrid/1422180033/)  
   Meliá (Gran Meliá, ME, Meliá, INNSiDE) · Madrid · To review · Other · **NEW**
-- [(Sample) SEO Specialist](https://sodexo.viterbit.site/sample-seo-specialist-U7ebmOXW1TVz/)  
-  Sodexo · Madrid · To review · Other · **NEW**
-- [(Sample) Senior PHP Developer](https://sodexo.viterbit.site/sample-senior-php-developer-zKF6ChrK81TI/)  
-  Sodexo · Madrid · To review · Other · **NEW**
 - [Junior Development Manager Support (Hospitality / Hotels)](https://urban-input-group-sl.jobs.personio.com/job/2707797)  
   Urban Input Group · Barcelona · To review · Other · **NEW**
 
-## Failed today (their jobs are not closed)
-
-- Grupo Constant: ValueError: 2101 job pages, more than the safety limit
-- Grupo 360 ETT: ValueError: 235 job pages, more than the safety limit
-- Cømpanium Hospitality (headhunter): ValueError: 25 of 28 job pages could not be understood
 
 ## Check yourself
 
@@ -313,3 +218,4 @@ Tap a title to open the page where you apply. Stars and Michelin: not confirmed 
 - [Meininger Hotels](https://www.meininger-hotels.com/en/career/): its job system refuses the bot
 - [Ohla Hotels](https://www.ohlaboutiquehotels.com/es/trabaja-con-nosotros/): the jobs load inside the page, where the bot cannot see them
 - [Lamucca Company (La Pescadería)](https://www.lamuccacompany.com/trabaja-con-nosotros/): its jobs have no separate pages to link to
+- [Sodexo](https://sodexo.epreselec.com): the page is protected by a CAPTCHA
