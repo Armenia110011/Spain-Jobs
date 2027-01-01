@@ -1,0 +1,37 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>Hospitality jobs</title>
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#f7f6f3,#141513);--card:light-dark(#fff,#20221f);--ink:light-dark(#1d211e,#eceee9);--soft:light-dark(#5d655f,#a3aba4);--line:light-dark(#e2e1db,#343832);--go:light-dark(#17513c,#8fd0b1);--goink:light-dark(#fff,#10231a);--tint:light-dark(#e5efe9,#22352b)}
+*{box-sizing:border-box}body{font:16px/1.45 system-ui,sans-serif;margin:0;background:var(--bg);color:var(--ink)}main{max-width:640px;margin:auto;padding:20px 16px 110px}
+h1{font-size:26px;line-height:1.2;margin:0 0 4px}h2{font-size:19px;margin:30px 0 10px}h3{font-size:16px;margin:18px 0 6px}p{margin:0 0 14px;color:var(--soft)}
+button,input,select{font:inherit;color:inherit}button{cursor:pointer}:focus-visible{outline:2px solid var(--go);outline-offset:2px}
+.seg{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:16px 0 12px}.seg button{min-height:48px;border:1px solid var(--line);border-radius:12px;background:var(--card);font-weight:600}.seg button[aria-pressed=true],nav button[aria-pressed=true]{background:var(--go);color:var(--goink);border-color:var(--go)}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:8px}.row>*{min-height:46px;min-width:0;width:100%;border:1px solid var(--line);border-radius:12px;background:var(--card);padding:0 12px}
+details{background:var(--card);border:1px solid var(--line);border-radius:14px;margin:0 0 10px;overflow:hidden}summary{display:flex;align-items:center;gap:10px;padding:14px 16px;cursor:pointer;list-style:none;font-weight:600}summary::-webkit-details-marker{display:none}summary span:first-child{flex:1;min-width:0;overflow-wrap:anywhere}
+.n{font-weight:500;color:var(--soft);white-space:nowrap}summary:after{content:"+";color:var(--soft);font-size:20px;line-height:1}details[open] summary:after{content:"–"}
+a.j{display:block;padding:13px 16px;border-top:1px solid var(--line);color:inherit;text-decoration:none;overflow-wrap:anywhere}a.j b{display:block;font-weight:600}a.j small{color:var(--soft);font-size:14px}.card{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden}.card a.j:first-child{border-top:0}
+.best{display:inline-block;background:var(--tint);color:var(--go);font-size:13px;font-weight:600;border-radius:6px;padding:1px 7px;margin-top:4px}
+ul{margin:0;padding:4px 16px 14px 34px}li{margin:3px 0}nav{position:fixed;inset:auto 0 0;background:var(--bg);border-top:1px solid var(--line);padding:10px 16px calc(10px + env(safe-area-inset-bottom))}nav div{max-width:608px;margin:auto;display:grid;grid-template-columns:1fr 1fr;gap:8px}nav button{min-height:48px;border:1px solid var(--line);border-radius:12px;background:var(--card);font-weight:600}
+</style></head><body><main>
+<h1 id="h"></h1><p id="sub"></p>
+<div class="seg" id="city" role="group" aria-label="City"></div><div id="tools" class="row"><select id="kind" aria-label="Type of job"></select><input id="q" type="search" placeholder="Search" aria-label="Search jobs or companies"></div>
+<div id="out"></div></main>
+<nav><div><button id="t1">Jobs</button><button id="t2">Missing companies</button></div></nav>
+<script>
+const D=__DATA__,$=i=>document.getElementById(i),E=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+let S={city:"Madrid",tab:1};try{S.city=localStorage.city||S.city}catch(e){}
+const CITIES=["Madrid","Barcelona","Both"],plural=(n,w)=>n+" "+(n==1?w:w=="company"?"companies":w+"s");
+$("city").innerHTML=CITIES.map(c=>`<button data-c="${c}">${c}</button>`).join("");
+$("kind").innerHTML='<option value="0">All management</option>'+Object.entries(D.groups).map(([k,v])=>`<option value="${k}">${E(v)}</option>`).join("");
+const inCity=c=>S.city=="Both"||c.includes(S.city);
+const line=(j,co)=>`<a class="j" href="${E(j.url)}" target="_blank" rel="noopener"><b>${E(j.title)}</b><small>${co?E(j.company)+" · ":""}${S.city=="Both"||j.city.includes("+")?E(j.city)+" · ":""}${j.group==4?"Level unclear":E(j.level)} · ${E(j.department)}${j.url.includes("adzuna")?" · Jobs by Adzuna":""}</small>${j.group==1?'<br><span class="best">Best match</span>':""}</a>`;
+function jobs(){const q=$("q").value.trim().toLowerCase(),k=+$("kind").value;
+ const js=D.jobs.filter(j=>inCity(j.city)&&(k?j.group==k:j.group<4)&&(!q||(j.title+" "+j.company+" "+j.department).toLowerCase().includes(q))),by={};
+ js.forEach(j=>(by[j.company]??=[]).push(j));const cs=Object.keys(by).sort((a,b)=>by[b].length-by[a].length||a.localeCompare(b)),best=js.filter(j=>j.group==1),rev=D.jobs.filter(j=>inCity(j.city)&&j.group==4).length;
+ $("h").textContent=S.city=="Both"?"Madrid and Barcelona":"Jobs in "+S.city;$("sub").textContent=`${plural(js.length,"job")} at ${plural(cs.length,"company")}. Checked ${D.finished}.`;
+ $("out").innerHTML=(best.length&&!k&&!q?`<h2>Best for you</h2><div class="card">${best.map(j=>line(j,1)).join("")}</div>`:"")+(cs.length?"<h2>By company</h2>":"<h2>No jobs here today</h2><p>Try another city or type of job.</p>")+cs.map(c=>`<details${q||k?" open":""}><summary><span>${E(c)}</span><span class="n">${plural(by[c].length,"job")}</span></summary>${by[c].map(j=>line(j)).join("")}</details>`).join("")+(!k&&!q&&rev?`<p style="margin-top:18px">${plural(rev,"more job")} with an unclear level. Choose “To review” above to see them.</p>`:"")}
+function missing(){const cities=S.city=="Both"?["Madrid","Barcelona"]:[S.city];let n=new Set;cities.forEach(c=>Object.values(D.missing[c]).flat().forEach(x=>n.add(x)));
+ $("h").textContent="Not connected yet";$("sub").textContent=`${n.size} known employers in ${cities.join(" and ")} whose jobs are not in the list.`;
+ $("out").innerHTML=cities.map(c=>`<h2>${c}</h2>`+Object.entries(D.missing[c]).map(([g,x])=>`<details><summary><span>${E(g)}</span><span class="n">${x.length}</span></summary><ul>${x.map(y=>`<li>${E(y)}</li>`).join("")}</ul></details>`).join("")).join("")+`<h2>Check yourself</h2><p>These sites keep the bot out or can't be read yet. Tap to open their jobs page.</p><div class="card">${D.check.map(e=>`<a class="j" href="${E(e.url)}" target="_blank" rel="noopener"><b>${E(e.name)}</b><small>${E(e.why)}</small></a>`).join("")}</div>`}
+function draw(){document.querySelectorAll("#city button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.c==S.city));$("t1").setAttribute("aria-pressed",S.tab==1);$("t2").setAttribute("aria-pressed",S.tab==2);$("tools").hidden=S.tab==2;$("tools").style.display=S.tab==2?"none":"";S.tab==1?jobs():missing()}
+$("city").onclick=e=>{const c=e.target.dataset.c;if(c){S.city=c;try{localStorage.city=c}catch(e){}draw()}};$("kind").onchange=$("q").oninput=draw;$("t1").onclick=()=>{S.tab=1;draw();scrollTo(0,0)};$("t2").onclick=()=>{S.tab=2;draw();scrollTo(0,0)};draw();
+</script></body></html>

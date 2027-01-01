@@ -13,7 +13,7 @@ GROUPS = {1: "Best match", 2: "Other F&B management", 3: "All other departments"
 
 def read(e, cfg):
     try:
-        return e, sources.READERS[e["read"]](e["id"], cfg), None, False
+        return e, sources.READERS[e["read"]](e["id"], {**cfg, "employer": e}), None, False
     except Blocked as x:
         return e, [], str(x), True
     except sources.net.requests.RequestException as x:
@@ -104,21 +104,13 @@ def listing(jobs, run):
     return "\n".join(out) + "\n"
 
 
-def page(jobs, run):
-    """A plain list for the phone, until the full app replaces it."""
-    from html import escape as h
-    live = sorted((j for j in jobs if j["status"] != "Closed"), key=order)
-    out = [f"""<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
-<title>Hospitality jobs</title><style>:root{{color-scheme:light dark}}body{{font:16px/1.45 system-ui,sans-serif;max-width:640px;margin:0 auto;padding:20px 16px 60px;background:light-dark(#faf8f5,#171614);color:light-dark(#22201d,#ece8e1)}}
-h1{{font-size:24px;margin:0 0 4px}}h2{{font-size:18px;margin:32px 0 10px}}p,small{{color:light-dark(#6a645c,#a59e94)}}a.j{{display:block;padding:14px 16px;margin:0 0 10px;border-radius:12px;background:light-dark(#fff,#23211e);text-decoration:none;color:inherit;overflow-wrap:anywhere}}a.j b{{display:block}}</style>
-<h1>Madrid and Barcelona</h1><p>{len(live)} open jobs from {run['connected']} employers. Checked {run['finished']}. Tap a job to open its official page.</p>"""]
-    for g, name in GROUPS.items():
-        js = [j for j in live if j["group"] == g]
-        out.append(f"<h2>{name} ({len(js)})</h2>")
-        for j in js:
-            extra = " · Jobs by Adzuna" if "adzuna" in j["url"] else ""
-            out.append(f"<a class=j href=\"{h(j['url'])}\" target=_blank rel=noopener><b>{h(j['title'])}</b><small>{h(j['company'])} · {h(j['city'])}<br>{h(j['level'])} · {h(j['department'])}{extra}</small></a>")
-    return "\n".join(out) + "</html>\n"
+def page(jobs, run, market):
+    """The phone page. Everything it needs is inside one file."""
+    keep = ("title", "company", "city", "level", "department", "group", "url", "status", "first_seen")
+    data = dict(jobs=[{k: j[k] for k in keep} for j in sorted(jobs, key=order) if j["status"] != "Closed"], finished=run["finished"],
+                check=[dict(name=e["name"], url=e["check_yourself"], why=e["why"]) for e in run["check_yourself"]]
+                + [dict(name=f["name"], url="https://" + f["source"].split(":", 1)[1], why="could not be read today: " + f["error"]) for f in run["failed"] if f["blocked"]], missing=market, groups=GROUPS)
+    return open("bot/page.html").read().replace("__DATA__", json.dumps(data, ensure_ascii=False).replace("<", "\\u003c"))
 
 
 def main():
@@ -150,7 +142,7 @@ def main():
     with open("data/history.csv", "a") as f:
         f.write(f"{run['finished']},{run['started_by']},{run['connected']},{len(failed)},{run['open']},{run['new']},{run['closed_today']}\n")
     os.makedirs("docs", exist_ok=True)
-    open("docs/index.html", "w").write(page(jobs, run))
+    open("docs/index.html", "w").write(page(jobs, run, yaml.safe_load(open("market.yml"))))
     open("JOBS.md", "w").write(listing(jobs, run))
     print(json.dumps({k: run[k] for k in ("connected", "open", "new", "closed_today", "groups")}))
     if not run["connected"]:

@@ -33,3 +33,18 @@
 - {name: "Minor Hotels (NH, Anantara, Tivoli)", type: "Hotel chain", read: sitemap, id: euamcareers.minorhotels.com}
 - {name: "Marriott", type: "Hotel chain", check_yourself: "https://careers.marriott.com", why: "job addresses do not show the city; needs its own reader"}
 - {name: "RIU Hotels & Resorts", type: "Hotel chain", read: sitemap, id: jobs.riu.com}
+- {name: "Barceló Hotel Group", type: "Hotel chain", read: sitemap, id: barcelo.wd3.myworkdayjobs.com}
+- {name: "Four Seasons", type: "Hotel chain", read: sitemap, id: careers.fourseasons.com, map: "https://careers.fourseasons.com/us/en/sitemap_index.xml"}
+- {name: "Leonardo Hotels", type: "Hotel chain", read: viterbit, id: leonardo-hotels}
+- {name: "Sercotel", type: "Hotel chain", read: viterbit, id: sercotel}
+- {name: "Ibersol (Ribs, Pans & Company)", type: "Restaurant chain", read: viterbit, id: eatout}
+- {name: "Tierra Burrito", type: "Restaurant chain", read: viterbit, id: tierra-burritos}
+- {name: "Grupo Barbillón", type: "Restaurant group", read: viterbit, id: grupobarbillon}
+- {name: "Sibuya", type: "Restaurant chain", read: viterbit, id: gruposibuya}
+- {name: "Enrique Tomás", type: "Restaurant chain", read: factorial, id: enrique-tomas}
+- {name: "Superchulo", type: "Restaurant group", read: factorial, id: superchulo-hosteleria-s-l}
+- {name: "Odyssey Hotel Group", type: "Hotel chain", read: recruitee, id: odysseyhotelgroup}
+- {name: "Derby Hotels (Claris, Urban, Villa Real)", type: "Hotel chain", check_yourself: "https://derbyhotels.epreselec.com/Ofertas/Ofertas.aspx", why: "the page is protected by a CAPTCHA"}
+- {name: "ILUNION Hotels", type: "Hotel chain", check_yourself: "https://ilunion.epreselec.com/Ofertas/Ofertas.aspx", why: "the page is protected by a CAPTCHA"}
+- {name: "Compass Group", type: "Catering and events", check_yourself: "https://compassgroup.epreselec.com/Ofertas/Ofertas.aspx", why: "the page is protected by a CAPTCHA"}
+- {name: "Hilton", type: "Hotel chain", check_yourself: "https://jobs.hilton.com", why: "its site map does not list the jobs"}

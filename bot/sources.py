@@ -9,8 +9,13 @@ from .rules import level, norm
 MAX_PAGES = 120     # most job pages opened for one employer in one run
 
 
+def clean(t):
+    t = re.sub("[\u200d\ufe0f\u2600-\u27bf\U0001f000-\U0001faff]", "", html.unescape(t or ""))     # no emojis
+    return re.sub(r"\s+", " ", re.sub(r"\|\s*(?=\|)", "", t)).strip(" |-")
+
+
 def job(title, location, url, posted="", employer=None):
-    return dict(title=html.unescape(re.sub(r"\s+", " ", title or "")).strip(), location=(location or "").strip(),
+    return dict(title=clean(title), location=(location or "").strip(),
                 url=url, posted=(posted or "")[:25], employer=employer)
 
 
@@ -125,8 +130,7 @@ def details(urls):
         if not p:
             missing += 1
             continue
-        org = p.get("hiringOrganization")
-        out.append(job(p.get("title"), where(p), u, str(p.get("datePosted") or ""), org.get("name") if isinstance(org, dict) else None))
+        out.append(job(p.get("title"), where(p), u, str(p.get("datePosted") or "")))
     if missing:
         raise ValueError(f"{missing} of {len(urls)} job pages could not be understood")
     return out
@@ -138,10 +142,7 @@ def linked(page, pattern):
     urls = sorted(u for u in urls if re.search(pattern, u))
     if not urls and not re.search(r"no (hay|tenemos|open|current)|sin ofertas|0 (jobs|ofertas)|no jobs|próximamente|actualmente no", text, re.I):
         raise ValueError("no job links found on the careers page")
-    jobs = details(urls)
-    for j in jobs:
-        j["employer"] = None
-    return jobs
+    return details(urls)
 
 
 def factorial(i, _):
@@ -166,28 +167,41 @@ def join(i, _):
     return linked(f"https://join.com/companies/{i}", rf"/companies/{i}/\d+-")
 
 
-def sitemap(i, cfg):
-    """Big careers sites: read the site's own map, open only Madrid/Barcelona pages that are not junior jobs."""
-    rp = net.robots(f"https://{i}/")
-    todo, urls, read = list(rp.site_maps() or [f"https://{i}/sitemap.xml"]), set(), 0
-    todo = [t for t in todo if urlsplit(t).netloc == i]
-    cities = [c for c in ("madrid", "barcelona")]
+def read_maps(todo):
+    """All page addresses listed in a site map (and the maps it points to)."""
+    urls, read, todo = set(), 0, list(todo)
     while todo:
         read += 1
         if read > 60:
             raise ValueError("site map too large")
         r = net.get(todo.pop(0))
-        raw = gzip.decompress(r.content) if r.content[:2] == b"\x1f\x8b" else r.content
-        root = ET.fromstring(raw)
+        root = ET.fromstring(gzip.decompress(r.content) if r.content[:2] == b"\x1f\x8b" else r.content)
         locs = [e.text.strip() for e in root.iter() if e.tag.split("}")[-1] == "loc" and e.text]
         if root.tag.endswith("sitemapindex"):
             todo += locs
         else:
-            urls |= {u for u in locs if re.search(r"/jobs?/", u) and any(c in norm(unquote(u)) for c in cities)}
+            urls |= set(locs)
+    return urls
+
+
+def not_junior(urls, cfg):
+    return [u for u in sorted(urls) if level(re.sub(r"[-_/]+", " ", unquote(urlsplit(u).path)), cfg)]
+
+
+def sitemap(i, cfg):
+    """Big careers sites: read the site's own map, open only Madrid/Barcelona pages that are not junior jobs."""
+    start = cfg["employer"].get("map")
+    todo = [start] if start else [t for t in (net.robots(f"https://{i}/").site_maps() or [f"https://{i}/sitemap.xml"]) if urlsplit(t).netloc == i]
+    urls = {u for u in read_maps(todo) if re.search(r"/jobs?/", u) and re.search("madrid|barcelona", norm(unquote(u)))}
     if not urls:
         raise ValueError("site map lists no Madrid or Barcelona job pages the bot can recognise")
-    wanted = [u for u in sorted(urls) if level(unquote(urlsplit(u).path).replace("-", " ").replace("/", " "), cfg)]
-    return details(wanted)
+    return details(not_junior(urls, cfg))
+
+
+def viterbit(i, cfg):
+    base = f"https://{i}.viterbit.site/"
+    urls = {u for u in read_maps([base + "sitemap.xml"]) if re.search(r"-[\w-]{12}/$", u)}
+    return details(not_junior(urls, cfg))
 
 
 def adzuna(_, cfg):
@@ -213,4 +227,4 @@ def adzuna(_, cfg):
     return list(out.values())
 
 
-READERS = {f.__name__: f for f in (greenhouse, smartrecruiters, teamtailor, recruitee, workable, personio, lever, factorial, join, sitemap, adzuna)}
+READERS = {f.__name__: f for f in (greenhouse, smartrecruiters, teamtailor, recruitee, workable, personio, lever, factorial, join, sitemap, viterbit, adzuna)}

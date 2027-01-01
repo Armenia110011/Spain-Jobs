@@ -20,7 +20,7 @@ def test_city_and_group():
     assert city("Barcelona, Spain", C) == "Barcelona" and city("Madrid, Barcelona", C) == "Madrid + Barcelona"
     assert city("Palma, Spain", C) is None and city("Comunidad de Madrid", C) == "Madrid"
     g = lambda t: group(t, level(t, C), department(t, C), C)
-    assert [g(t) for t in ("Assistant F&B Manager", "Subdirector/a Restaurante", "Segundo Maître", "Assistant Director of Food & Beverage", "Restaurant Manager", "Revenue Manager", "Sommelier")] == [1, 1, 1, 1, 2, 3, 4]
+    assert [g(t) for t in ("2º Jefe/a de Sala", "Assistant F&B Manager", "Subdirector/a Restaurante", "Segundo Maître", "Assistant Director of Food & Beverage", "Restaurant Manager", "Revenue Manager", "Sommelier")] == [1, 1, 1, 1, 1, 2, 3, 4]
 
 
 def test_restaurant_assistant_manager_is_best_match():
