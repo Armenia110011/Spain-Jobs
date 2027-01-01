@@ -1,5 +1,53 @@
 [
  {
+  "title": "SUBGERENTE DE RESTAURANTE - MADRID",
+  "company": "Five Guys España",
+  "group_name": "Five Guys España",
+  "city": "Madrid",
+  "level": "Manager",
+  "department": "F&B and restaurants",
+  "employer_type": "Restaurant chain",
+  "stars": "not confirmed",
+  "michelin": "not confirmed",
+  "luxury": false,
+  "group": 1,
+  "posted": "Tue, 01 Sep 2026 16:35:19",
+  "url": "https://empleo.fiveguys.es/jobs/8303805-subgerente-de-restaurante-madrid",
+  "sources": [
+   "teamtailor:empleo.fiveguys.es"
+  ],
+  "links": [
+   "https://empleo.fiveguys.es/jobs/8303805-subgerente-de-restaurante-madrid"
+  ],
+  "first_seen": "2027-01-01",
+  "last_seen": "2027-01-01",
+  "status": "New"
+ },
+ {
+  "title": "Subgerente de Restaurante - BARCELONA",
+  "company": "Five Guys España",
+  "group_name": "Five Guys España",
+  "city": "Barcelona",
+  "level": "Manager",
+  "department": "F&B and restaurants",
+  "employer_type": "Restaurant chain",
+  "stars": "not confirmed",
+  "michelin": "not confirmed",
+  "luxury": false,
+  "group": 1,
+  "posted": "Mon, 14 Dec 2026 14:54:33",
+  "url": "https://empleo.fiveguys.es/jobs/8883557-subgerente-de-restaurante-barcelona",
+  "sources": [
+   "teamtailor:empleo.fiveguys.es"
+  ],
+  "links": [
+   "https://empleo.fiveguys.es/jobs/8883557-subgerente-de-restaurante-barcelona"
+  ],
+  "first_seen": "2027-01-01",
+  "last_seen": "2027-01-01",
+  "status": "New"
+ },
+ {
   "title": "2º Maître de Banquetes y Eventos - Hyatt Regency Hesperia Madrid",
   "company": "Hesperia World",
   "group_name": "Hesperia World",
@@ -18,6 +66,30 @@
   ],
   "links": [
    "https://hesperiaworld.teamtailor.com/jobs/8907149-2-maitre-de-banquetes-y-eventos-hyatt-regency-hesperia-madrid"
+  ],
+  "first_seen": "2027-01-01",
+  "last_seen": "2027-01-01",
+  "status": "New"
+ },
+ {
+  "title": "Assistant Food & Beverage Director - Torre Melina A Gran Melia",
+  "company": "Meliá (Gran Meliá, ME, Meliá, INNSiDE)",
+  "group_name": "Meliá (Gran Meliá, ME, Meliá, INNSiDE)",
+  "city": "Barcelona",
+  "level": "Assistant manager",
+  "department": "F&B and restaurants",
+  "employer_type": "Hotel chain",
+  "stars": "not confirmed",
+  "michelin": "not confirmed",
+  "luxury": false,
+  "group": 1,
+  "posted": "",
+  "url": "https://careers.melia.com/job/Barcelona-Assistant-Food-&-Beverage-Director-Torre-Melina-A-Gran-Melia/1444297633/",
+  "sources": [
+   "sitemap:careers.melia.com"
+  ],
+  "links": [
+   "https://careers.melia.com/job/Barcelona-Assistant-Food-&-Beverage-Director-Torre-Melina-A-Gran-Melia/1444297633/"
   ],
   "first_seen": "2027-01-01",
   "last_seen": "2027-01-01",
@@ -96,6 +168,30 @@
   "status": "New"
  },
  {
+  "title": "Payroll Manager- Temporal",
+  "company": "Five Guys España",
+  "group_name": "Five Guys España",
+  "city": "Madrid",
+  "level": "Manager",
+  "department": "F&B and restaurants",
+  "employer_type": "Restaurant chain",
+  "stars": "not confirmed",
+  "michelin": "not confirmed",
+  "luxury": false,
+  "group": 2,
+  "posted": "Thu, 31 Dec 2026 10:55:37",
+  "url": "https://empleo.fiveguys.es/jobs/8957227-payroll-manager-temporal",
+  "sources": [
+   "teamtailor:empleo.fiveguys.es"
+  ],
+  "links": [
+   "https://empleo.fiveguys.es/jobs/8957227-payroll-manager-temporal"
+  ],
+  "first_seen": "2027-01-01",
+  "last_seen": "2027-01-01",
+  "status": "New"
+ },
+ {
   "title": "Encargado/a de restaurante Ribs Alcalá Magna",
   "company": "Ibersol (Ribs, Pans & Company)",
   "group_name": "Ibersol (Ribs, Pans & Company)",
@@ -114,6 +210,126 @@
   ],
   "links": [
    "https://eatout.viterbit.site/encargado-a-de-restaurante-ribs-alcala-magna-kriSD4rnyzBB/"
+  ],
+  "first_seen": "2027-01-01",
+  "last_seen": "2027-01-01",
+  "status": "New"
+ },
+ {
+  "title": "Food and Beverage Manager (Restaurants and Bar)- W Barcelona",
+  "company": "Marriott (W, EDITION, Hotel Arts, Palace, AC...)",
+  "group_name": "Marriott (W, EDITION, Hotel Arts, Palace, AC...)",
+  "city": "Barcelona",
+  "level": "Manager",
+  "department": "Bars",
+  "employer_type": "Hotel chain",
+  "stars": "not confirmed",
+  "michelin": "not confirmed",
+  "luxury": false,
+  "group": 2,
+  "posted": "2027-01-01T11:43:57.73620",
+  "url": "https://careers.marriott.com/food-and-beverage-manager-restaurants-and-bar-w-barcelona/job/P1-7674797-0",
+  "sources": [
+   "sitemap:careers.marriott.com"
+  ],
+  "links": [
+   "https://careers.marriott.com/food-and-beverage-manager-restaurants-and-bar-w-barcelona/job/P1-7674797-0"
+  ],
+  "first_seen": "2027-01-01",
+  "last_seen": "2027-01-01",
+  "status": "New"
+ },
+ {
+  "title": "Head of Bar and Beverage R&D - Hotel Arts Barcelona",
+  "company": "Marriott (W, EDITION, Hotel Arts, Palace, AC...)",
+  "group_name": "Marriott (W, EDITION, Hotel Arts, Palace, AC...)",
+  "city": "Barcelona",
+  "level": "Head of department",
+  "department": "Bars",
+  "employer_type": "Hotel chain",
+  "stars": "not confirmed",
+  "michelin": "not confirmed",
+  "luxury": false,
+  "group": 2,
+  "posted": "2026-12-01T18:35:05.04160",
+  "url": "https://careers.marriott.com/head-of-bar-and-beverage-r-d-hotel-arts-barcelona/job/P1-7744247-0",
+  "sources": [
+   "sitemap:careers.marriott.com"
+  ],
+  "links": [
+   "https://careers.marriott.com/head-of-bar-and-beverage-r-d-hotel-arts-barcelona/job/P1-7744247-0"
+  ],
+  "first_seen": "2027-01-01",
+  "last_seen": "2027-01-01",
+  "status": "New"
+ },
+ {
+  "title": "Banquet Manager - Meliá Barajas",
+  "company": "Meliá (Gran Meliá, ME, Meliá, INNSiDE)",
+  "group_name": "Meliá (Gran Meliá, ME, Meliá, INNSiDE)",
+  "city": "Madrid",
+  "level": "Manager",
+  "department": "Events and banqueting",
+  "employer_type": "Hotel chain",
+  "stars": "not confirmed",
+  "michelin": "not confirmed",
+  "luxury": false,
+  "group": 2,
+  "posted": "",
+  "url": "https://careers.melia.com/job/Madrid-Banquet-Manager-Meli%C3%A1-Barajas/1466976233/",
+  "sources": [
+   "sitemap:careers.melia.com"
+  ],
+  "links": [
+   "https://careers.melia.com/job/Madrid-Banquet-Manager-Meli%C3%A1-Barajas/1466976233/"
+  ],
+  "first_seen": "2027-01-01",
+  "last_seen": "2027-01-01",
+  "status": "New"
+ },
+ {
+  "title": "Food & Beverage Manager - Meliá Barajas",
+  "company": "Meliá (Gran Meliá, ME, Meliá, INNSiDE)",
+  "group_name": "Meliá (Gran Meliá, ME, Meliá, INNSiDE)",
+  "city": "Madrid",
+  "level": "Manager",
+  "department": "F&B and restaurants",
+  "employer_type": "Hotel chain",
+  "stars": "not confirmed",
+  "michelin": "not confirmed",
+  "luxury": false,
+  "group": 2,
+  "posted": "",
+  "url": "https://careers.melia.com/job/Madrid-Food-&-Beverage-Manager-Meli%C3%A1-Barajas/1463358733/",
+  "sources": [
+   "sitemap:careers.melia.com"
+  ],
+  "links": [
+   "https://careers.melia.com/job/Madrid-Food-&-Beverage-Manager-Meli%C3%A1-Barajas/1463358733/"
+  ],
+  "first_seen": "2027-01-01",
+  "last_seen": "2027-01-01",
+  "status": "New"
+ },
+ {
+  "title": "Food & Beverage Manager - Meliá Madrid Princesa",
+  "company": "Meliá (Gran Meliá, ME, Meliá, INNSiDE)",
+  "group_name": "Meliá (Gran Meliá, ME, Meliá, INNSiDE)",
+  "city": "Madrid",
+  "level": "Manager",
+  "department": "F&B and restaurants",
+  "employer_type": "Hotel chain",
+  "stars": "not confirmed",
+  "michelin": "not confirmed",
+  "luxury": false,
+  "group": 2,
+  "posted": "",
+  "url": "https://careers.melia.com/job/Madrid-Food-&-Beverage-Manager-Meli%C3%A1-Madrid-Princesa/1462094633/",
+  "sources": [
+   "sitemap:careers.melia.com"
+  ],
+  "links": [
+   "https://careers.melia.com/job/Madrid-Food-&-Beverage-Manager-Meli%C3%A1-Madrid-Princesa/1462094633/"
   ],
   "first_seen": "2027-01-01",
   "last_seen": "2027-01-01",
@@ -216,6 +432,126 @@
   "status": "New"
  },
  {
+  "title": "Assistant Chief Engineer",
+  "company": "Accor (Sofitel, SLS, Hoxton, Novotel...)",
+  "group_name": "Accor (Sofitel, SLS, Hoxton, Novotel...)",
+  "city": "Barcelona",
+  "level": "Director",
+  "department": "Other",
+  "employer_type": "Hotel chain",
+  "stars": "not confirmed",
+  "michelin": "not confirmed",
+  "luxury": false,
+  "group": 3,
+  "posted": "2026-11-03T08:49:31+00:00",
+  "url": "https://careers.accor.com/global/en/job/assistant-chief-engineer-in-the-hoxton-poblenou-barcelona-spain-jid-116197",
+  "sources": [
+   "sitemap:careers.accor.com"
+  ],
+  "links": [
+   "https://careers.accor.com/global/en/job/assistant-chief-engineer-in-the-hoxton-poblenou-barcelona-spain-jid-116197"
+  ],
+  "first_seen": "2027-01-01",
+  "last_seen": "2027-01-01",
+  "status": "New"
+ },
+ {
+  "title": "Brand & PR Manager",
+  "company": "Accor (Sofitel, SLS, Hoxton, Novotel...)",
+  "group_name": "Accor (Sofitel, SLS, Hoxton, Novotel...)",
+  "city": "Barcelona",
+  "level": "Manager",
+  "department": "Sales and marketing",
+  "employer_type": "Hotel chain",
+  "stars": "not confirmed",
+  "michelin": "not confirmed",
+  "luxury": false,
+  "group": 3,
+  "posted": "2026-11-10T12:44:40+00:00",
+  "url": "https://careers.accor.com/global/en/job/brand-and-pr-manager-in-the-hoxton-poblenou-barcelona-spain-jid-117067",
+  "sources": [
+   "sitemap:careers.accor.com"
+  ],
+  "links": [
+   "https://careers.accor.com/global/en/job/brand-and-pr-manager-in-the-hoxton-poblenou-barcelona-spain-jid-117067"
+  ],
+  "first_seen": "2027-01-01",
+  "last_seen": "2027-01-01",
+  "status": "New"
+ },
+ {
+  "title": "Head Chef",
+  "company": "Accor (Sofitel, SLS, Hoxton, Novotel...)",
+  "group_name": "Accor (Sofitel, SLS, Hoxton, Novotel...)",
+  "city": "Barcelona",
+  "level": "Head of department",
+  "department": "Kitchen",
+  "employer_type": "Hotel chain",
+  "stars": "not confirmed",
+  "michelin": "not confirmed",
+  "luxury": false,
+  "group": 3,
+  "posted": "2026-12-23T11:03:58+00:00",
+  "url": "https://careers.accor.com/global/en/job/head-chef-in-the-hoxton-poblenou-barcelona-spain-jid-121510",
+  "sources": [
+   "sitemap:careers.accor.com"
+  ],
+  "links": [
+   "https://careers.accor.com/global/en/job/head-chef-in-the-hoxton-poblenou-barcelona-spain-jid-121510"
+  ],
+  "first_seen": "2027-01-01",
+  "last_seen": "2027-01-01",
+  "status": "New"
+ },
+ {
+  "title": "Jefe de RecepciÃ³n",
+  "company": "Accor (Sofitel, SLS, Hoxton, Novotel...)",
+  "group_name": "Accor (Sofitel, SLS, Hoxton, Novotel...)",
+  "city": "Barcelona",
+  "level": "Head of department",
+  "department": "Other",
+  "employer_type": "Hotel chain",
+  "stars": "not confirmed",
+  "michelin": "not confirmed",
+  "luxury": false,
+  "group": 3,
+  "posted": "2026-12-21T17:48:35+00:00",
+  "url": "https://careers.accor.com/global/en/job/jefe-de-recepcion-in-ibis-barcelona-santa-coloma-santa-coloma-de-gramen-jid-121169",
+  "sources": [
+   "sitemap:careers.accor.com"
+  ],
+  "links": [
+   "https://careers.accor.com/global/en/job/jefe-de-recepcion-in-ibis-barcelona-santa-coloma-santa-coloma-de-gramen-jid-121169"
+  ],
+  "first_seen": "2027-01-01",
+  "last_seen": "2027-01-01",
+  "status": "New"
+ },
+ {
+  "title": "Night Manager",
+  "company": "Accor (Sofitel, SLS, Hoxton, Novotel...)",
+  "group_name": "Accor (Sofitel, SLS, Hoxton, Novotel...)",
+  "city": "Barcelona",
+  "level": "Assistant manager",
+  "department": "Front office and guest relations",
+  "employer_type": "Hotel chain",
+  "stars": "not confirmed",
+  "michelin": "not confirmed",
+  "luxury": false,
+  "group": 3,
+  "posted": "2026-12-18T14:41:21+00:00",
+  "url": "https://careers.accor.com/global/en/job/night-manager-in-the-hoxton-poblenou-barcelona-spain-jid-51027",
+  "sources": [
+   "sitemap:careers.accor.com"
+  ],
+  "links": [
+   "https://careers.accor.com/global/en/job/night-manager-in-the-hoxton-poblenou-barcelona-spain-jid-51027"
+  ],
+  "first_seen": "2027-01-01",
+  "last_seen": "2027-01-01",
+  "status": "New"
+ },
+ {
   "title": "2º Jefe/a Cocina (Hotel Catalonia PL CATALUNYA)",
   "company": "Catalonia Hotels & Resorts",
   "group_name": "Catalonia Hotels & Resorts",
@@ -258,6 +594,78 @@
   ],
   "links": [
    "https://cataloniahotels.teamtailor.com/jobs/7620692-2-de-cocina"
+  ],
+  "first_seen": "2027-01-01",
+  "last_seen": "2027-01-01",
+  "status": "New"
+ },
+ {
+  "title": "Duty Manager Eurostars Grand Marina 5* - Barcelona",
+  "company": "Eurostars / Grupo Hotusa",
+  "group_name": "Eurostars / Grupo Hotusa",
+  "city": "Barcelona",
+  "level": "Assistant manager",
+  "department": "Front office and guest relations",
+  "employer_type": "Hotel chain",
+  "stars": "not confirmed",
+  "michelin": "not confirmed",
+  "luxury": false,
+  "group": 3,
+  "posted": "",
+  "url": "https://jobs.grupohotusa.com/job/Barcelona-Duty-Manager-Eurostars-Grand-Marina-5-Barcelona-Barc-Barcelona/1378190857/",
+  "sources": [
+   "sitemap:jobs.grupohotusa.com"
+  ],
+  "links": [
+   "https://jobs.grupohotusa.com/job/Barcelona-Duty-Manager-Eurostars-Grand-Marina-5-Barcelona-Barc-Barcelona/1378190857/"
+  ],
+  "first_seen": "2027-01-01",
+  "last_seen": "2027-01-01",
+  "status": "New"
+ },
+ {
+  "title": "Jefe/a de Recepción - Eurostars Grand Marina 5*",
+  "company": "Eurostars / Grupo Hotusa",
+  "group_name": "Eurostars / Grupo Hotusa",
+  "city": "Barcelona",
+  "level": "Head of department",
+  "department": "Front office and guest relations",
+  "employer_type": "Hotel chain",
+  "stars": "not confirmed",
+  "michelin": "not confirmed",
+  "luxury": false,
+  "group": 3,
+  "posted": "",
+  "url": "https://jobs.grupohotusa.com/job/Barcelona-Jefea-de-Recepci%C3%B3n-Eurostars-Grand-Marina-5-Apro-Barcelona/1371947957/",
+  "sources": [
+   "sitemap:jobs.grupohotusa.com"
+  ],
+  "links": [
+   "https://jobs.grupohotusa.com/job/Barcelona-Jefea-de-Recepci%C3%B3n-Eurostars-Grand-Marina-5-Apro-Barcelona/1371947957/"
+  ],
+  "first_seen": "2027-01-01",
+  "last_seen": "2027-01-01",
+  "status": "New"
+ },
+ {
+  "title": "Responsable de Compras",
+  "company": "Eurostars / Grupo Hotusa",
+  "group_name": "Eurostars / Grupo Hotusa",
+  "city": "Barcelona",
+  "level": "Manager",
+  "department": "Finance",
+  "employer_type": "Hotel chain",
+  "stars": "not confirmed",
+  "michelin": "not confirmed",
+  "luxury": false,
+  "group": 3,
+  "posted": "",
+  "url": "https://jobs.grupohotusa.com/job/Barcelona-Responsable-de-Compras-Barc-Barcelona/1370785157/",
+  "sources": [
+   "sitemap:jobs.grupohotusa.com"
+  ],
+  "links": [
+   "https://jobs.grupohotusa.com/job/Barcelona-Responsable-de-Compras-Barc-Barcelona/1370785157/"
   ],
   "first_seen": "2027-01-01",
   "last_seen": "2027-01-01",
@@ -553,6 +961,246 @@
   "status": "New"
  },
  {
+  "title": "Assistant Front Office Manager- W Barcelona",
+  "company": "Marriott (W, EDITION, Hotel Arts, Palace, AC...)",
+  "group_name": "Marriott (W, EDITION, Hotel Arts, Palace, AC...)",
+  "city": "Barcelona",
+  "level": "Assistant manager",
+  "department": "Front office and guest relations",
+  "employer_type": "Hotel chain",
+  "stars": "not confirmed",
+  "michelin": "not confirmed",
+  "luxury": false,
+  "group": 3,
+  "posted": "2027-01-01T11:43:57.72455",
+  "url": "https://careers.marriott.com/assistant-front-office-manager-w-barcelona/job/P1-7674830-0",
+  "sources": [
+   "sitemap:careers.marriott.com"
+  ],
+  "links": [
+   "https://careers.marriott.com/assistant-front-office-manager-w-barcelona/job/P1-7674830-0"
+  ],
+  "first_seen": "2027-01-01",
+  "last_seen": "2027-01-01",
+  "status": "New"
+ },
+ {
+  "title": "Travel Industry Sales Manager - The Madrid EDITION",
+  "company": "Marriott (W, EDITION, Hotel Arts, Palace, AC...)",
+  "group_name": "Marriott (W, EDITION, Hotel Arts, Palace, AC...)",
+  "city": "Madrid",
+  "level": "Manager",
+  "department": "Sales and marketing",
+  "employer_type": "Hotel chain",
+  "stars": "not confirmed",
+  "michelin": "not confirmed",
+  "luxury": false,
+  "group": 3,
+  "posted": "2026-12-21T15:46:49.73257",
+  "url": "https://careers.marriott.com/travel-industry-sales-manager-the-madrid-edition/job/P1-7991555-0",
+  "sources": [
+   "sitemap:careers.marriott.com"
+  ],
+  "links": [
+   "https://careers.marriott.com/travel-industry-sales-manager-the-madrid-edition/job/P1-7991555-0"
+  ],
+  "first_seen": "2027-01-01",
+  "last_seen": "2027-01-01",
+  "status": "New"
+ },
+ {
+  "title": "Assistant Front Office Manager- Hotel Meliá Madrid Barajas",
+  "company": "Meliá (Gran Meliá, ME, Meliá, INNSiDE)",
+  "group_name": "Meliá (Gran Meliá, ME, Meliá, INNSiDE)",
+  "city": "Madrid",
+  "level": "Assistant manager",
+  "department": "Front office and guest relations",
+  "employer_type": "Hotel chain",
+  "stars": "not confirmed",
+  "michelin": "not confirmed",
+  "luxury": false,
+  "group": 3,
+  "posted": "",
+  "url": "https://careers.melia.com/job/Madrid-Assistant-Front-Office-Manager-Hotel-Meli%C3%A1-Madrid-Barajas/1457258333/",
+  "sources": [
+   "sitemap:careers.melia.com"
+  ],
+  "links": [
+   "https://careers.melia.com/job/Madrid-Assistant-Front-Office-Manager-Hotel-Meli%C3%A1-Madrid-Barajas/1457258333/"
+  ],
+  "first_seen": "2027-01-01",
+  "last_seen": "2027-01-01",
+  "status": "New"
+ },
+ {
+  "title": "Assistant Guest Experience Manager - Torre Melina A Gran Melia",
+  "company": "Meliá (Gran Meliá, ME, Meliá, INNSiDE)",
+  "group_name": "Meliá (Gran Meliá, ME, Meliá, INNSiDE)",
+  "city": "Barcelona",
+  "level": "Assistant manager",
+  "department": "Front office and guest relations",
+  "employer_type": "Hotel chain",
+  "stars": "not confirmed",
+  "michelin": "not confirmed",
+  "luxury": false,
+  "group": 3,
+  "posted": "",
+  "url": "https://careers.melia.com/job/Barcelona-Assistant-Guest-Experience-Manager-Torre-Melina-A-Gran-Melia/1414660433/",
+  "sources": [
+   "sitemap:careers.melia.com"
+  ],
+  "links": [
+   "https://careers.melia.com/job/Barcelona-Assistant-Guest-Experience-Manager-Torre-Melina-A-Gran-Melia/1414660433/"
+  ],
+  "first_seen": "2027-01-01",
+  "last_seen": "2027-01-01",
+  "status": "New"
+ },
+ {
+  "title": "Executive Chef - Fenix Gran Meliá",
+  "company": "Meliá (Gran Meliá, ME, Meliá, INNSiDE)",
+  "group_name": "Meliá (Gran Meliá, ME, Meliá, INNSiDE)",
+  "city": "Madrid",
+  "level": "Head of department",
+  "department": "Kitchen",
+  "employer_type": "Hotel chain",
+  "stars": "not confirmed",
+  "michelin": "not confirmed",
+  "luxury": false,
+  "group": 3,
+  "posted": "",
+  "url": "https://careers.melia.com/job/Madrid-Executive-Chef-Fenix-Gran-Meli%C3%A1/1465550833/",
+  "sources": [
+   "sitemap:careers.melia.com"
+  ],
+  "links": [
+   "https://careers.melia.com/job/Madrid-Executive-Chef-Fenix-Gran-Meli%C3%A1/1465550833/"
+  ],
+  "first_seen": "2027-01-01",
+  "last_seen": "2027-01-01",
+  "status": "New"
+ },
+ {
+  "title": "Executive Chef - Palacio de los Duques Gran Meliá",
+  "company": "Meliá (Gran Meliá, ME, Meliá, INNSiDE)",
+  "group_name": "Meliá (Gran Meliá, ME, Meliá, INNSiDE)",
+  "city": "Madrid",
+  "level": "Head of department",
+  "department": "Kitchen",
+  "employer_type": "Hotel chain",
+  "stars": "not confirmed",
+  "michelin": "not confirmed",
+  "luxury": false,
+  "group": 3,
+  "posted": "",
+  "url": "https://careers.melia.com/job/Madrid-Executive-Chef-Palacio-de-los-Duques-Gran-Meli%C3%A1/1465548333/",
+  "sources": [
+   "sitemap:careers.melia.com"
+  ],
+  "links": [
+   "https://careers.melia.com/job/Madrid-Executive-Chef-Palacio-de-los-Duques-Gran-Meli%C3%A1/1465548333/"
+  ],
+  "first_seen": "2027-01-01",
+  "last_seen": "2027-01-01",
+  "status": "New"
+ },
+ {
+  "title": "Head Chef - Meliá Madrid Princesa",
+  "company": "Meliá (Gran Meliá, ME, Meliá, INNSiDE)",
+  "group_name": "Meliá (Gran Meliá, ME, Meliá, INNSiDE)",
+  "city": "Madrid",
+  "level": "Head of department",
+  "department": "Kitchen",
+  "employer_type": "Hotel chain",
+  "stars": "not confirmed",
+  "michelin": "not confirmed",
+  "luxury": false,
+  "group": 3,
+  "posted": "",
+  "url": "https://careers.melia.com/job/Madrid-Head-Chef-Meli%C3%A1-Madrid-Princesa/1459647433/",
+  "sources": [
+   "sitemap:careers.melia.com"
+  ],
+  "links": [
+   "https://careers.melia.com/job/Madrid-Head-Chef-Meli%C3%A1-Madrid-Princesa/1459647433/"
+  ],
+  "first_seen": "2027-01-01",
+  "last_seen": "2027-01-01",
+  "status": "New"
+ },
+ {
+  "title": "SALES MANAGER LUXURY CATALONIA",
+  "company": "Meliá (Gran Meliá, ME, Meliá, INNSiDE)",
+  "group_name": "Meliá (Gran Meliá, ME, Meliá, INNSiDE)",
+  "city": "Madrid",
+  "level": "Manager",
+  "department": "Sales and marketing",
+  "employer_type": "Hotel chain",
+  "stars": "not confirmed",
+  "michelin": "not confirmed",
+  "luxury": false,
+  "group": 3,
+  "posted": "",
+  "url": "https://careers.melia.com/job/Madrid-SALES-MANAGER-LUXURY-CATALONIA/1467374233/",
+  "sources": [
+   "sitemap:careers.melia.com"
+  ],
+  "links": [
+   "https://careers.melia.com/job/Madrid-SALES-MANAGER-LUXURY-CATALONIA/1467374233/"
+  ],
+  "first_seen": "2027-01-01",
+  "last_seen": "2027-01-01",
+  "status": "New"
+ },
+ {
+  "title": "Segundo jefe de servicios técnicos - Palacio de los Duques Gran Meliá",
+  "company": "Meliá (Gran Meliá, ME, Meliá, INNSiDE)",
+  "group_name": "Meliá (Gran Meliá, ME, Meliá, INNSiDE)",
+  "city": "Madrid",
+  "level": "Assistant manager",
+  "department": "Other",
+  "employer_type": "Hotel chain",
+  "stars": "not confirmed",
+  "michelin": "not confirmed",
+  "luxury": false,
+  "group": 3,
+  "posted": "",
+  "url": "https://careers.melia.com/job/Madrid-Segundo-jefe-de-servicios-t%C3%A9cnicos-Palacio-de-los-Duques-Gran-Meli%C3%A1/1460631233/",
+  "sources": [
+   "sitemap:careers.melia.com"
+  ],
+  "links": [
+   "https://careers.melia.com/job/Madrid-Segundo-jefe-de-servicios-t%C3%A9cnicos-Palacio-de-los-Duques-Gran-Meli%C3%A1/1460631233/"
+  ],
+  "first_seen": "2027-01-01",
+  "last_seen": "2027-01-01",
+  "status": "New"
+ },
+ {
+  "title": "Sous Chef - Fénix Gran Meliá",
+  "company": "Meliá (Gran Meliá, ME, Meliá, INNSiDE)",
+  "group_name": "Meliá (Gran Meliá, ME, Meliá, INNSiDE)",
+  "city": "Madrid",
+  "level": "Assistant manager",
+  "department": "Kitchen",
+  "employer_type": "Hotel chain",
+  "stars": "not confirmed",
+  "michelin": "not confirmed",
+  "luxury": false,
+  "group": 3,
+  "posted": "",
+  "url": "https://careers.melia.com/job/Madrid-Sous-Chef-F%C3%A9nix-Gran-Meli%C3%A1/1455933033/",
+  "sources": [
+   "sitemap:careers.melia.com"
+  ],
+  "links": [
+   "https://careers.melia.com/job/Madrid-Sous-Chef-F%C3%A9nix-Gran-Meli%C3%A1/1455933033/"
+  ],
+  "first_seen": "2027-01-01",
+  "last_seen": "2027-01-01",
+  "status": "New"
+ },
+ {
   "title": "Adjunto/a a Responsable de Calidad (Departamento housekeeping Hotels)- NH Collection Eurobuilding",
   "company": "Minor Hotels (NH, Anantara, Tivoli)",
   "group_name": "Minor Hotels (NH, Anantara, Tivoli)",
@@ -841,6 +1489,198 @@
   "status": "New"
  },
  {
+  "title": "Assistant Front Office Manager - Barcelona",
+  "company": "Yurbban Hospitality",
+  "group_name": "Yurbban Hospitality",
+  "city": "Barcelona",
+  "level": "Assistant manager",
+  "department": "Front office and guest relations",
+  "employer_type": "Hotel",
+  "stars": "not confirmed",
+  "michelin": "not confirmed",
+  "luxury": false,
+  "group": 3,
+  "posted": "2026-11-19T12:42:34.46436",
+  "url": "https://www.careers-page.com/yurbbanhospitalitygroup/job/5W78X4W3",
+  "sources": [
+   "links:yurbban"
+  ],
+  "links": [
+   "https://www.careers-page.com/yurbbanhospitalitygroup/job/5W78X4W3"
+  ],
+  "first_seen": "2027-01-01",
+  "last_seen": "2027-01-01",
+  "status": "New"
+ },
+ {
+  "title": "Responsable de mantenimiento Colectia Iberia (Barcelona o Sevilla)",
+  "company": "Yurbban Hospitality",
+  "group_name": "Yurbban Hospitality",
+  "city": "Barcelona",
+  "level": "Manager",
+  "department": "Engineering and quality",
+  "employer_type": "Hotel",
+  "stars": "not confirmed",
+  "michelin": "not confirmed",
+  "luxury": false,
+  "group": 3,
+  "posted": "2026-12-21T16:25:56.32288",
+  "url": "https://www.careers-page.com/yurbbanhospitalitygroup/job/RYW3RVV6",
+  "sources": [
+   "links:yurbban"
+  ],
+  "links": [
+   "https://www.careers-page.com/yurbbanhospitalitygroup/job/RYW3RVV6"
+  ],
+  "first_seen": "2027-01-01",
+  "last_seen": "2027-01-01",
+  "status": "New"
+ },
+ {
+  "title": "Conference Executive",
+  "company": "Accor (Sofitel, SLS, Hoxton, Novotel...)",
+  "group_name": "Accor (Sofitel, SLS, Hoxton, Novotel...)",
+  "city": "Barcelona",
+  "level": "To review",
+  "department": "Other",
+  "employer_type": "Hotel chain",
+  "stars": "not confirmed",
+  "michelin": "not confirmed",
+  "luxury": false,
+  "group": 4,
+  "posted": "2026-12-09T12:26:10+00:00",
+  "url": "https://careers.accor.com/global/en/job/conference-executive-in-sls-barcelona-barcelona-spain-jid-120181",
+  "sources": [
+   "sitemap:careers.accor.com"
+  ],
+  "links": [
+   "https://careers.accor.com/global/en/job/conference-executive-in-sls-barcelona-barcelona-spain-jid-120181"
+  ],
+  "first_seen": "2027-01-01",
+  "last_seen": "2027-01-01",
+  "status": "New"
+ },
+ {
+  "title": "Event Planner - Novotel Barcelona City",
+  "company": "Accor (Sofitel, SLS, Hoxton, Novotel...)",
+  "group_name": "Accor (Sofitel, SLS, Hoxton, Novotel...)",
+  "city": "Barcelona",
+  "level": "To review",
+  "department": "Events and banqueting",
+  "employer_type": "Hotel chain",
+  "stars": "not confirmed",
+  "michelin": "not confirmed",
+  "luxury": false,
+  "group": 4,
+  "posted": "2026-12-03T10:35:30+00:00",
+  "url": "https://careers.accor.com/global/en/job/event-planner-novotel-barcelona-city-in-novotel-barcelona-city-barcelona-spain-jid-41765",
+  "sources": [
+   "sitemap:careers.accor.com"
+  ],
+  "links": [
+   "https://careers.accor.com/global/en/job/event-planner-novotel-barcelona-city-in-novotel-barcelona-city-barcelona-spain-jid-41765"
+  ],
+  "first_seen": "2027-01-01",
+  "last_seen": "2027-01-01",
+  "status": "New"
+ },
+ {
+  "title": "General Ledger Accountant",
+  "company": "Accor (Sofitel, SLS, Hoxton, Novotel...)",
+  "group_name": "Accor (Sofitel, SLS, Hoxton, Novotel...)",
+  "city": "Barcelona",
+  "level": "To review",
+  "department": "Other",
+  "employer_type": "Hotel chain",
+  "stars": "not confirmed",
+  "michelin": "not confirmed",
+  "luxury": false,
+  "group": 4,
+  "posted": "2026-11-20T11:35:14+00:00",
+  "url": "https://careers.accor.com/global/en/job/general-ledger-accountant-in-sls-barcelona-barcelona-spain-jid-114794",
+  "sources": [
+   "sitemap:careers.accor.com"
+  ],
+  "links": [
+   "https://careers.accor.com/global/en/job/general-ledger-accountant-in-sls-barcelona-barcelona-spain-jid-114794"
+  ],
+  "first_seen": "2027-01-01",
+  "last_seen": "2027-01-01",
+  "status": "New"
+ },
+ {
+  "title": "Luxury Reservation Consultant - Full Time (French Speaker)",
+  "company": "Accor (Sofitel, SLS, Hoxton, Novotel...)",
+  "group_name": "Accor (Sofitel, SLS, Hoxton, Novotel...)",
+  "city": "Barcelona",
+  "level": "To review",
+  "department": "Revenue and reservations",
+  "employer_type": "Hotel chain",
+  "stars": "not confirmed",
+  "michelin": "not confirmed",
+  "luxury": false,
+  "group": 4,
+  "posted": "2026-11-30T15:13:37+00:00",
+  "url": "https://careers.accor.com/global/en/job/luxury-reservation-consultant-full-time-french-speaker-in-barcelona-spain-jid-119163",
+  "sources": [
+   "sitemap:careers.accor.com"
+  ],
+  "links": [
+   "https://careers.accor.com/global/en/job/luxury-reservation-consultant-full-time-french-speaker-in-barcelona-spain-jid-119163"
+  ],
+  "first_seen": "2027-01-01",
+  "last_seen": "2027-01-01",
+  "status": "New"
+ },
+ {
+  "title": "Luxury Reservation Consultant - Full Time (Italian Speaker)",
+  "company": "Accor (Sofitel, SLS, Hoxton, Novotel...)",
+  "group_name": "Accor (Sofitel, SLS, Hoxton, Novotel...)",
+  "city": "Barcelona",
+  "level": "To review",
+  "department": "Revenue and reservations",
+  "employer_type": "Hotel chain",
+  "stars": "not confirmed",
+  "michelin": "not confirmed",
+  "luxury": false,
+  "group": 4,
+  "posted": "2026-11-30T16:40:54+00:00",
+  "url": "https://careers.accor.com/global/en/job/luxury-reservation-consultant-full-time-italian-speaker-in-barcelona-spain-jid-119169",
+  "sources": [
+   "sitemap:careers.accor.com"
+  ],
+  "links": [
+   "https://careers.accor.com/global/en/job/luxury-reservation-consultant-full-time-italian-speaker-in-barcelona-spain-jid-119169"
+  ],
+  "first_seen": "2027-01-01",
+  "last_seen": "2027-01-01",
+  "status": "New"
+ },
+ {
+  "title": "Junior Assistant Manager (H/M)",
+  "company": "Big Mamma",
+  "group_name": "Big Mamma",
+  "city": "Madrid",
+  "level": "To review",
+  "department": "F&B and restaurants",
+  "employer_type": "Restaurant group",
+  "stars": "not confirmed",
+  "michelin": "not confirmed",
+  "luxury": false,
+  "group": 4,
+  "posted": "Fri, 11 Dec 2026 12:14:06",
+  "url": "https://jobs.bigmammagroup.com/jobs/8872440-junior-assistant-manager-h-m",
+  "sources": [
+   "teamtailor:jobs.bigmammagroup.com"
+  ],
+  "links": [
+   "https://jobs.bigmammagroup.com/jobs/8872440-junior-assistant-manager-h-m"
+  ],
+  "first_seen": "2027-01-01",
+  "last_seen": "2027-01-01",
+  "status": "New"
+ },
+ {
   "title": "COMERCIAL/RRPP DE RESTAURANTE",
   "company": "Catalonia Hotels & Resorts",
   "group_name": "Catalonia Hotels & Resorts",
@@ -908,6 +1748,558 @@
   ],
   "links": [
    "https://cataloniahotels.teamtailor.com/jobs/8116019-gestor-eventos-hotel-media-jornada"
+  ],
+  "first_seen": "2027-01-01",
+  "last_seen": "2027-01-01",
+  "status": "New"
+ },
+ {
+  "title": "Abogado de Expansión",
+  "company": "Eurostars / Grupo Hotusa",
+  "group_name": "Eurostars / Grupo Hotusa",
+  "city": "Barcelona",
+  "level": "To review",
+  "department": "Other",
+  "employer_type": "Hotel chain",
+  "stars": "not confirmed",
+  "michelin": "not confirmed",
+  "luxury": false,
+  "group": 4,
+  "posted": "",
+  "url": "https://jobs.grupohotusa.com/job/Barcelona-Abogado-de-Expansi%C3%B3n-Apro-Barcelona/1366534857/",
+  "sources": [
+   "sitemap:jobs.grupohotusa.com"
+  ],
+  "links": [
+   "https://jobs.grupohotusa.com/job/Barcelona-Abogado-de-Expansi%C3%B3n-Apro-Barcelona/1366534857/"
+  ],
+  "first_seen": "2027-01-01",
+  "last_seen": "2027-01-01",
+  "status": "New"
+ },
+ {
+  "title": "BUSINESS DEVELOPER - MOROCCO AND EGIPT",
+  "company": "Eurostars / Grupo Hotusa",
+  "group_name": "Eurostars / Grupo Hotusa",
+  "city": "Barcelona",
+  "level": "To review",
+  "department": "Other",
+  "employer_type": "Hotel chain",
+  "stars": "not confirmed",
+  "michelin": "not confirmed",
+  "luxury": false,
+  "group": 4,
+  "posted": "",
+  "url": "https://jobs.grupohotusa.com/job/Barcelona-BUSINESS-DEVELOPER-MOROCCO-AND-EGIPT-Apro-Barcelona/1380100657/",
+  "sources": [
+   "sitemap:jobs.grupohotusa.com"
+  ],
+  "links": [
+   "https://jobs.grupohotusa.com/job/Barcelona-BUSINESS-DEVELOPER-MOROCCO-AND-EGIPT-Apro-Barcelona/1380100657/"
+  ],
+  "first_seen": "2027-01-01",
+  "last_seen": "2027-01-01",
+  "status": "New"
+ },
+ {
+  "title": "Business Developer - Mercado Italiano",
+  "company": "Eurostars / Grupo Hotusa",
+  "group_name": "Eurostars / Grupo Hotusa",
+  "city": "Barcelona",
+  "level": "To review",
+  "department": "Other",
+  "employer_type": "Hotel chain",
+  "stars": "not confirmed",
+  "michelin": "not confirmed",
+  "luxury": false,
+  "group": 4,
+  "posted": "",
+  "url": "https://jobs.grupohotusa.com/job/Barcelona-Business-Developer-Mercado-Italiano-Apro-Barcelona/1353712357/",
+  "sources": [
+   "sitemap:jobs.grupohotusa.com"
+  ],
+  "links": [
+   "https://jobs.grupohotusa.com/job/Barcelona-Business-Developer-Mercado-Italiano-Apro-Barcelona/1353712357/"
+  ],
+  "first_seen": "2027-01-01",
+  "last_seen": "2027-01-01",
+  "status": "New"
+ },
+ {
+  "title": "COMERCIAL DESARROLLO",
+  "company": "Eurostars / Grupo Hotusa",
+  "group_name": "Eurostars / Grupo Hotusa",
+  "city": "Barcelona",
+  "level": "To review",
+  "department": "Sales and marketing",
+  "employer_type": "Hotel chain",
+  "stars": "not confirmed",
+  "michelin": "not confirmed",
+  "luxury": false,
+  "group": 4,
+  "posted": "",
+  "url": "https://jobs.grupohotusa.com/job/Barcelona-COMERCIAL-DESARROLLO-Apro-Barcelona/1356154557/",
+  "sources": [
+   "sitemap:jobs.grupohotusa.com"
+  ],
+  "links": [
+   "https://jobs.grupohotusa.com/job/Barcelona-COMERCIAL-DESARROLLO-Apro-Barcelona/1356154557/"
+  ],
+  "first_seen": "2027-01-01",
+  "last_seen": "2027-01-01",
+  "status": "New"
+ },
+ {
+  "title": "COMERCIAL NACIONAL - CORPORATE",
+  "company": "Eurostars / Grupo Hotusa",
+  "group_name": "Eurostars / Grupo Hotusa",
+  "city": "Madrid",
+  "level": "To review",
+  "department": "Sales and marketing",
+  "employer_type": "Hotel chain",
+  "stars": "not confirmed",
+  "michelin": "not confirmed",
+  "luxury": false,
+  "group": 4,
+  "posted": "",
+  "url": "https://jobs.grupohotusa.com/job/Madrid-COMERCIAL-NACIONAL-CORPORATE-Apro-Madrid/1356189457/",
+  "sources": [
+   "sitemap:jobs.grupohotusa.com"
+  ],
+  "links": [
+   "https://jobs.grupohotusa.com/job/Madrid-COMERCIAL-NACIONAL-CORPORATE-Apro-Madrid/1356189457/"
+  ],
+  "first_seen": "2027-01-01",
+  "last_seen": "2027-01-01",
+  "status": "New"
+ },
+ {
+  "title": "COMERCIAL NACIONAL - CORPORATE (BCN)",
+  "company": "Eurostars / Grupo Hotusa",
+  "group_name": "Eurostars / Grupo Hotusa",
+  "city": "Barcelona",
+  "level": "To review",
+  "department": "Sales and marketing",
+  "employer_type": "Hotel chain",
+  "stars": "not confirmed",
+  "michelin": "not confirmed",
+  "luxury": false,
+  "group": 4,
+  "posted": "",
+  "url": "https://jobs.grupohotusa.com/job/Barcelona-COMERCIAL-NACIONAL-CORPORATE-%28BCN%29-Apro-Barcelona/1356815257/",
+  "sources": [
+   "sitemap:jobs.grupohotusa.com"
+  ],
+  "links": [
+   "https://jobs.grupohotusa.com/job/Barcelona-COMERCIAL-NACIONAL-CORPORATE-%28BCN%29-Apro-Barcelona/1356815257/"
+  ],
+  "first_seen": "2027-01-01",
+  "last_seen": "2027-01-01",
+  "status": "New"
+ },
+ {
+  "title": "COMERCIAL NACIONAL - MICE (BCN)",
+  "company": "Eurostars / Grupo Hotusa",
+  "group_name": "Eurostars / Grupo Hotusa",
+  "city": "Barcelona",
+  "level": "To review",
+  "department": "Events and banqueting",
+  "employer_type": "Hotel chain",
+  "stars": "not confirmed",
+  "michelin": "not confirmed",
+  "luxury": false,
+  "group": 4,
+  "posted": "",
+  "url": "https://jobs.grupohotusa.com/job/Barcelona-COMERCIAL-NACIONAL-MICE-%28BCN%29-Apro-Barcelona/1356192557/",
+  "sources": [
+   "sitemap:jobs.grupohotusa.com"
+  ],
+  "links": [
+   "https://jobs.grupohotusa.com/job/Barcelona-COMERCIAL-NACIONAL-MICE-%28BCN%29-Apro-Barcelona/1356192557/"
+  ],
+  "first_seen": "2027-01-01",
+  "last_seen": "2027-01-01",
+  "status": "New"
+ },
+ {
+  "title": "Comercial Desarrollo - KeyPartners",
+  "company": "Eurostars / Grupo Hotusa",
+  "group_name": "Eurostars / Grupo Hotusa",
+  "city": "Barcelona",
+  "level": "To review",
+  "department": "Sales and marketing",
+  "employer_type": "Hotel chain",
+  "stars": "not confirmed",
+  "michelin": "not confirmed",
+  "luxury": false,
+  "group": 4,
+  "posted": "",
+  "url": "https://jobs.grupohotusa.com/job/Barcelona-Comercial-Desarrollo-KeyPartners-Barc-Barcelona/1359718957/",
+  "sources": [
+   "sitemap:jobs.grupohotusa.com"
+  ],
+  "links": [
+   "https://jobs.grupohotusa.com/job/Barcelona-Comercial-Desarrollo-KeyPartners-Barc-Barcelona/1359718957/"
+  ],
+  "first_seen": "2027-01-01",
+  "last_seen": "2027-01-01",
+  "status": "New"
+ },
+ {
+  "title": "Comercial Nacional - Corporativo (Sevilla)",
+  "company": "Eurostars / Grupo Hotusa",
+  "group_name": "Eurostars / Grupo Hotusa",
+  "city": "Barcelona",
+  "level": "To review",
+  "department": "Sales and marketing",
+  "employer_type": "Hotel chain",
+  "stars": "not confirmed",
+  "michelin": "not confirmed",
+  "luxury": false,
+  "group": 4,
+  "posted": "",
+  "url": "https://jobs.grupohotusa.com/job/Barcelona-Comercial-Nacional-Corporativo-%28Sevilla%29-Apro-Barcelona/1373722357/",
+  "sources": [
+   "sitemap:jobs.grupohotusa.com"
+  ],
+  "links": [
+   "https://jobs.grupohotusa.com/job/Barcelona-Comercial-Nacional-Corporativo-%28Sevilla%29-Apro-Barcelona/1373722357/"
+  ],
+  "first_seen": "2027-01-01",
+  "last_seen": "2027-01-01",
+  "status": "New"
+ },
+ {
+  "title": "Coordinador/a de Grupos - Eurostars Grand Marina 5*",
+  "company": "Eurostars / Grupo Hotusa",
+  "group_name": "Eurostars / Grupo Hotusa",
+  "city": "Barcelona",
+  "level": "To review",
+  "department": "Other",
+  "employer_type": "Hotel chain",
+  "stars": "not confirmed",
+  "michelin": "not confirmed",
+  "luxury": false,
+  "group": 4,
+  "posted": "",
+  "url": "https://jobs.grupohotusa.com/job/Barcelona-Coordinadora-de-Grupos-Eurostars-Grand-Marina-5-Barc-Barcelona/1375862757/",
+  "sources": [
+   "sitemap:jobs.grupohotusa.com"
+  ],
+  "links": [
+   "https://jobs.grupohotusa.com/job/Barcelona-Coordinadora-de-Grupos-Eurostars-Grand-Marina-5-Barc-Barcelona/1375862757/"
+  ],
+  "first_seen": "2027-01-01",
+  "last_seen": "2027-01-01",
+  "status": "New"
+ },
+ {
+  "title": "DELINEANTE INTERIORSTA JUNIOR",
+  "company": "Eurostars / Grupo Hotusa",
+  "group_name": "Eurostars / Grupo Hotusa",
+  "city": "Barcelona",
+  "level": "To review",
+  "department": "Other",
+  "employer_type": "Hotel chain",
+  "stars": "not confirmed",
+  "michelin": "not confirmed",
+  "luxury": false,
+  "group": 4,
+  "posted": "",
+  "url": "https://jobs.grupohotusa.com/job/Barcelona-DELINEANTE-INTERIORSTA-JUNIOR-Apro-Barcelona/1378592057/",
+  "sources": [
+   "sitemap:jobs.grupohotusa.com"
+  ],
+  "links": [
+   "https://jobs.grupohotusa.com/job/Barcelona-DELINEANTE-INTERIORSTA-JUNIOR-Apro-Barcelona/1378592057/"
+  ],
+  "first_seen": "2027-01-01",
+  "last_seen": "2027-01-01",
+  "status": "New"
+ },
+ {
+  "title": "Hotel Revenue MICE - Madrid",
+  "company": "Eurostars / Grupo Hotusa",
+  "group_name": "Eurostars / Grupo Hotusa",
+  "city": "Madrid",
+  "level": "To review",
+  "department": "Events and banqueting",
+  "employer_type": "Hotel chain",
+  "stars": "not confirmed",
+  "michelin": "not confirmed",
+  "luxury": false,
+  "group": 4,
+  "posted": "",
+  "url": "https://jobs.grupohotusa.com/job/Madrid-Hotel-Revenue-MICE-Madrid-Madr-Madrid/810356302/",
+  "sources": [
+   "sitemap:jobs.grupohotusa.com"
+  ],
+  "links": [
+   "https://jobs.grupohotusa.com/job/Madrid-Hotel-Revenue-MICE-Madrid-Madr-Madrid/810356302/"
+  ],
+  "first_seen": "2027-01-01",
+  "last_seen": "2027-01-01",
+  "status": "New"
+ },
+ {
+  "title": "INTERIORISTA SENIOR",
+  "company": "Eurostars / Grupo Hotusa",
+  "group_name": "Eurostars / Grupo Hotusa",
+  "city": "Barcelona",
+  "level": "To review",
+  "department": "Other",
+  "employer_type": "Hotel chain",
+  "stars": "not confirmed",
+  "michelin": "not confirmed",
+  "luxury": false,
+  "group": 4,
+  "posted": "",
+  "url": "https://jobs.grupohotusa.com/job/Barcelona-INTERIORISTA-SENIOR-Apro-Barcelona/1374050457/",
+  "sources": [
+   "sitemap:jobs.grupohotusa.com"
+  ],
+  "links": [
+   "https://jobs.grupohotusa.com/job/Barcelona-INTERIORISTA-SENIOR-Apro-Barcelona/1374050457/"
+  ],
+  "first_seen": "2027-01-01",
+  "last_seen": "2027-01-01",
+  "status": "New"
+ },
+ {
+  "title": "Night Audit Eurostars Hotel Company - Barcelona",
+  "company": "Eurostars / Grupo Hotusa",
+  "group_name": "Eurostars / Grupo Hotusa",
+  "city": "Barcelona",
+  "level": "To review",
+  "department": "Operations and general management",
+  "employer_type": "Hotel chain",
+  "stars": "not confirmed",
+  "michelin": "not confirmed",
+  "luxury": false,
+  "group": 4,
+  "posted": "",
+  "url": "https://jobs.grupohotusa.com/job/Barcelona-Night-Audit-Eurostars-Hotel-Company-Barcelona-Barc-Barcelona/1376578157/",
+  "sources": [
+   "sitemap:jobs.grupohotusa.com"
+  ],
+  "links": [
+   "https://jobs.grupohotusa.com/job/Barcelona-Night-Audit-Eurostars-Hotel-Company-Barcelona-Barc-Barcelona/1376578157/"
+  ],
+  "first_seen": "2027-01-01",
+  "last_seen": "2027-01-01",
+  "status": "New"
+ },
+ {
+  "title": "PROJECT MANAGER",
+  "company": "Eurostars / Grupo Hotusa",
+  "group_name": "Eurostars / Grupo Hotusa",
+  "city": "Barcelona",
+  "level": "To review",
+  "department": "Other",
+  "employer_type": "Hotel chain",
+  "stars": "not confirmed",
+  "michelin": "not confirmed",
+  "luxury": false,
+  "group": 4,
+  "posted": "",
+  "url": "https://jobs.grupohotusa.com/job/Barcelona-PROJECT-MANAGER-Apro-Barcelona/1366542957/",
+  "sources": [
+   "sitemap:jobs.grupohotusa.com"
+  ],
+  "links": [
+   "https://jobs.grupohotusa.com/job/Barcelona-PROJECT-MANAGER-Apro-Barcelona/1366542957/"
+  ],
+  "first_seen": "2027-01-01",
+  "last_seen": "2027-01-01",
+  "status": "New"
+ },
+ {
+  "title": "PROJECT MANAGER OBRAS",
+  "company": "Eurostars / Grupo Hotusa",
+  "group_name": "Eurostars / Grupo Hotusa",
+  "city": "Barcelona",
+  "level": "To review",
+  "department": "Other",
+  "employer_type": "Hotel chain",
+  "stars": "not confirmed",
+  "michelin": "not confirmed",
+  "luxury": false,
+  "group": 4,
+  "posted": "",
+  "url": "https://jobs.grupohotusa.com/job/Barcelona-PROJECT-MANAGER-OBRAS-Apro-Barcelona/1363598657/",
+  "sources": [
+   "sitemap:jobs.grupohotusa.com"
+  ],
+  "links": [
+   "https://jobs.grupohotusa.com/job/Barcelona-PROJECT-MANAGER-OBRAS-Apro-Barcelona/1363598657/"
+  ],
+  "first_seen": "2027-01-01",
+  "last_seen": "2027-01-01",
+  "status": "New"
+ },
+ {
+  "title": "Project Manager Expansión y Aperturas",
+  "company": "Eurostars / Grupo Hotusa",
+  "group_name": "Eurostars / Grupo Hotusa",
+  "city": "Madrid",
+  "level": "To review",
+  "department": "Other",
+  "employer_type": "Hotel chain",
+  "stars": "not confirmed",
+  "michelin": "not confirmed",
+  "luxury": false,
+  "group": 4,
+  "posted": "",
+  "url": "https://jobs.grupohotusa.com/job/Madrid-Project-Manager-Expansi%C3%B3n-y-Aperturas-Apro-Madrid/1378387057/",
+  "sources": [
+   "sitemap:jobs.grupohotusa.com"
+  ],
+  "links": [
+   "https://jobs.grupohotusa.com/job/Madrid-Project-Manager-Expansi%C3%B3n-y-Aperturas-Apro-Madrid/1378387057/"
+  ],
+  "first_seen": "2027-01-01",
+  "last_seen": "2027-01-01",
+  "status": "New"
+ },
+ {
+  "title": "Un/a Especialista de Subvenciones",
+  "company": "Eurostars / Grupo Hotusa",
+  "group_name": "Eurostars / Grupo Hotusa",
+  "city": "Barcelona",
+  "level": "To review",
+  "department": "Other",
+  "employer_type": "Hotel chain",
+  "stars": "not confirmed",
+  "michelin": "not confirmed",
+  "luxury": false,
+  "group": 4,
+  "posted": "",
+  "url": "https://jobs.grupohotusa.com/job/Barcelona-Una-Especialista-de-Subvenciones-Apro-Barcelona/1378246157/",
+  "sources": [
+   "sitemap:jobs.grupohotusa.com"
+  ],
+  "links": [
+   "https://jobs.grupohotusa.com/job/Barcelona-Una-Especialista-de-Subvenciones-Apro-Barcelona/1378246157/"
+  ],
+  "first_seen": "2027-01-01",
+  "last_seen": "2027-01-01",
+  "status": "New"
+ },
+ {
+  "title": "¿Quieres trabajar con nosotros? Aplica aquí",
+  "company": "Evenia Hotels",
+  "group_name": "Evenia Hotels",
+  "city": "Barcelona",
+  "level": "To review",
+  "department": "Other",
+  "employer_type": "Hotel chain",
+  "stars": "not confirmed",
+  "michelin": "not confirmed",
+  "luxury": false,
+  "group": 4,
+  "posted": "2024-10-09T16:42:46+02:00",
+  "url": "https://trabajaconnosotros.eveniahotels.com/jobs/unete-al-equipo-6fbda145-2ec5-40b8-a7f7-4ee1bedbfce5",
+  "sources": [
+   "links:evenia"
+  ],
+  "links": [
+   "https://trabajaconnosotros.eveniahotels.com/jobs/unete-al-equipo-6fbda145-2ec5-40b8-a7f7-4ee1bedbfce5"
+  ],
+  "first_seen": "2027-01-01",
+  "last_seen": "2027-01-01",
+  "status": "New"
+ },
+ {
+  "title": "Encargado/a de Turno - BARCELONA",
+  "company": "Five Guys España",
+  "group_name": "Five Guys España",
+  "city": "Barcelona",
+  "level": "To review",
+  "department": "F&B and restaurants",
+  "employer_type": "Restaurant chain",
+  "stars": "not confirmed",
+  "michelin": "not confirmed",
+  "luxury": false,
+  "group": 4,
+  "posted": "Mon, 14 Dec 2026 14:57:37",
+  "url": "https://empleo.fiveguys.es/jobs/8883588-encargado-a-de-turno-barcelona",
+  "sources": [
+   "teamtailor:empleo.fiveguys.es"
+  ],
+  "links": [
+   "https://empleo.fiveguys.es/jobs/8883588-encargado-a-de-turno-barcelona"
+  ],
+  "first_seen": "2027-01-01",
+  "last_seen": "2027-01-01",
+  "status": "New"
+ },
+ {
+  "title": "Encargado/a de turno de Restaurante - MADRID",
+  "company": "Five Guys España",
+  "group_name": "Five Guys España",
+  "city": "Madrid",
+  "level": "To review",
+  "department": "F&B and restaurants",
+  "employer_type": "Restaurant chain",
+  "stars": "not confirmed",
+  "michelin": "not confirmed",
+  "luxury": false,
+  "group": 4,
+  "posted": "Tue, 06 Oct 2026 17:09:20",
+  "url": "https://empleo.fiveguys.es/jobs/8507358-encargado-a-de-turno-de-restaurante-madrid",
+  "sources": [
+   "teamtailor:empleo.fiveguys.es"
+  ],
+  "links": [
+   "https://empleo.fiveguys.es/jobs/8507358-encargado-a-de-turno-de-restaurante-madrid"
+  ],
+  "first_seen": "2027-01-01",
+  "last_seen": "2027-01-01",
+  "status": "New"
+ },
+ {
+  "title": "Encargado/a de turno de Restaurante - POZUELO",
+  "company": "Five Guys España",
+  "group_name": "Five Guys España",
+  "city": "Madrid",
+  "level": "To review",
+  "department": "F&B and restaurants",
+  "employer_type": "Restaurant chain",
+  "stars": "not confirmed",
+  "michelin": "not confirmed",
+  "luxury": false,
+  "group": 4,
+  "posted": "Mon, 16 Nov 2026 13:00:06",
+  "url": "https://empleo.fiveguys.es/jobs/8747726-encargado-a-de-turno-de-restaurante-pozuelo",
+  "sources": [
+   "teamtailor:empleo.fiveguys.es"
+  ],
+  "links": [
+   "https://empleo.fiveguys.es/jobs/8747726-encargado-a-de-turno-de-restaurante-pozuelo"
+  ],
+  "first_seen": "2027-01-01",
+  "last_seen": "2027-01-01",
+  "status": "New"
+ },
+ {
+  "title": "Talent Partner",
+  "company": "Five Guys España",
+  "group_name": "Five Guys España",
+  "city": "Barcelona",
+  "level": "To review",
+  "department": "HR and training",
+  "employer_type": "Restaurant chain",
+  "stars": "not confirmed",
+  "michelin": "not confirmed",
+  "luxury": false,
+  "group": 4,
+  "posted": "Fri, 04 Dec 2026 09:51:29",
+  "url": "https://empleo.fiveguys.es/jobs/8840990-talent-partner",
+  "sources": [
+   "teamtailor:empleo.fiveguys.es"
+  ],
+  "links": [
+   "https://empleo.fiveguys.es/jobs/8840990-talent-partner"
   ],
   "first_seen": "2027-01-01",
   "last_seen": "2027-01-01",
@@ -1100,6 +2492,390 @@
   ],
   "links": [
    "https://leonardo-hotels.viterbit.site/generalista-rr-hh-QXeAJ8WUoVlc/"
+  ],
+  "first_seen": "2027-01-01",
+  "last_seen": "2027-01-01",
+  "status": "New"
+ },
+ {
+  "title": "Breakfast Operations Assistant 18 horas/semana",
+  "company": "Líbere Hospitality",
+  "group_name": "Líbere Hospitality",
+  "city": "Madrid",
+  "level": "To review",
+  "department": "F&B and restaurants",
+  "employer_type": "Serviced apartments",
+  "stars": "not confirmed",
+  "michelin": "not confirmed",
+  "luxury": false,
+  "group": 4,
+  "posted": "Thu, 15 Oct 2026 12:21:27",
+  "url": "https://alliron.teamtailor.com/jobs/8551102-breakfast-operations-assistant-18-horas-semana",
+  "sources": [
+   "teamtailor:alliron"
+  ],
+  "links": [
+   "https://alliron.teamtailor.com/jobs/8551102-breakfast-operations-assistant-18-horas-semana"
+  ],
+  "first_seen": "2027-01-01",
+  "last_seen": "2027-01-01",
+  "status": "New"
+ },
+ {
+  "title": "Ambassador (Bellhop) - W Barcelona",
+  "company": "Marriott (W, EDITION, Hotel Arts, Palace, AC...)",
+  "group_name": "Marriott (W, EDITION, Hotel Arts, Palace, AC...)",
+  "city": "Barcelona",
+  "level": "To review",
+  "department": "Other",
+  "employer_type": "Hotel chain",
+  "stars": "not confirmed",
+  "michelin": "not confirmed",
+  "luxury": false,
+  "group": 4,
+  "posted": "2027-01-01T11:43:59.24953",
+  "url": "https://careers.marriott.com/ambassador-bellhop-w-barcelona/job/P1-7796006-0",
+  "sources": [
+   "sitemap:careers.marriott.com"
+  ],
+  "links": [
+   "https://careers.marriott.com/ambassador-bellhop-w-barcelona/job/P1-7796006-0"
+  ],
+  "first_seen": "2027-01-01",
+  "last_seen": "2027-01-01",
+  "status": "New"
+ },
+ {
+  "title": "Catering Sales Coordinator - The Madrid EDITION",
+  "company": "Marriott (W, EDITION, Hotel Arts, Palace, AC...)",
+  "group_name": "Marriott (W, EDITION, Hotel Arts, Palace, AC...)",
+  "city": "Madrid",
+  "level": "To review",
+  "department": "Events and banqueting",
+  "employer_type": "Hotel chain",
+  "stars": "not confirmed",
+  "michelin": "not confirmed",
+  "luxury": false,
+  "group": 4,
+  "posted": "2026-12-21T11:52:20.61907",
+  "url": "https://careers.marriott.com/catering-sales-coordinator-the-madrid-edition/job/P1-7991343-0",
+  "sources": [
+   "sitemap:careers.marriott.com"
+  ],
+  "links": [
+   "https://careers.marriott.com/catering-sales-coordinator-the-madrid-edition/job/P1-7991343-0"
+  ],
+  "first_seen": "2027-01-01",
+  "last_seen": "2027-01-01",
+  "status": "New"
+ },
+ {
+  "title": "Florist - Hotel Arts Barcelona",
+  "company": "Marriott (W, EDITION, Hotel Arts, Palace, AC...)",
+  "group_name": "Marriott (W, EDITION, Hotel Arts, Palace, AC...)",
+  "city": "Barcelona",
+  "level": "To review",
+  "department": "Operations and general management",
+  "employer_type": "Hotel chain",
+  "stars": "not confirmed",
+  "michelin": "not confirmed",
+  "luxury": false,
+  "group": 4,
+  "posted": "2026-12-08T23:45:53.49109",
+  "url": "https://careers.marriott.com/florist-hotel-arts-barcelona/job/P1-7880960-0",
+  "sources": [
+   "sitemap:careers.marriott.com"
+  ],
+  "links": [
+   "https://careers.marriott.com/florist-hotel-arts-barcelona/job/P1-7880960-0"
+  ],
+  "first_seen": "2027-01-01",
+  "last_seen": "2027-01-01",
+  "status": "New"
+ },
+ {
+  "title": "Guest Experience Expert - Renaissance Barcelona",
+  "company": "Marriott (W, EDITION, Hotel Arts, Palace, AC...)",
+  "group_name": "Marriott (W, EDITION, Hotel Arts, Palace, AC...)",
+  "city": "Barcelona",
+  "level": "To review",
+  "department": "Front office and guest relations",
+  "employer_type": "Hotel chain",
+  "stars": "not confirmed",
+  "michelin": "not confirmed",
+  "luxury": false,
+  "group": 4,
+  "posted": "2026-12-31T11:46:51.43990",
+  "url": "https://careers.marriott.com/guest-experience-expert-renaissance-barcelona/job/P1-8047623-0",
+  "sources": [
+   "sitemap:careers.marriott.com"
+  ],
+  "links": [
+   "https://careers.marriott.com/guest-experience-expert-renaissance-barcelona/job/P1-8047623-0"
+  ],
+  "first_seen": "2027-01-01",
+  "last_seen": "2027-01-01",
+  "status": "New"
+ },
+ {
+  "title": "Maintenance - Hotel Arts Barcelona",
+  "company": "Marriott (W, EDITION, Hotel Arts, Palace, AC...)",
+  "group_name": "Marriott (W, EDITION, Hotel Arts, Palace, AC...)",
+  "city": "Barcelona",
+  "level": "To review",
+  "department": "Engineering and quality",
+  "employer_type": "Hotel chain",
+  "stars": "not confirmed",
+  "michelin": "not confirmed",
+  "luxury": false,
+  "group": 4,
+  "posted": "2026-12-28T19:44:00.94603",
+  "url": "https://careers.marriott.com/maintenance-hotel-arts-barcelona/job/P1-8031434-0",
+  "sources": [
+   "sitemap:careers.marriott.com"
+  ],
+  "links": [
+   "https://careers.marriott.com/maintenance-hotel-arts-barcelona/job/P1-8031434-0"
+  ],
+  "first_seen": "2027-01-01",
+  "last_seen": "2027-01-01",
+  "status": "New"
+ },
+ {
+  "title": "Mgr-Sales I - Renaissance Barcelona",
+  "company": "Marriott (W, EDITION, Hotel Arts, Palace, AC...)",
+  "group_name": "Marriott (W, EDITION, Hotel Arts, Palace, AC...)",
+  "city": "Barcelona",
+  "level": "To review",
+  "department": "Sales and marketing",
+  "employer_type": "Hotel chain",
+  "stars": "not confirmed",
+  "michelin": "not confirmed",
+  "luxury": false,
+  "group": 4,
+  "posted": "2026-12-21T11:52:35.40183",
+  "url": "https://careers.marriott.com/mgr-sales-i-renaissance-barcelona/job/P1-7924083-0",
+  "sources": [
+   "sitemap:careers.marriott.com"
+  ],
+  "links": [
+   "https://careers.marriott.com/mgr-sales-i-renaissance-barcelona/job/P1-7924083-0"
+  ],
+  "first_seen": "2027-01-01",
+  "last_seen": "2027-01-01",
+  "status": "New"
+ },
+ {
+  "title": "Sales Executive - Renaissance Barcelona",
+  "company": "Marriott (W, EDITION, Hotel Arts, Palace, AC...)",
+  "group_name": "Marriott (W, EDITION, Hotel Arts, Palace, AC...)",
+  "city": "Barcelona",
+  "level": "To review",
+  "department": "Sales and marketing",
+  "employer_type": "Hotel chain",
+  "stars": "not confirmed",
+  "michelin": "not confirmed",
+  "luxury": false,
+  "group": 4,
+  "posted": "2026-12-21T11:52:26.24303",
+  "url": "https://careers.marriott.com/sales-executive-renaissance-barcelona/job/P1-7923999-0",
+  "sources": [
+   "sitemap:careers.marriott.com"
+  ],
+  "links": [
+   "https://careers.marriott.com/sales-executive-renaissance-barcelona/job/P1-7923999-0"
+  ],
+  "first_seen": "2027-01-01",
+  "last_seen": "2027-01-01",
+  "status": "New"
+ },
+ {
+  "title": "W Insider Coordinator (Guest relations) - W Barcelona",
+  "company": "Marriott (W, EDITION, Hotel Arts, Palace, AC...)",
+  "group_name": "Marriott (W, EDITION, Hotel Arts, Palace, AC...)",
+  "city": "Barcelona",
+  "level": "To review",
+  "department": "Front office and guest relations",
+  "employer_type": "Hotel chain",
+  "stars": "not confirmed",
+  "michelin": "not confirmed",
+  "luxury": false,
+  "group": 4,
+  "posted": "2026-12-15T19:43:00.93040",
+  "url": "https://careers.marriott.com/w-insider-coordinator-guest-relations-w-barcelona/job/P1-7955083-0",
+  "sources": [
+   "sitemap:careers.marriott.com"
+  ],
+  "links": [
+   "https://careers.marriott.com/w-insider-coordinator-guest-relations-w-barcelona/job/P1-7955083-0"
+  ],
+  "first_seen": "2027-01-01",
+  "last_seen": "2027-01-01",
+  "status": "New"
+ },
+ {
+  "title": "Concierge - Torre Melina A Gran Meliá Hotel",
+  "company": "Meliá (Gran Meliá, ME, Meliá, INNSiDE)",
+  "group_name": "Meliá (Gran Meliá, ME, Meliá, INNSiDE)",
+  "city": "Barcelona",
+  "level": "To review",
+  "department": "Front office and guest relations",
+  "employer_type": "Hotel chain",
+  "stars": "not confirmed",
+  "michelin": "not confirmed",
+  "luxury": false,
+  "group": 4,
+  "posted": "",
+  "url": "https://careers.melia.com/job/Barcelona-Concierge-Torre-Melina-A-Gran-Meli%C3%A1-Hotel/1370975433/",
+  "sources": [
+   "sitemap:careers.melia.com"
+  ],
+  "links": [
+   "https://careers.melia.com/job/Barcelona-Concierge-Torre-Melina-A-Gran-Meli%C3%A1-Hotel/1370975433/"
+  ],
+  "first_seen": "2027-01-01",
+  "last_seen": "2027-01-01",
+  "status": "New"
+ },
+ {
+  "title": "Customer Experience Area Madrid",
+  "company": "Meliá (Gran Meliá, ME, Meliá, INNSiDE)",
+  "group_name": "Meliá (Gran Meliá, ME, Meliá, INNSiDE)",
+  "city": "Madrid",
+  "level": "To review",
+  "department": "Other",
+  "employer_type": "Hotel chain",
+  "stars": "not confirmed",
+  "michelin": "not confirmed",
+  "luxury": false,
+  "group": 4,
+  "posted": "",
+  "url": "https://careers.melia.com/job/Madrid-Customer-Experience-Area-Madrid/1422180033/",
+  "sources": [
+   "sitemap:careers.melia.com"
+  ],
+  "links": [
+   "https://careers.melia.com/job/Madrid-Customer-Experience-Area-Madrid/1422180033/"
+  ],
+  "first_seen": "2027-01-01",
+  "last_seen": "2027-01-01",
+  "status": "New"
+ },
+ {
+  "title": "Groups and Events Coordinator - Innside Valdebebas",
+  "company": "Meliá (Gran Meliá, ME, Meliá, INNSiDE)",
+  "group_name": "Meliá (Gran Meliá, ME, Meliá, INNSiDE)",
+  "city": "Madrid",
+  "level": "To review",
+  "department": "Events and banqueting",
+  "employer_type": "Hotel chain",
+  "stars": "not confirmed",
+  "michelin": "not confirmed",
+  "luxury": false,
+  "group": 4,
+  "posted": "",
+  "url": "https://careers.melia.com/job/Madrid-Groups-and-Events-Coordinator-Innside-Valdebebas/1463555833/",
+  "sources": [
+   "sitemap:careers.melia.com"
+  ],
+  "links": [
+   "https://careers.melia.com/job/Madrid-Groups-and-Events-Coordinator-Innside-Valdebebas/1463555833/"
+  ],
+  "first_seen": "2027-01-01",
+  "last_seen": "2027-01-01",
+  "status": "New"
+ },
+ {
+  "title": "Housekeeper - Meliá Castilla",
+  "company": "Meliá (Gran Meliá, ME, Meliá, INNSiDE)",
+  "group_name": "Meliá (Gran Meliá, ME, Meliá, INNSiDE)",
+  "city": "Madrid",
+  "level": "To review",
+  "department": "Housekeeping",
+  "employer_type": "Hotel chain",
+  "stars": "not confirmed",
+  "michelin": "not confirmed",
+  "luxury": false,
+  "group": 4,
+  "posted": "",
+  "url": "https://careers.melia.com/job/Madrid-Housekeeper-Meli%C3%A1-Castilla/1444222333/",
+  "sources": [
+   "sitemap:careers.melia.com"
+  ],
+  "links": [
+   "https://careers.melia.com/job/Madrid-Housekeeper-Meli%C3%A1-Castilla/1444222333/"
+  ],
+  "first_seen": "2027-01-01",
+  "last_seen": "2027-01-01",
+  "status": "New"
+ },
+ {
+  "title": "Payroll Coordinator - Centro de Operaciones de Madrid",
+  "company": "Meliá (Gran Meliá, ME, Meliá, INNSiDE)",
+  "group_name": "Meliá (Gran Meliá, ME, Meliá, INNSiDE)",
+  "city": "Madrid",
+  "level": "To review",
+  "department": "Operations and general management",
+  "employer_type": "Hotel chain",
+  "stars": "not confirmed",
+  "michelin": "not confirmed",
+  "luxury": false,
+  "group": 4,
+  "posted": "",
+  "url": "https://careers.melia.com/job/Madrid-Payroll-Coordinator-Centro-de-Operaciones-de-Madrid/1468982733/",
+  "sources": [
+   "sitemap:careers.melia.com"
+  ],
+  "links": [
+   "https://careers.melia.com/job/Madrid-Payroll-Coordinator-Centro-de-Operaciones-de-Madrid/1468982733/"
+  ],
+  "first_seen": "2027-01-01",
+  "last_seen": "2027-01-01",
+  "status": "New"
+ },
+ {
+  "title": "SALES ADVISOR - CLUB BY MELIA CASA DE LAS ARTES",
+  "company": "Meliá (Gran Meliá, ME, Meliá, INNSiDE)",
+  "group_name": "Meliá (Gran Meliá, ME, Meliá, INNSiDE)",
+  "city": "Madrid",
+  "level": "To review",
+  "department": "Sales and marketing",
+  "employer_type": "Hotel chain",
+  "stars": "not confirmed",
+  "michelin": "not confirmed",
+  "luxury": false,
+  "group": 4,
+  "posted": "",
+  "url": "https://careers.melia.com/job/Madrid-SALES-ADVISOR-CLUB-BY-MELIA-CASA-DE-LAS-ARTES/1462589833/",
+  "sources": [
+   "sitemap:careers.melia.com"
+  ],
+  "links": [
+   "https://careers.melia.com/job/Madrid-SALES-ADVISOR-CLUB-BY-MELIA-CASA-DE-LAS-ARTES/1462589833/"
+  ],
+  "first_seen": "2027-01-01",
+  "last_seen": "2027-01-01",
+  "status": "New"
+ },
+ {
+  "title": "Fisioterapeuta",
+  "company": "Metropolitan clubs",
+  "group_name": "Metropolitan clubs",
+  "city": "Barcelona",
+  "level": "To review",
+  "department": "Other",
+  "employer_type": "Wellness club",
+  "stars": "not confirmed",
+  "michelin": "not confirmed",
+  "luxury": false,
+  "group": 4,
+  "posted": "",
+  "url": "https://jobs.clubmetropolitan.com/oferta/fisioterapeuta-metropolitan-barcelona/",
+  "sources": [
+   "sitemap:jobs.clubmetropolitan.com"
+  ],
+  "links": [
+   "https://jobs.clubmetropolitan.com/oferta/fisioterapeuta-metropolitan-barcelona/"
   ],
   "first_seen": "2027-01-01",
   "last_seen": "2027-01-01",
@@ -1309,7 +3085,7 @@
   "michelin": "not confirmed",
   "luxury": false,
   "group": 4,
-  "posted": "2026-12-27",
+  "posted": "2026-12-28",
   "url": "https://gruposibuya.viterbit.site/responsable-de-turno-sibuya-pozuelo-Liw_6a152HRk/",
   "sources": [
    "viterbit:gruposibuya"
@@ -1333,7 +3109,7 @@
   "michelin": "not confirmed",
   "luxury": false,
   "group": 4,
-  "posted": "2026-12-14",
+  "posted": "2026-12-15",
   "url": "https://tierra-burritos.viterbit.site/encargado-a-de-turno-tierra-burrito-pozuelo-UlC2WLLIPAxJ/",
   "sources": [
    "viterbit:tierra-burritos"
@@ -1460,6 +3236,54 @@
   ],
   "links": [
    "https://wingspain.teamtailor.com/jobs/7084569-responsable-de-turno-madrugadas-madrid"
+  ],
+  "first_seen": "2027-01-01",
+  "last_seen": "2027-01-01",
+  "status": "New"
+ },
+ {
+  "title": "MICE Sales Specialist (Cluster)",
+  "company": "Único Hotels",
+  "group_name": "Único Hotels",
+  "city": "Barcelona",
+  "level": "To review",
+  "department": "Events and banqueting",
+  "employer_type": "Hotel",
+  "stars": "not confirmed",
+  "michelin": "not confirmed",
+  "luxury": false,
+  "group": 4,
+  "posted": "Tue, 10 Nov 2026 12:47:23",
+  "url": "https://careers.unicohotels.com/jobs/8697468-mice-sales-specialist-cluster",
+  "sources": [
+   "teamtailor:careers.unicohotels.com"
+  ],
+  "links": [
+   "https://careers.unicohotels.com/jobs/8697468-mice-sales-specialist-cluster"
+  ],
+  "first_seen": "2027-01-01",
+  "last_seen": "2027-01-01",
+  "status": "New"
+ },
+ {
+  "title": "Project Manager | Jefe/a de Proyectos",
+  "company": "Único Hotels",
+  "group_name": "Único Hotels",
+  "city": "Barcelona",
+  "level": "To review",
+  "department": "Other",
+  "employer_type": "Hotel",
+  "stars": "not confirmed",
+  "michelin": "not confirmed",
+  "luxury": false,
+  "group": 4,
+  "posted": "Thu, 24 Dec 2026 11:06:36",
+  "url": "https://careers.unicohotels.com/jobs/8944061-project-manager-jefe-a-de-proyectos",
+  "sources": [
+   "teamtailor:careers.unicohotels.com"
+  ],
+  "links": [
+   "https://careers.unicohotels.com/jobs/8944061-project-manager-jefe-a-de-proyectos"
   ],
   "first_seen": "2027-01-01",
   "last_seen": "2027-01-01",

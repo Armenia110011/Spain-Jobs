@@ -1,34 +1,22 @@
 {
- "finished": "2027-01-01 16:02",
+ "finished": "2027-01-01 16:04",
  "started_by": "push",
- "connected": 34,
+ "connected": 45,
  "failed": [
-  {
-   "name": "Wecamp",
-   "source": "factorial:wecamp",
-   "error": "site answered with error 404",
-   "blocked": false
-  },
-  {
-   "name": "RIU Hotels & Resorts",
-   "source": "sitemap:jobs.riu.com",
-   "error": "ValueError: site map lists no Madrid or Barcelona job pages the bot can recognise",
-   "blocked": false
-  },
   {
    "name": "Barceló Hotel Group",
    "source": "sitemap:barcelo.wd3.myworkdayjobs.com",
    "error": "the site would not show its rules for bots today (answer 429)",
    "blocked": true
+  },
+  {
+   "name": "Grupo Tragaluz",
+   "source": "links:tragaluz",
+   "error": "ValueError: 1 of 1 job pages could not be understood",
+   "blocked": false
   }
  ],
  "check_yourself": [
-  {
-   "name": "Accor",
-   "type": "Hotel chain",
-   "check_yourself": "https://careers.accor.com",
-   "why": "its job system tells bots to stay out"
-  },
   {
    "name": "Radisson Hotel Group",
    "type": "Hotel chain",
@@ -60,12 +48,6 @@
    "why": "the site refuses to show its rules for bots, so the bot stays out"
   },
   {
-   "name": "Marriott",
-   "type": "Hotel chain",
-   "check_yourself": "https://careers.marriott.com",
-   "why": "job addresses do not show the city; needs its own reader"
-  },
-  {
    "name": "Derby Hotels (Claris, Urban, Villa Real)",
    "type": "Hotel chain",
    "check_yourself": "https://derbyhotels.epreselec.com/Ofertas/Ofertas.aspx",
@@ -88,6 +70,24 @@
    "type": "Hotel chain",
    "check_yourself": "https://jobs.hilton.com",
    "why": "its site map does not list the jobs"
+  },
+  {
+   "name": "RIU Hotels & Resorts",
+   "type": "Hotel chain",
+   "check_yourself": "https://jobs.riu.com",
+   "why": "the bot cannot see which jobs are in Madrid or Barcelona"
+  },
+  {
+   "name": "Hyatt",
+   "type": "Hotel chain",
+   "check_yourself": "https://careers.hyatt.com",
+   "why": "the site refuses bots"
+  },
+  {
+   "name": "IHG (InterContinental, Kimpton)",
+   "type": "Hotel chain",
+   "check_yourself": "https://careers.ihg.com",
+   "why": "the site refuses bots"
   }
  ],
  "read": {
@@ -124,15 +124,26 @@
   "viterbit:gruposibuya": 8,
   "factorial:enrique-tomas": 14,
   "factorial:superchulo-hosteleria-s-l": 0,
-  "recruitee:odysseyhotelgroup": 39
+  "recruitee:odysseyhotelgroup": 39,
+  "sitemap:careers.marriott.com": 12,
+  "sitemap:careers.accor.com": 10,
+  "sitemap:careers.melia.com": 23,
+  "sitemap:jobs.grupohotusa.com": 38,
+  "teamtailor:careers.unicohotels.com": 6,
+  "teamtailor:jobs.bigmammagroup.com": 78,
+  "teamtailor:empleo.fiveguys.es": 21,
+  "teamtailor:alliron": 5,
+  "sitemap:jobs.clubmetropolitan.com": 1,
+  "links:yurbban": 20,
+  "links:evenia": 4
  },
- "open": 61,
- "new": 61,
+ "open": 137,
+ "new": 137,
  "closed_today": 0,
  "groups": {
-  "Best match": 2,
-  "Other F&B management": 7,
-  "All other departments": 26,
-  "To review": 26
+  "Best match": 5,
+  "Other F&B management": 13,
+  "All other departments": 46,
+  "To review": 73
  }
 }
