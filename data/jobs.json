@@ -375,6 +375,31 @@
   "status": "New"
  },
  {
+  "title": "Director/a de Local",
+  "company": "Green's",
+  "group_name": "Green's",
+  "city": "Barcelona",
+  "level": "Director",
+  "department": "F&B and restaurants",
+  "employer_type": "Restaurant",
+  "stars": "not confirmed",
+  "michelin": "not confirmed",
+  "luxury": false,
+  "group": 2,
+  "posted": "",
+  "place": "",
+  "url": "https://www.restaurantegreens.com/trabaja-con-nosotros/",
+  "sources": [
+   "page:https://www.restaurantegreens.com/trabaja-con-nosotros/"
+  ],
+  "links": [
+   "https://www.restaurantegreens.com/trabaja-con-nosotros/"
+  ],
+  "first_seen": "2027-01-01",
+  "last_seen": "2027-01-01",
+  "status": "New"
+ },
+ {
   "title": "Jefe de sala / encargados",
   "company": "Grupo ConFuego (Ôven, Pizzart, SteakBurger)",
   "group_name": "Grupo ConFuego (Ôven, Pizzart, SteakBurger)",
@@ -653,6 +678,31 @@
   "status": "New"
  },
  {
+  "title": "Maître",
+  "company": "Saddle",
+  "group_name": "Saddle",
+  "city": "Madrid",
+  "level": "Head of department",
+  "department": "F&B and restaurants",
+  "employer_type": "Restaurant",
+  "stars": "not confirmed",
+  "michelin": "not confirmed",
+  "luxury": false,
+  "group": 2,
+  "posted": "",
+  "place": "",
+  "url": "https://saddle-madrid.com/trabaja-con-nosotros/",
+  "sources": [
+   "page:https://saddle-madrid.com/trabaja-con-nosotros/"
+  ],
+  "links": [
+   "https://saddle-madrid.com/trabaja-con-nosotros/"
+  ],
+  "first_seen": "2027-01-01",
+  "last_seen": "2027-01-01",
+  "status": "New"
+ },
+ {
   "title": "Jefe de Sala",
   "company": "Senyor Parellada",
   "group_name": "Senyor Parellada",
@@ -797,6 +847,31 @@
   ],
   "links": [
    "https://careers.accor.com/global/en/job/jefe-de-recepcion-in-ibis-barcelona-santa-coloma-santa-coloma-de-gramen-jid-121169"
+  ],
+  "first_seen": "2027-01-01",
+  "last_seen": "2027-01-01",
+  "status": "New"
+ },
+ {
+  "title": "General Manager - Almanac Barcelona",
+  "company": "Almanac",
+  "group_name": "Almanac",
+  "city": "Barcelona",
+  "level": "General manager",
+  "department": "Operations and general management",
+  "employer_type": "Hotel",
+  "stars": "not confirmed",
+  "michelin": "not confirmed",
+  "luxury": false,
+  "group": 3,
+  "posted": "",
+  "place": "",
+  "url": "https://www.almanachotels.com/careers/",
+  "sources": [
+   "page:https://www.almanachotels.com/careers/"
+  ],
+  "links": [
+   "https://www.almanachotels.com/careers/"
   ],
   "first_seen": "2027-01-01",
   "last_seen": "2027-01-01",

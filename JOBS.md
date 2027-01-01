@@ -1,6 +1,6 @@
 # Hospitality management jobs: Madrid and Barcelona
 
-Last run: 2027-01-01 18:48 (Madrid time). **76 open jobs**, 76 new today. Employers connected: 60. Failed today: 0. Check yourself: 26.
+Last run: 2027-01-01 18:49 (Madrid time). **79 open jobs**, 79 new today. Employers connected: 60. Failed today: 0. Check yourself: 26.
 
 Tap a title to open the page where you apply. Stars and Michelin: not confirmed unless shown.
 
@@ -33,12 +33,14 @@ Tap a title to open the page where you apply. Stars and Michelin: not confirmed 
 - [Assistant Front Office Manager - Barcelona](https://www.careers-page.com/yurbbanhospitalitygroup/job/5W78X4W3)  
   Yurbban Hospitality · Barcelona · Assistant manager · Front office and guest relations · **NEW**
 
-## F&B management (18)
+## F&B management (20)
 
 - [Jefe/a de Bares](https://cataloniahotels.teamtailor.com/jobs/8948118-jefe-a-de-bares)  
   Catalonia Hotels & Resorts · Barcelona · Head of department · Bars · **NEW**
 - [Maitre](https://cataloniahotels.teamtailor.com/jobs/8573188-maitre)  
   Catalonia Hotels & Resorts · Madrid + Barcelona · Head of department · F&B and restaurants · **NEW**
+- [Director/a de Local](https://www.restaurantegreens.com/trabaja-con-nosotros/)  
+  Green's · Barcelona · Director · F&B and restaurants · **NEW**
 - [Jefe de sala / encargados](https://empleo.confuego.es/ofertas-trabajo/jefe-de-sala-encargados-oven/)  
   Grupo ConFuego (Ôven, Pizzart, SteakBurger) · Madrid · Head of department · F&B and restaurants · **NEW**
 - [Maitre de restaurante](https://ofertas.gruposagardi.com/jobs/maitre-de-restaurante)  
@@ -61,6 +63,8 @@ Tap a title to open the page where you apply. Stars and Michelin: not confirmed 
   Meliá (Gran Meliá, ME, Meliá, INNSiDE) · Madrid · Manager · F&B and restaurants · **NEW**
 - [Food & Beverage Manager - Meliá Madrid Princesa](https://careers.melia.com/job/Madrid-Food-&-Beverage-Manager-Meli%C3%A1-Madrid-Princesa/1462094633/)  
   Meliá (Gran Meliá, ME, Meliá, INNSiDE) · Madrid · Manager · F&B and restaurants · **NEW**
+- [Maître](https://saddle-madrid.com/trabaja-con-nosotros/)  
+  Saddle · Madrid · Head of department · F&B and restaurants · **NEW**
 - [Jefe de Sala](https://grupoisabellas.com/es/job-openings/)  
   Senyor Parellada · Barcelona · Head of department · F&B and restaurants · **NEW**
 - [MR PORTER - Bar Manager](https://careers.the-entouragegroup.com/o/mr-porter-bar-manager-1)  
@@ -72,10 +76,12 @@ Tap a title to open the page where you apply. Stars and Michelin: not confirmed 
 - [Gerente/a de restaurante - Tierra Burrito](https://tierra-burritos.viterbit.site/gerente-a-de-restaurante-tierra-burrito-12XYptWbdI0V/)  
   Tierra Burrito · Madrid · Manager · F&B and restaurants · **NEW**
 
-## Front office and operations (7)
+## Front office and operations (8)
 
 - [Jefe de Recepción](https://careers.accor.com/global/en/job/jefe-de-recepcion-in-ibis-barcelona-santa-coloma-santa-coloma-de-gramen-jid-121169)  
   Accor (Sofitel, SLS, Hoxton, Novotel...) · Barcelona · Head of department · Front office and guest relations · **NEW**
+- [General Manager - Almanac Barcelona](https://www.almanachotels.com/careers/)  
+  Almanac · Barcelona · General manager · Operations and general management · **NEW**
 - [Jefe/a de Recepción - Eurostars Grand Marina 5\*](https://jobs.grupohotusa.com/job/Barcelona-Jefea-de-Recepci%C3%B3n-Eurostars-Grand-Marina-5-Apro-Barcelona/1371947957/)  
   Eurostars / Grupo Hotusa · Barcelona · Head of department · Front office and guest relations · **NEW**
 - [Guest Relations Manager - Hyatt Regency Barcelona Tower](https://hesperiaworld.teamtailor.com/jobs/8954843-guest-relations-manager-hyatt-regency-barcelona-tower)  
