@@ -1,7 +1,7 @@
 """Used when growing the list: visits each candidate's official site, finds its careers page,
 and detects which job system it uses. Writes data/discovery.json. Not part of the daily run."""
-import csv, html, json, re, subprocess
-from concurrent.futures import ThreadPoolExecutor
+import csv, glob, html, json, os, re, subprocess, sys
+from concurrent.futures import ThreadPoolExecutor, wait
 from urllib.parse import urljoin, urlsplit
 import yaml
 from . import net
@@ -20,6 +20,7 @@ WORDS = r"trabaja|empleo|career|jobs?\b|talent|join|unete|únete|work.with|vacan
 
 
 def detect(text):
+    text = LONG.sub(" ", text)
     hits = {"teamtailor-own-domain": "yes"} if "teamtailor-cdn.com" in text else {"viterbit-own-domain": "yes"} if "viterbit" in text and "vb-job" in text else {"bizneo-own-domain": "yes"} if "assets.bizneo.com" in text else {}
     for s, p in SYSTEMS.items():
         ids = [x for x in re.findall(p, text, re.I) if x.lower() not in IGNORE]
@@ -28,6 +29,7 @@ def detect(text):
     return hits
 
 
+LONG = re.compile(r"[\w+/=%-]{200,}")       # embedded pictures and code: slow to search and useless here
 BOX = {"Madrid": (40.33, -3.84, 40.52, -3.55), "Barcelona": (41.32, 2.05, 41.47, 2.23)}
 AREAS = {"Madrid": "madrid", "Barcelona": "cataluna"}
 
@@ -70,6 +72,7 @@ def from_map():
 
 def manager_titles(text, cfg):
     """Link texts and headings that look like a management job."""
+    text = LONG.sub(" ", text)
     found = {html.unescape(re.sub(r"\s+", " ", re.sub("<.*?>", " ", x))).strip() for _, x in re.findall(r"<(a|h[1-5]|strong|summary)\b[^>]*>(.*?)</\1>", text, re.S)}
     return sorted(x for x in found if 5 < len(x) < 90 and level(x, cfg) not in (None, "To review"))[:12]
 
@@ -78,10 +81,11 @@ def check(c):
     out = dict(c)
     try:
         r = net.get(c["site"])
-        t = re.search(r"<title[^>]*>(.*?)</title>", r.text, re.S | re.I)
+        r_text = LONG.sub(" ", r.text)
+        t = re.search(r"<title[^>]*>(.*?)</title>", r_text, re.S | re.I)
         out.update(final=r.url, title=html.unescape(t.group(1)).strip()[:90] if t else "", systems=detect(r.text + r.url))
         links = []
-        for h, label in re.findall(r'<a[^>]+href=["\']([^"\']+)["\'][^>]*>(.*?)</a>', r.text, re.S | re.I):
+        for h, label in re.findall(r'<a[^>]+href=["\']([^"\']+)["\'][^>]*>(.*?)</a>', r_text, re.S | re.I):
             u = urljoin(r.url, html.unescape(h)).split("#")[0]
             score = len(re.findall(WORDS, h + " " + re.sub("<.*?>", "", label), re.I))
             if score and u.startswith("http") and not re.search(r"linkedin|facebook|instagram|\.pdf", u):
@@ -111,16 +115,40 @@ def safe(c):
         return dict(c, error=type(x).__name__)
 
 
-if __name__ == "__main__":
-    net.TIMEOUT = 12
+def everything():
     todo = from_map()
     hosts = {urlsplit(t["site"]).netloc.removeprefix("www.") for t in todo}
-    todo += [c for c in csv.DictReader(open("candidates.csv"), delimiter="|") if urlsplit(c["site"]).netloc.removeprefix("www.") not in hosts]
-    print(len(todo), "official sites to check")
-    with ThreadPoolExecutor(64) as ex:
-        res = list(ex.map(safe, todo))
+    return todo + [dict(c) for c in csv.DictReader(open("candidates.csv"), delimiter="|") if urlsplit(c["site"]).netloc.removeprefix("www.") not in hosts]
+
+
+def part(k, of, minutes=14):
+    """Check one share of the sites. Whatever is done when the time is up gets saved."""
+    net.TIMEOUT, net.LIMIT = 10, 1_500_000
+    todo = json.load(open("places.json"))[k::of]
+    ex = ThreadPoolExecutor(40)
+    jobs = {ex.submit(safe, c): c for c in todo}
+    done, late = wait(jobs, timeout=minutes * 60)
+    res = [f.result() for f in done] + [dict(jobs[f], error="no time") for f in late]
+    json.dump(res, open(f"part-{k}.json", "w"), ensure_ascii=False)
+    print(len(todo), "sites,", len(late), "not finished in time", flush=True)
+    os._exit(0)          # do not wait for sites that hang
+
+
+def join():
+    res = [r for f in sorted(glob.glob("parts/**/part-*.json", recursive=True)) for r in json.load(open(f))]
     useful = [r for r in res if r.get("systems") or r.get("jsonld") or r.get("titles")]
     slim = lambda r: {k: r[k] for k in ("name", "type", "city", "places", "stars", "site", "systems", "careers", "jsonld", "titles") if r.get(k)}
     json.dump([slim(r) for r in useful], open("data/discovery.json", "w"), ensure_ascii=False, indent=1)
     json.dump([[r["name"], r["type"], r.get("city", ""), r.get("places", 1), r.get("stars", ""), r["site"], (r.get("careers") or [""])[0], "error" in r] for r in res], open("data/all_sites.json", "w"), ensure_ascii=False, indent=0)
-    print(len(res), "checked,", sum("error" in r for r in res), "not reachable or closed to bots,", len(useful), "with a job system or job titles")
+    print(len(res), "sites,", sum("error" in r for r in res), "not reachable or closed to bots,", len(useful), "with a job system or job titles")
+
+
+if __name__ == "__main__":
+    if sys.argv[1] == "list":
+        todo = everything()
+        json.dump(todo, open("places.json", "w"), ensure_ascii=False)
+        print(len(todo), "official sites to check")
+    elif sys.argv[1] == "join":
+        join()
+    else:
+        part(int(sys.argv[1]), int(sys.argv[2]))

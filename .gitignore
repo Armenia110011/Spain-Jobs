@@ -2,3 +2,6 @@ __pycache__/
 .pytest_cache/
 *.osm.pbf
 *.geojsonseq
+places.json
+part-*.json
+parts/

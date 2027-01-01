@@ -1,5 +1,5 @@
 """Polite web access: obeys robots.txt, one request at a time per site, never bypasses a block."""
-import threading, time
+import re, threading, time
 from urllib.parse import urlsplit
 from urllib.robotparser import RobotFileParser
 import requests
@@ -8,6 +8,7 @@ UA = "HospitalityJobsBot/1.0 (personal job search; reads public job pages once a
 _locks, _last, _robots, _refused, _guard = {}, {}, {}, {}, threading.Lock()
 DELAY = 0.7
 TIMEOUT = 25
+LIMIT = 0          # when set: most bytes read from one page (used by the big venue check)
 SLOWER = {"myworkdayjobs.com": 3}      # sites that asked us to slow down
 
 
@@ -24,7 +25,17 @@ def _raw(url, **kw):
         if wait > 0:
             time.sleep(wait)
         try:
-            return requests.get(url, headers={"User-Agent": UA}, timeout=TIMEOUT, **kw)
+            if not LIMIT:
+                return requests.get(url, headers={"User-Agent": UA}, timeout=TIMEOUT, **kw)
+            r, body, end = requests.get(url, headers={"User-Agent": UA}, timeout=TIMEOUT, stream=True, **kw), b"", time.time() + 20
+            if re.search("text|html|json|xml", r.headers.get("content-type", "text")):
+                for part in r.iter_content(32768):
+                    body += part
+                    if len(body) > LIMIT or time.time() > end:
+                        break
+            r.close()
+            r._content, r._content_consumed = body, True
+            return r
         finally:
             _last[host] = time.time()
 

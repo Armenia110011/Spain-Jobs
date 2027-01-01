@@ -8,21 +8,52 @@ permissions:
   contents: write
 concurrency:
   group: discover
+  cancel-in-progress: true
 jobs:
-  search:
+  list:
     runs-on: ubuntu-latest
-    timeout-minutes: 90
+    timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: {python-version: "3.12"}
-      - run: pip install -q requests pyyaml pytest
-      - run: sudo apt-get update -qq && sudo apt-get install -y -qq osmium-tool
-      - run: python -m bot.discover
-      - name: Save results
-        run: |
+      - run: pip install -q requests pyyaml && sudo apt-get update -qq && sudo apt-get install -y -qq osmium-tool
+      - run: python -m bot.discover list
+      - uses: actions/upload-artifact@v4
+        with: {name: places, path: places.json}
+  check:
+    needs: list
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    strategy:
+      fail-fast: false
+      matrix: {part: [0, 1, 2, 3, 4, 5, 6, 7]}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install -q requests pyyaml
+      - uses: actions/download-artifact@v4
+        with: {name: places}
+      - run: python -m bot.discover ${{ matrix.part }} 8
+      - uses: actions/upload-artifact@v4
+        with: {name: "part-${{ matrix.part }}", path: "part-*.json"}
+  save:
+    needs: check
+    if: always()
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install -q requests pyyaml
+      - uses: actions/download-artifact@v4
+        with: {pattern: "part-*", path: parts}
+      - run: python -m bot.discover join
+      - run: |
           git config user.name "job-bot"
           git config user.email "job-bot@users.noreply.github.com"
-          git add data
+          git add data/discovery.json data/all_sites.json
           git commit -m "Employer check results" || exit 0
           git pull --rebase && git push
