@@ -58,6 +58,7 @@ hide_departments: [Kitchen]      # never shown
 fnb_departments: [F&B and restaurants, Bars, Events and banqueting]
 
 adzuna:
+  use: false             # off: the free key only gives 25 test calls; change to true if a plan is ever chosen
   days_old: 30
   pages_per_search: 1
   searches: [subdirector restaurante, maitre, jefe sala, encargado restaurante, gerente restaurante, director hotel, subdirector hotel, jefe recepcion, gobernanta, jefe cocina, restaurant manager, hotel manager, "food beverage manager", jefe eventos hotel, revenue manager hotel]

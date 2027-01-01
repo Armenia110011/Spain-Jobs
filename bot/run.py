@@ -134,7 +134,7 @@ def page(jobs, run, market):
 def main():
     cfg = yaml.safe_load(open("settings.yml"))
     employers = yaml.safe_load(open("employers.yml"))
-    if os.environ.get("ADZUNA_APP_ID") and os.environ.get("ADZUNA_APP_KEY"):
+    if cfg["adzuna"]["use"] and os.environ.get("ADZUNA_APP_ID") and os.environ.get("ADZUNA_APP_KEY"):
         employers.append(dict(name="Adzuna", type="not confirmed", read="adzuna", id="es"))
     manual = [e for e in employers if "check_yourself" in e]
     employers = [e for e in employers if "read" in e]
