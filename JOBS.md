@@ -1,6 +1,6 @@
 # Hospitality management jobs: Madrid and Barcelona
 
-Last run: 2027-01-01 20:48 (Madrid time). **105 open jobs**, 105 new today. Employers connected: 92. Failed today: 0. Check yourself: 24.
+Last run: 2027-01-01 22:12 (Madrid time). **105 open jobs**, 105 new today. Employers connected: 92. Failed today: 0. Check yourself: 24.
 
 Tap a title to open the page where you apply. Stars and Michelin: not confirmed unless shown.
 
