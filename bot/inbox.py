@@ -67,6 +67,15 @@ def jobs_in(body, subject, cfg, base=""):
     return list(out.values())
 
 
+def shape(body, subject, cfg):
+    """Only numbers, for the public log: how an alert email is built and where its jobs were dropped."""
+    ls = [words(m) for m in re.findall(r"(?is)<a\b[^>]*>(.*?)</a>", body)]
+    texts = [w for w in (words(x) for x in re.split(r"<[^>]+>", body)) if 4 < len(w) < 110]
+    wanted = [t for t in texts if level(t, cfg)]
+    return dict(size=len(body), links=len(ls), links_with_text=sum(len(t) > 4 for t in ls), long_links=sum(len(t) > 110 for t in ls), wanted_links=sum(bool(level(t, cfg)) for t in ls if len(t) < 110),
+                wanted_texts=len(wanted), right_department=sum(department(t, cfg) not in cfg["hide_departments"] for t in wanted), city_in_subject=bool(city(subject, cfg)), city_in_text=sum(bool(city(t, cfg)) for t in texts))
+
+
 def body_of(msg):
     part = msg.get_body(preferencelist=("html",))
     return part.get_content() if part else ""
@@ -125,8 +134,10 @@ def everything(cfg, user, password, days, now):
             mails += 1
             try:
                 found, sent = jobs_in(body_of(msg), str(msg["subject"] or ""), cfg), parsedate_to_datetime(str(msg["date"])).astimezone(ZoneInfo("Europe/Madrid"))
-            except Exception:
+            except Exception as x:
+                print(f"  {name}: one email not understood ({type(x).__name__})")
                 continue
+            print(f"  {name}: {len(found)} wanted jobs", "" if found else shape(body_of(msg), str(msg["subject"] or ""), cfg))
             yield name, sent, found
         print(f"Alert emails: {mails} read")
     except Exception as x:
