@@ -175,6 +175,31 @@
   "status": "New"
  },
  {
+  "title": "Maitre de restaurante",
+  "company": "Grupo Sagardi",
+  "group_name": "Grupo Sagardi",
+  "city": "Barcelona",
+  "level": "Head of department",
+  "department": "F&B and restaurants",
+  "employer_type": "Restaurant group",
+  "stars": "not confirmed",
+  "michelin": "not confirmed",
+  "luxury": false,
+  "group": 2,
+  "posted": "",
+  "place": "",
+  "url": "https://ofertas.gruposagardi.com/jobs/maitre-de-restaurante",
+  "sources": [
+   "links:sagardi"
+  ],
+  "links": [
+   "https://ofertas.gruposagardi.com/jobs/maitre-de-restaurante"
+  ],
+  "first_seen": "2027-01-01",
+  "last_seen": "2027-01-01",
+  "status": "New"
+ },
+ {
   "title": "Encargado/a de restaurante Ribs Alcalá Magna",
   "company": "Ibersol (Ribs, Pans & Company)",
   "group_name": "Ibersol (Ribs, Pans & Company)",
@@ -1996,6 +2021,31 @@
   ],
   "links": [
    "https://gruprv.factorial.es/job_posting/revenue-analyst-331829"
+  ],
+  "first_seen": "2027-01-01",
+  "last_seen": "2027-01-01",
+  "status": "New"
+ },
+ {
+  "title": "¡Únete al equipo! - Join our team",
+  "company": "Grupo Sagardi",
+  "group_name": "Grupo Sagardi",
+  "city": "Barcelona",
+  "level": "To review",
+  "department": "F&B and restaurants",
+  "employer_type": "Restaurant group",
+  "stars": "not confirmed",
+  "michelin": "not confirmed",
+  "luxury": false,
+  "group": 4,
+  "posted": "",
+  "place": "",
+  "url": "https://ofertas.gruposagardi.com/jobs/unete-a-nuestro-equipo-146b3ca8-698c-41cd-bbb5-116155bbe6e7",
+  "sources": [
+   "links:sagardi"
+  ],
+  "links": [
+   "https://ofertas.gruposagardi.com/jobs/unete-a-nuestro-equipo-146b3ca8-698c-41cd-bbb5-116155bbe6e7"
   ],
   "first_seen": "2027-01-01",
   "last_seen": "2027-01-01",

@@ -1,7 +1,7 @@
 {
- "finished": "2027-01-01 16:28",
+ "finished": "2027-01-01 16:32",
  "started_by": "push",
- "connected": 46,
+ "connected": 47,
  "failed": [
   {
    "name": "Barceló Hotel Group",
@@ -104,6 +104,7 @@
   "greenhouse:thesocialhub",
   "join:myspacebarcelona",
   "links:evenia",
+  "links:sagardi",
   "links:tragaluz",
   "links:yurbban",
   "personio:urban-input-group-sl",
@@ -179,16 +180,17 @@
   "sitemap:jobs.clubmetropolitan.com": 0,
   "links:yurbban": 20,
   "links:tragaluz": 1,
+  "links:sagardi": 5,
   "links:evenia": 4
  },
- "open": 113,
- "new": 113,
+ "open": 115,
+ "new": 115,
  "closed_today": 0,
  "groups": {
   "Best match": 5,
-  "Other F&B management": 12,
+  "Other F&B management": 13,
   "All other departments": 34,
-  "To review": 62
+  "To review": 63
  },
  "adzuna_hour": null,
  "adzuna_full": null

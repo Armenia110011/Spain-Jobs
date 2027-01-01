@@ -1,6 +1,6 @@
 # Hospitality management jobs: Madrid and Barcelona
 
-Last run: 2027-01-01 16:28 (Madrid time). **113 open jobs**, 113 new today. Employers connected: 46. Failed today: 1. Check yourself: 12.
+Last run: 2027-01-01 16:32 (Madrid time). **115 open jobs**, 115 new today. Employers connected: 47. Failed today: 1. Check yourself: 12.
 
 Tap a title to open the page where you apply. Stars and Michelin: not confirmed unless shown.
 
@@ -17,12 +17,14 @@ Tap a title to open the page where you apply. Stars and Michelin: not confirmed 
 - [MR PORTER - Assistant Manager](https://careers.the-entouragegroup.com/o/mr-porter-assistant-manager-2)  
   The Entourage Group · Barcelona · Assistant manager · F&B and restaurants · **NEW**
 
-## Other F&B management (12)
+## Other F&B management (13)
 
 - [Jefe/a de Bares](https://cataloniahotels.teamtailor.com/jobs/8948118-jefe-a-de-bares)  
   Catalonia Hotels & Resorts · Barcelona · Head of department · Bars · **NEW**
 - [Maitre](https://cataloniahotels.teamtailor.com/jobs/8573188-maitre)  
   Catalonia Hotels & Resorts · Madrid + Barcelona · Head of department · F&B and restaurants · **NEW**
+- [Maitre de restaurante](https://ofertas.gruposagardi.com/jobs/maitre-de-restaurante)  
+  Grupo Sagardi · Barcelona · Head of department · F&B and restaurants · **NEW**
 - [Encargado/a de restaurante Ribs Alcalá Magna](https://eatout.viterbit.site/encargado-a-de-restaurante-ribs-alcala-magna-kriSD4rnyzBB/)  
   Ibersol (Ribs, Pans & Company) · Madrid · Manager · F&B and restaurants · **NEW**
 - [Food and Beverage Manager (Restaurants and Bar)- W Barcelona](https://careers.marriott.com/food-and-beverage-manager-restaurants-and-bar-w-barcelona/job/P1-7674797-0)  
@@ -115,7 +117,7 @@ Tap a title to open the page where you apply. Stars and Michelin: not confirmed 
 - [Responsable de mantenimiento Colectia Iberia (Barcelona o Sevilla)](https://www.careers-page.com/yurbbanhospitalitygroup/job/RYW3RVV6)  
   Yurbban Hospitality · Barcelona · Manager · Engineering and quality · **NEW**
 
-## To review (62)
+## To review (63)
 
 - [Conference Executive](https://careers.accor.com/global/en/job/conference-executive-in-sls-barcelona-barcelona-spain-jid-120181)  
   Accor (Sofitel, SLS, Hoxton, Novotel...) · Barcelona · To review · Other · **NEW**
@@ -175,6 +177,8 @@ Tap a title to open the page where you apply. Stars and Michelin: not confirmed 
   Four Seasons · Madrid · To review · Revenue and reservations · **NEW**
 - [Revenue Analyst](https://gruprv.factorial.es/job_posting/revenue-analyst-331829)  
   Grup RV · Barcelona · To review · Revenue and reservations · **NEW**
+- [¡Únete al equipo! - Join our team](https://ofertas.gruposagardi.com/jobs/unete-a-nuestro-equipo-146b3ca8-698c-41cd-bbb5-116155bbe6e7)  
+  Grupo Sagardi · Barcelona · To review · F&B and restaurants · **NEW**
 - [Cost Controller - Hyatt Regency Barcelona Tower](https://hesperiaworld.teamtailor.com/jobs/8832344-cost-controller-hyatt-regency-barcelona-tower)  
   Hesperia World · Barcelona · To review · Finance · **NEW**
 - [Encargado de Turno Pans&Company Sitges, Barcelona](https://eatout.viterbit.site/encargado-de-turno-pans-company-sitges-barcelona-f6G5pnl1ckpc/)  
