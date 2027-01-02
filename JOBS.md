@@ -1,6 +1,6 @@
 # Hospitality management jobs: Madrid and Barcelona
 
-Last run: 2027-01-02 00:17 (Madrid time). **104 open jobs**, 0 new today. Employers connected: 92. Failed today: 0. Check yourself: 24.
+Last run: 2027-01-02 01:03 (Madrid time). **104 open jobs**, 0 new today. Employers connected: 92. Failed today: 0. Check yourself: 24.
 
 Tap a title to open the page where you apply. Stars and Michelin: not confirmed unless shown.
 
@@ -35,18 +35,6 @@ Tap a title to open the page where you apply. Stars and Michelin: not confirmed 
 
 ## F&B management (29)
 
-- [Director/a de Local](https://www.restaurantegreens.com/trabaja-con-nosotros/)  
-  Green's · Barcelona · Director · F&B and restaurants
-- [Jefe de Barra de Ostras](https://www.elnacionalbcn.com/ofertas-trabajo/)  
-  La Parada · Barcelona · Head of department · F&B and restaurants
-- [Director/a de restaurante](https://www.lamuccacompany.com/trabaja-con-nosotros/)  
-  La Pescadería · Madrid · Director · F&B and restaurants
-- [Responsable y con actitud proactiva](https://mana75.es/vacantes/)  
-  Maná 75° · Barcelona · Manager · F&B and restaurants
-- [Maître](https://saddle-madrid.com/trabaja-con-nosotros/)  
-  Saddle · Madrid · Head of department · F&B and restaurants
-- [Jefe de Sala](https://grupoisabellas.com/es/job-openings/)  
-  Senyor Parellada · Barcelona · Head of department · F&B and restaurants
 - [Encargado/a La Tagliatella - Madrid](https://careers.amrest.eu/LaTagliatella/job/MADRID-Encargadoa-La-Tagliatella-Madrid-28051/1353574455/)  
   AmRest (La Tagliatella) · Madrid · Manager · F&B and restaurants
 - [Gerente Sushi Shop - Barcelona](https://careers.amrest.eu/sushishop/job/BARCELONA-Gerente-Sushi-Shop-Barcelona-BARC-08021/1380893555/)  
@@ -55,6 +43,8 @@ Tap a title to open the page where you apply. Stars and Michelin: not confirmed 
   Catalonia Hotels & Resorts · Barcelona · Head of department · Bars
 - [Maitre](https://cataloniahotels.teamtailor.com/jobs/8573188-maitre)  
   Catalonia Hotels & Resorts · Madrid + Barcelona · Head of department · F&B and restaurants
+- [Director/a de Local](https://www.restaurantegreens.com/trabaja-con-nosotros/)  
+  Green's · Barcelona · Director · F&B and restaurants
 - [Maître / Responsable de Sala – Restaurante de Alta Gastronomía (Madrid)](https://www.empleo.montaner.com/maitre-responsable-de-sala-restaurante-de-alta-gastronomia-madrid-Ozje1ZvW628C/)  
   Grup Montaner · Madrid · Head of department · F&B and restaurants
 - [Jefe de sala / encargados](https://empleo.confuego.es/ofertas-trabajo/jefe-de-sala-encargados-oven/)  
@@ -69,10 +59,16 @@ Tap a title to open the page where you apply. Stars and Michelin: not confirmed 
   La Martinuca · Madrid · Manager · Bars
 - [Gerente de Restaurante (Bar Manager) Nueva apertura Madrid - Ayala](https://lamartinuca.viterbit.site/gerente-de-restaurante-bar-manager-nueva-apertura-madrid-ayala-3H_rhib6Uybt/)  
   La Martinuca · Madrid · Manager · Bars
+- [Jefe de Barra de Ostras](https://www.elnacionalbcn.com/ofertas-trabajo/)  
+  La Parada · Barcelona · Head of department · F&B and restaurants
+- [Director/a de restaurante](https://www.lamuccacompany.com/trabaja-con-nosotros/)  
+  La Pescadería · Madrid · Director · F&B and restaurants
 - [Gerente de Restaurante - Lateral Madrid](https://unete-al-equipo.lateral.com/gerente-de-restaurante-lateral-madrid-CEfYAkSH5dfv/)  
   Lateral · Madrid · Manager · F&B and restaurants
 - [MAITRE. TURNOS SEGUIDOS](https://lifegourmetcatering.viterbit.site/maitre-turnos-seguidos-30gZRZ5JCjhr/)  
   Life Gourmet Catering · Madrid · Head of department · F&B and restaurants
+- [Responsable y con actitud proactiva](https://mana75.es/vacantes/)  
+  Maná 75° · Barcelona · Manager · F&B and restaurants
 - [Food and Beverage Manager (Restaurants and Bar)- W Barcelona](https://careers.marriott.com/food-and-beverage-manager-restaurants-and-bar-w-barcelona/job/P1-7674797-0)  
   Marriott (W, EDITION, Hotel Arts, Palace, AC...) · Barcelona · Manager · Bars
 - [Head of Bar and Beverage R&D - Hotel Arts Barcelona](https://careers.marriott.com/head-of-bar-and-beverage-r-d-hotel-arts-barcelona/job/P1-7744247-0)  
@@ -85,6 +81,10 @@ Tap a title to open the page where you apply. Stars and Michelin: not confirmed 
   Meliá (Gran Meliá, ME, Meliá, INNSiDE) · Madrid · Manager · F&B and restaurants
 - [Restaurant & Bar Manager](https://jobs.palladiumhotelgroup.com/job/Barcelona-Restaurant-&-Bar-Manager-Barc/1381077857/)  
   Palladium Hotel Group · Barcelona · Manager · Bars
+- [Maître](https://saddle-madrid.com/trabaja-con-nosotros/)  
+  Saddle · Madrid · Head of department · F&B and restaurants
+- [Jefe de Sala](https://grupoisabellas.com/es/job-openings/)  
+  Senyor Parellada · Barcelona · Head of department · F&B and restaurants
 - [MR PORTER - Bar Manager](https://careers.the-entouragegroup.com/o/mr-porter-bar-manager-1)  
   The Entourage Group · Barcelona · Manager · Bars
 - [MR PORTER BARCELONA - Restaurant Manager](https://careers.the-entouragegroup.com/o/mr-porter-barcelona-restaurant-manager)  
@@ -96,12 +96,12 @@ Tap a title to open the page where you apply. Stars and Michelin: not confirmed 
 
 ## Front office and operations (10)
 
-- [General Manager - Almanac Barcelona](https://www.almanachotels.com/careers/)  
-  Almanac · Barcelona · General manager · Operations and general management
 - [Jefe de Recepción](https://careers.accor.com/global/en/job/jefe-de-recepcion-in-ibis-barcelona-santa-coloma-santa-coloma-de-gramen-jid-121169)  
   Accor (Sofitel, SLS, Hoxton, Novotel...) · Barcelona · Head of department · Front office and guest relations
 - [Front Desk Manager](https://careers.beaire.com/jobs/8539801-front-desk-manager)  
   Aire Ancient Baths · Barcelona · Manager · Front office and guest relations
+- [General Manager - Almanac Barcelona](https://www.almanachotels.com/careers/)  
+  Almanac · Barcelona · General manager · Operations and general management
 - [Jefe/a de Recepción - Eurostars Grand Marina 5\*](https://jobs.grupohotusa.com/job/Barcelona-Jefea-de-Recepci%C3%B3n-Eurostars-Grand-Marina-5-Apro-Barcelona/1371947957/)  
   Eurostars / Grupo Hotusa · Barcelona · Head of department · Front office and guest relations
 - [Guest Relations Manager - Hyatt Regency Barcelona Tower](https://hesperiaworld.teamtailor.com/jobs/8954843-guest-relations-manager-hyatt-regency-barcelona-tower)  

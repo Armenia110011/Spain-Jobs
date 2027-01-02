@@ -1,5 +1,5 @@
 {
- "finished": "2027-01-02 00:17",
+ "finished": "2027-01-02 01:03",
  "started_by": "workflow_dispatch",
  "connected": 92,
  "failed": [],
@@ -229,6 +229,7 @@
   "page:https://career.limehome.de/",
   "page:https://careeratamrest.com/",
   "page:https://careers.bedsandbars.com/",
+  "page:https://careers.belmond.com/jobs",
   "page:https://careers.ennismore.com/",
   "page:https://careers.foodtravelexperts.com/",
   "page:https://careers.justeattakeaway.com/?_gl=1*pj31an*_gcl_au*MTAxOTg2NjAyNC4xNzM1OTAwNjk1*_ga*NjI2YWY3NzEtN2Q5MC00NTVjLWI4NTEtOTU1YzMzZDQ5YmI2*_ga_4PH28YDTSD*MTczNTkwMDY5NS4xLjEuMTczNTkwMDY5Ny4wLjAuMA..",
@@ -361,6 +362,7 @@
   "page:https://tonyromas.es/trabaja-con-nosotros/",
   "page:https://ueni.com/en-us/careers/",
   "page:https://urbanyhostels.com/work-with-us/",
+  "page:https://vinopremier.com/trabaja-con-nosotros",
   "page:https://www.99sushibar.com/trabaja-con-nosotros/",
   "page:https://www.abbahoteles.com/es/abba-jobs",
   "page:https://www.actahotels.com/trabaja-con-nosotros",
@@ -542,28 +544,26 @@
   "workable:omicron-hotels"
  ],
  "watched": {
-  "read": 293,
+  "read": 295,
   "titles": 7,
   "blocked": {
-   "page:https://numastays.com/careers": "2027-01-01",
-   "page:https://careers.belmond.com/jobs": "2027-01-01",
-   "page:https://empleo.sardinerohoteles.com/": "2027-01-01",
-   "page:https://vinopremier.com/trabaja-con-nosotros": "2027-01-01",
-   "page:https://starbuckspartners.es/trabajar-starbucks": "2027-01-01",
-   "page:https://casualhoteles.goohtel.com/trabaja-con-nosotros": "2027-01-01"
+   "page:https://casualhoteles.goohtel.com/trabaja-con-nosotros": "2027-01-02",
+   "page:https://empleo.sardinerohoteles.com/": "2027-01-02",
+   "page:https://numastays.com/careers": "2027-01-02",
+   "page:https://starbuckspartners.es/trabajar-starbucks": "2027-01-02"
   },
   "unreachable": [
    "http://www.safaridiscoclub.com/trabaja-con-nosotros.php",
+   "https://alimarahotel.com/trabaja-con-nosotros/",
    "https://barralibretapas.com/trabaja-con-nosotros/",
    "https://casa-carmen.career.velorahr.com/casa-carmen-33",
    "https://latxulapona.com/trabaja-con-nosotros/",
-   "https://nationalgamingexpo.com/talent",
    "https://www.grupmontiel.com/go/?url=join-now",
    "https://www.hotel1898.com/es/reuniones-y-eventos/reunete-en-barcelona",
    "https://www.yakumanka.com/trabajo"
   ]
  },
- "watched_at": "2027-01-01T23:51",
+ "watched_at": "2027-01-02T01:02",
  "read": {
   "greenhouse:sohohouseco": 213,
   "greenhouse:thesocialhub": 97,

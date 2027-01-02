@@ -351,157 +351,6 @@
   "status": "Open"
  },
  {
-  "title": "Director/a de Local",
-  "company": "Green's",
-  "group_name": "Green's",
-  "city": "Barcelona",
-  "level": "Director",
-  "department": "F&B and restaurants",
-  "employer_type": "Restaurant",
-  "stars": "not confirmed",
-  "michelin": "not confirmed",
-  "luxury": false,
-  "group": 2,
-  "posted": "",
-  "place": "",
-  "url": "https://www.restaurantegreens.com/trabaja-con-nosotros/",
-  "sources": [
-   "page:https://www.restaurantegreens.com/trabaja-con-nosotros/"
-  ],
-  "links": [
-   "https://www.restaurantegreens.com/trabaja-con-nosotros/"
-  ],
-  "first_seen": "2027-01-01",
-  "last_seen": "2027-01-01",
-  "status": "Open"
- },
- {
-  "title": "Jefe de Barra de Ostras",
-  "company": "La Parada",
-  "group_name": "La Parada",
-  "city": "Barcelona",
-  "level": "Head of department",
-  "department": "F&B and restaurants",
-  "employer_type": "Restaurant",
-  "stars": "not confirmed",
-  "michelin": "not confirmed",
-  "luxury": false,
-  "group": 2,
-  "posted": "",
-  "place": "",
-  "url": "https://www.elnacionalbcn.com/ofertas-trabajo/",
-  "sources": [
-   "page:https://www.elnacionalbcn.com/ofertas-trabajo/"
-  ],
-  "links": [
-   "https://www.elnacionalbcn.com/ofertas-trabajo/"
-  ],
-  "first_seen": "2027-01-01",
-  "last_seen": "2027-01-01",
-  "status": "Open"
- },
- {
-  "title": "Director/a de restaurante",
-  "company": "La Pescadería",
-  "group_name": "La Pescadería",
-  "city": "Madrid",
-  "level": "Director",
-  "department": "F&B and restaurants",
-  "employer_type": "Restaurant",
-  "stars": "not confirmed",
-  "michelin": "not confirmed",
-  "luxury": false,
-  "group": 2,
-  "posted": "",
-  "place": "",
-  "url": "https://www.lamuccacompany.com/trabaja-con-nosotros/",
-  "sources": [
-   "page:https://www.lamuccacompany.com/trabaja-con-nosotros/"
-  ],
-  "links": [
-   "https://www.lamuccacompany.com/trabaja-con-nosotros/"
-  ],
-  "first_seen": "2027-01-01",
-  "last_seen": "2027-01-01",
-  "status": "Open"
- },
- {
-  "title": "Responsable y con actitud proactiva",
-  "company": "Maná 75°",
-  "group_name": "Maná 75°",
-  "city": "Barcelona",
-  "level": "Manager",
-  "department": "F&B and restaurants",
-  "employer_type": "Restaurant",
-  "stars": "not confirmed",
-  "michelin": "not confirmed",
-  "luxury": false,
-  "group": 2,
-  "posted": "",
-  "place": "",
-  "url": "https://mana75.es/vacantes/",
-  "sources": [
-   "page:https://mana75.es/vacantes/"
-  ],
-  "links": [
-   "https://mana75.es/vacantes/"
-  ],
-  "first_seen": "2027-01-01",
-  "last_seen": "2027-01-01",
-  "found_at": "2027-01-01 20:41",
-  "status": "Open"
- },
- {
-  "title": "Maître",
-  "company": "Saddle",
-  "group_name": "Saddle",
-  "city": "Madrid",
-  "level": "Head of department",
-  "department": "F&B and restaurants",
-  "employer_type": "Restaurant",
-  "stars": "not confirmed",
-  "michelin": "not confirmed",
-  "luxury": false,
-  "group": 2,
-  "posted": "",
-  "place": "",
-  "url": "https://saddle-madrid.com/trabaja-con-nosotros/",
-  "sources": [
-   "page:https://saddle-madrid.com/trabaja-con-nosotros/"
-  ],
-  "links": [
-   "https://saddle-madrid.com/trabaja-con-nosotros/"
-  ],
-  "first_seen": "2027-01-01",
-  "last_seen": "2027-01-01",
-  "status": "Open"
- },
- {
-  "title": "Jefe de Sala",
-  "company": "Senyor Parellada",
-  "group_name": "Senyor Parellada",
-  "city": "Barcelona",
-  "level": "Head of department",
-  "department": "F&B and restaurants",
-  "employer_type": "Restaurant",
-  "stars": "not confirmed",
-  "michelin": "not confirmed",
-  "luxury": false,
-  "group": 2,
-  "posted": "",
-  "place": "",
-  "url": "https://grupoisabellas.com/es/job-openings/",
-  "sources": [
-   "page:https://grupoisabellas.com/es/job-openings/"
-  ],
-  "links": [
-   "https://grupoisabellas.com/es/job-openings/"
-  ],
-  "first_seen": "2027-01-01",
-  "last_seen": "2027-01-01",
-  "status": "Open"
- },
- {
   "title": "Encargado/a La Tagliatella - Madrid",
   "company": "AmRest (La Tagliatella)",
   "group_name": "AmRest (La Tagliatella)",
@@ -596,6 +445,31 @@
   ],
   "links": [
    "https://cataloniahotels.teamtailor.com/jobs/8573188-maitre"
+  ],
+  "first_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
+  "status": "Open"
+ },
+ {
+  "title": "Director/a de Local",
+  "company": "Green's",
+  "group_name": "Green's",
+  "city": "Barcelona",
+  "level": "Director",
+  "department": "F&B and restaurants",
+  "employer_type": "Restaurant",
+  "stars": "not confirmed",
+  "michelin": "not confirmed",
+  "luxury": false,
+  "group": 2,
+  "posted": "",
+  "place": "",
+  "url": "https://www.restaurantegreens.com/trabaja-con-nosotros/",
+  "sources": [
+   "page:https://www.restaurantegreens.com/trabaja-con-nosotros/"
+  ],
+  "links": [
+   "https://www.restaurantegreens.com/trabaja-con-nosotros/"
   ],
   "first_seen": "2027-01-01",
   "last_seen": "2027-01-02",
@@ -780,6 +654,56 @@
   "status": "Open"
  },
  {
+  "title": "Jefe de Barra de Ostras",
+  "company": "La Parada",
+  "group_name": "La Parada",
+  "city": "Barcelona",
+  "level": "Head of department",
+  "department": "F&B and restaurants",
+  "employer_type": "Restaurant",
+  "stars": "not confirmed",
+  "michelin": "not confirmed",
+  "luxury": false,
+  "group": 2,
+  "posted": "",
+  "place": "",
+  "url": "https://www.elnacionalbcn.com/ofertas-trabajo/",
+  "sources": [
+   "page:https://www.elnacionalbcn.com/ofertas-trabajo/"
+  ],
+  "links": [
+   "https://www.elnacionalbcn.com/ofertas-trabajo/"
+  ],
+  "first_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
+  "status": "Open"
+ },
+ {
+  "title": "Director/a de restaurante",
+  "company": "La Pescadería",
+  "group_name": "La Pescadería",
+  "city": "Madrid",
+  "level": "Director",
+  "department": "F&B and restaurants",
+  "employer_type": "Restaurant",
+  "stars": "not confirmed",
+  "michelin": "not confirmed",
+  "luxury": false,
+  "group": 2,
+  "posted": "",
+  "place": "",
+  "url": "https://www.lamuccacompany.com/trabaja-con-nosotros/",
+  "sources": [
+   "page:https://www.lamuccacompany.com/trabaja-con-nosotros/"
+  ],
+  "links": [
+   "https://www.lamuccacompany.com/trabaja-con-nosotros/"
+  ],
+  "first_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
+  "status": "Open"
+ },
+ {
   "title": "Gerente de Restaurante - Lateral Madrid",
   "company": "Lateral",
   "group_name": "Lateral",
@@ -827,6 +751,32 @@
   ],
   "first_seen": "2027-01-01",
   "last_seen": "2027-01-02",
+  "status": "Open"
+ },
+ {
+  "title": "Responsable y con actitud proactiva",
+  "company": "Maná 75°",
+  "group_name": "Maná 75°",
+  "city": "Barcelona",
+  "level": "Manager",
+  "department": "F&B and restaurants",
+  "employer_type": "Restaurant",
+  "stars": "not confirmed",
+  "michelin": "not confirmed",
+  "luxury": false,
+  "group": 2,
+  "posted": "",
+  "place": "",
+  "url": "https://mana75.es/vacantes/",
+  "sources": [
+   "page:https://mana75.es/vacantes/"
+  ],
+  "links": [
+   "https://mana75.es/vacantes/"
+  ],
+  "first_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
+  "found_at": "2027-01-01 20:41",
   "status": "Open"
  },
  {
@@ -980,6 +930,56 @@
   "status": "Open"
  },
  {
+  "title": "Maître",
+  "company": "Saddle",
+  "group_name": "Saddle",
+  "city": "Madrid",
+  "level": "Head of department",
+  "department": "F&B and restaurants",
+  "employer_type": "Restaurant",
+  "stars": "not confirmed",
+  "michelin": "not confirmed",
+  "luxury": false,
+  "group": 2,
+  "posted": "",
+  "place": "",
+  "url": "https://saddle-madrid.com/trabaja-con-nosotros/",
+  "sources": [
+   "page:https://saddle-madrid.com/trabaja-con-nosotros/"
+  ],
+  "links": [
+   "https://saddle-madrid.com/trabaja-con-nosotros/"
+  ],
+  "first_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
+  "status": "Open"
+ },
+ {
+  "title": "Jefe de Sala",
+  "company": "Senyor Parellada",
+  "group_name": "Senyor Parellada",
+  "city": "Barcelona",
+  "level": "Head of department",
+  "department": "F&B and restaurants",
+  "employer_type": "Restaurant",
+  "stars": "not confirmed",
+  "michelin": "not confirmed",
+  "luxury": false,
+  "group": 2,
+  "posted": "",
+  "place": "",
+  "url": "https://grupoisabellas.com/es/job-openings/",
+  "sources": [
+   "page:https://grupoisabellas.com/es/job-openings/"
+  ],
+  "links": [
+   "https://grupoisabellas.com/es/job-openings/"
+  ],
+  "first_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
+  "status": "Open"
+ },
+ {
   "title": "MR PORTER - Bar Manager",
   "company": "The Entourage Group",
   "group_name": "The Entourage Group",
@@ -1080,31 +1080,6 @@
   "status": "Open"
  },
  {
-  "title": "General Manager - Almanac Barcelona",
-  "company": "Almanac",
-  "group_name": "Almanac",
-  "city": "Barcelona",
-  "level": "General manager",
-  "department": "Operations and general management",
-  "employer_type": "Hotel",
-  "stars": "not confirmed",
-  "michelin": "not confirmed",
-  "luxury": false,
-  "group": 3,
-  "posted": "",
-  "place": "",
-  "url": "https://www.almanachotels.com/careers/",
-  "sources": [
-   "page:https://www.almanachotels.com/careers/"
-  ],
-  "links": [
-   "https://www.almanachotels.com/careers/"
-  ],
-  "first_seen": "2027-01-01",
-  "last_seen": "2027-01-01",
-  "status": "Open"
- },
- {
   "title": "Jefe de Recepción",
   "company": "Accor (Sofitel, SLS, Hoxton, Novotel...)",
   "group_name": "Accor (Sofitel, SLS, Hoxton, Novotel...)",
@@ -1149,6 +1124,31 @@
   ],
   "links": [
    "https://careers.beaire.com/jobs/8539801-front-desk-manager"
+  ],
+  "first_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
+  "status": "Open"
+ },
+ {
+  "title": "General Manager - Almanac Barcelona",
+  "company": "Almanac",
+  "group_name": "Almanac",
+  "city": "Barcelona",
+  "level": "General manager",
+  "department": "Operations and general management",
+  "employer_type": "Hotel",
+  "stars": "not confirmed",
+  "michelin": "not confirmed",
+  "luxury": false,
+  "group": 3,
+  "posted": "",
+  "place": "",
+  "url": "https://www.almanachotels.com/careers/",
+  "sources": [
+   "page:https://www.almanachotels.com/careers/"
+  ],
+  "links": [
+   "https://www.almanachotels.com/careers/"
   ],
   "first_seen": "2027-01-01",
   "last_seen": "2027-01-02",
