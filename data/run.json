@@ -1,6 +1,6 @@
 {
- "finished": "2027-01-02 01:03",
- "started_by": "workflow_dispatch",
+ "finished": "2027-01-02 05:45",
+ "started_by": "schedule",
  "connected": 92,
  "failed": [],
  "check_yourself": [
@@ -544,18 +544,16 @@
   "workable:omicron-hotels"
  ],
  "watched": {
-  "read": 295,
+  "read": 297,
   "titles": 7,
   "blocked": {
+   "page:https://starbuckspartners.es/trabajar-starbucks": "2027-01-02",
    "page:https://casualhoteles.goohtel.com/trabaja-con-nosotros": "2027-01-02",
-   "page:https://empleo.sardinerohoteles.com/": "2027-01-02",
    "page:https://numastays.com/careers": "2027-01-02",
-   "page:https://starbuckspartners.es/trabajar-starbucks": "2027-01-02"
+   "page:https://empleo.sardinerohoteles.com/": "2027-01-02"
   },
   "unreachable": [
    "http://www.safaridiscoclub.com/trabaja-con-nosotros.php",
-   "https://alimarahotel.com/trabaja-con-nosotros/",
-   "https://barralibretapas.com/trabaja-con-nosotros/",
    "https://casa-carmen.career.velorahr.com/casa-carmen-33",
    "https://latxulapona.com/trabaja-con-nosotros/",
    "https://www.grupmontiel.com/go/?url=join-now",
@@ -563,7 +561,7 @@
    "https://www.yakumanka.com/trabajo"
   ]
  },
- "watched_at": "2027-01-02T01:02",
+ "watched_at": "2027-01-02T05:43",
  "read": {
   "greenhouse:sohohouseco": 213,
   "greenhouse:thesocialhub": 97,
