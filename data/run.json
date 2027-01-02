@@ -1,5 +1,5 @@
 {
- "finished": "2027-01-02 11:10",
+ "finished": "2027-01-02 12:18",
  "started_by": "schedule",
  "connected": 92,
  "failed": [],
@@ -544,12 +544,12 @@
   "workable:omicron-hotels"
  ],
  "watched": {
-  "read": 296,
+  "read": 297,
   "titles": 7,
   "blocked": {
    "page:https://empleo.sardinerohoteles.com/": "2027-01-02",
-   "page:https://casualhoteles.goohtel.com/trabaja-con-nosotros": "2027-01-02",
    "page:https://starbuckspartners.es/trabajar-starbucks": "2027-01-02",
+   "page:https://casualhoteles.goohtel.com/trabaja-con-nosotros": "2027-01-02",
    "page:https://numastays.com/careers": "2027-01-02"
   },
   "unreachable": [
@@ -558,11 +558,10 @@
    "https://latxulapona.com/trabaja-con-nosotros/",
    "https://www.grupmontiel.com/go/?url=join-now",
    "https://www.hotel1898.com/es/reuniones-y-eventos/reunete-en-barcelona",
-   "https://www.restaurantestevet.com/treballa-amb-nosaltres/",
    "https://www.yakumanka.com/trabajo"
   ]
  },
- "watched_at": "2027-01-02T11:09",
+ "watched_at": "2027-01-02T12:17",
  "read": {
   "greenhouse:sohohouseco": 213,
   "greenhouse:thesocialhub": 97,
@@ -588,7 +587,7 @@
   "factorial:gastroportal": 4,
   "join:myspacebarcelona": 2,
   "sitemap:euamcareers.minorhotels.com": 23,
-  "sitemap:careers.fourseasons.com": 3,
+  "sitemap:careers.fourseasons.com": 2,
   "viterbit:leonardo-hotels": 8,
   "viterbit:sercotel": 5,
   "viterbit:eatout": 3,
@@ -599,7 +598,7 @@
   "factorial:superchulo-hosteleria-s-l": 0,
   "recruitee:odysseyhotelgroup": 39,
   "sitemap:careers.marriott.com": 12,
-  "sitemap:careers.accor.com": 14,
+  "sitemap:careers.accor.com": 13,
   "sitemap:careers.melia.com": 23,
   "sitemap:jobs.grupohotusa.com": 34,
   "teamtailor:careers.unicohotels.com": 6,
@@ -657,14 +656,14 @@
   "join:hotelreginamadrid": 0,
   "sitemap:careers.newrest.eu": 8
  },
- "open": 104,
+ "open": 103,
  "new": 0,
- "closed_today": 1,
+ "closed_today": 2,
  "groups": {
   "Best match": 13,
   "F&B management": 29,
   "Front office and operations": 10,
-  "Supervisor jobs": 35,
+  "Supervisor jobs": 34,
   "To review": 17
  },
  "adzuna_hour": null,

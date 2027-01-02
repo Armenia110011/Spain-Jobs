@@ -1,6 +1,6 @@
 # Hospitality management jobs: Madrid and Barcelona
 
-Last run: 2027-01-02 11:10 (Madrid time). **104 open jobs**, 0 new today. Employers connected: 92. Failed today: 0. Check yourself: 24.
+Last run: 2027-01-02 12:18 (Madrid time). **103 open jobs**, 0 new today. Employers connected: 92. Failed today: 0. Check yourself: 24.
 
 Tap a title to open the page where you apply. Stars and Michelin: not confirmed unless shown.
 
@@ -117,7 +117,7 @@ Tap a title to open the page where you apply. Stars and Michelin: not confirmed 
 - [Front Office Manager - Hotel](https://careers.smartrental.com/jobs/8894791-front-office-manager-hotel)  
   SmartRental · Madrid · Manager · Front office and guest relations
 
-## Supervisor jobs (35)
+## Supervisor jobs (34)
 
 - [Responsable de turno KFC - Alcobendas](https://careers.amrest.eu/KFC/job/MADRID-Responsable-de-turno-KFC-Alcobendas-0/1362573455/)  
   AmRest (La Tagliatella) · Madrid · Supervisor · F&B and restaurants
@@ -175,8 +175,6 @@ Tap a title to open the page where you apply. Stars and Michelin: not confirmed 
   Wingstop España · Madrid · Supervisor · F&B and restaurants
 - [Bellperson Supervisor](https://careers.accor.com/global/en/job/bellperson-supervisor-in-sls-barcelona-barcelona-spain-jid-117086)  
   Accor (Sofitel, SLS, Hoxton, Novotel...) · Barcelona · Supervisor · Other
-- [Front Office Supervisor](https://careers.accor.com/global/en/job/front-office-supervisor-in-sls-barcelona-barcelona-spain-jid-119596)  
-  Accor (Sofitel, SLS, Hoxton, Novotel...) · Barcelona · Supervisor · Front office and guest relations
 - [Reception Supervisor](https://careers.accor.com/global/en/job/reception-supervisor-in-the-hoxton-poblenou-barcelona-spain-jid-112917)  
   Accor (Sofitel, SLS, Hoxton, Novotel...) · Barcelona · Supervisor · Front office and guest relations
 - [Jefe/a de Sector](https://cataloniahotels.teamtailor.com/jobs/8498913-jefe-a-de-sector)  

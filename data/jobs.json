@@ -2479,7 +2479,8 @@
   ],
   "first_seen": "2027-01-01",
   "last_seen": "2027-01-02",
-  "status": "Open"
+  "status": "Closed",
+  "closed_on": "2027-01-02"
  },
  {
   "title": "Reception Supervisor",
