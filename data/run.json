@@ -1,5 +1,5 @@
 {
- "finished": "2027-01-02 12:18",
+ "finished": "2027-01-02 13:21",
  "started_by": "schedule",
  "connected": 92,
  "failed": [],
@@ -544,16 +544,17 @@
   "workable:omicron-hotels"
  ],
  "watched": {
-  "read": 297,
+  "read": 296,
   "titles": 7,
   "blocked": {
-   "page:https://empleo.sardinerohoteles.com/": "2027-01-02",
-   "page:https://starbuckspartners.es/trabajar-starbucks": "2027-01-02",
+   "page:https://numastays.com/careers": "2027-01-02",
    "page:https://casualhoteles.goohtel.com/trabaja-con-nosotros": "2027-01-02",
-   "page:https://numastays.com/careers": "2027-01-02"
+   "page:https://empleo.sardinerohoteles.com/": "2027-01-02",
+   "page:https://starbuckspartners.es/trabajar-starbucks": "2027-01-02"
   },
   "unreachable": [
    "http://www.safaridiscoclub.com/trabaja-con-nosotros.php",
+   "https://behostels.com/work-with-us-at-be-hostels-barcelona-and-zaragoza/",
    "https://casa-carmen.career.velorahr.com/casa-carmen-33",
    "https://latxulapona.com/trabaja-con-nosotros/",
    "https://www.grupmontiel.com/go/?url=join-now",
@@ -561,7 +562,7 @@
    "https://www.yakumanka.com/trabajo"
   ]
  },
- "watched_at": "2027-01-02T12:17",
+ "watched_at": "2027-01-02T13:20",
  "read": {
   "greenhouse:sohohouseco": 213,
   "greenhouse:thesocialhub": 97,
@@ -587,7 +588,7 @@
   "factorial:gastroportal": 4,
   "join:myspacebarcelona": 2,
   "sitemap:euamcareers.minorhotels.com": 23,
-  "sitemap:careers.fourseasons.com": 2,
+  "sitemap:careers.fourseasons.com": 3,
   "viterbit:leonardo-hotels": 8,
   "viterbit:sercotel": 5,
   "viterbit:eatout": 3,
