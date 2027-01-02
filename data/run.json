@@ -1,5 +1,5 @@
 {
- "finished": "2027-01-02 15:36",
+ "finished": "2027-01-02 16:51",
  "started_by": "schedule",
  "connected": 92,
  "failed": [],
@@ -548,8 +548,8 @@
   "titles": 7,
   "blocked": {
    "page:https://empleo.sardinerohoteles.com/": "2027-01-02",
-   "page:https://starbuckspartners.es/trabajar-starbucks": "2027-01-02",
    "page:https://numastays.com/careers": "2027-01-02",
+   "page:https://starbuckspartners.es/trabajar-starbucks": "2027-01-02",
    "page:https://casualhoteles.goohtel.com/trabaja-con-nosotros": "2027-01-02"
   },
   "unreachable": [
@@ -561,7 +561,7 @@
    "https://www.yakumanka.com/trabajo"
   ]
  },
- "watched_at": "2027-01-02T15:35",
+ "watched_at": "2027-01-02T16:50",
  "read": {
   "greenhouse:sohohouseco": 213,
   "greenhouse:thesocialhub": 97,
